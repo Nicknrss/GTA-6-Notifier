@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-11-28T12:16:39Z",
+  "lastUpdated": "2026-11-28T20:21:07Z",
   "repositories": [
     "anrq0/SeriesX-Emulator",
     "avatarmanz/VIctory-7900XTX",
@@ -578,6 +578,38 @@
       "published": "2026-11-28T03:52:31Z",
       "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/releases/tag/v2026.11.28.01",
       "summary": "<h2>victory.exe v2026.11.28.01</h2>\n<p>Put <code>victory.exe</code> beside <code>game_scarlett_master.exe</code> and double-click it, as before.</p>\n<h3>New</h3>\n<ul>\n<li><strong>Series S picture size in F1.</strong> With CONSOLE set to Series S, the menu shows <strong>SERIES S PICTURE</strong> in place of SERIES X PICTURE: <strong>1920X1080 (DLAA)</strong>, <strong>1280X720 (THE GAME)</strong>, <strong>1113X626</strong> or <strong>960X540 (FASTEST)</strong>. The picture on screen stays 1920x1080.\n<ul>\n<li>The size is DLSS's mode: 1080 is DLAA, 720 Quality, 626 Balanced, 540 Performance. Changing either row changes the other to match.</li>\n<li>Sizes other than 720 need DLSS. With DLSS off, the game renders at its own 720.</li>\n<li>It applies at the next start (SAVE AND RESTART NOW).</li>\n</ul>\n</li>\n</ul>\n<h3>Changed</h3>\n<ul>\n<li><strong>Memory use:</strong> texture slots no longer in use are given back, old command allocators are replaced, and small buffers share card memory. This lowers RAM and VRAM use. It's on by default again. <code>VICTORY_SLOT_EVICT=0</code>, <code>VICTORY_ALLOCATOR_TRIM=0</code> and <code>VICTORY_BUDGET_PACK=0</code> turn the three parts off.</li>\n</ul>\n<p>Everything from v2026.11.27.10 is still in.</p>\n<p>SHA-256 of victory.exe: <code>49cebc4fac51cede9c8cca151c37f34c82d4733aa95093ab3bea9af9d60fbb33</code></p>"
+    },
+    {
+      "id": "tag:github.com,2008:Repository/1466572492/v0.5.0",
+      "repository": "p-portela/SCARAB",
+      "title": "v0.5.0 -- every import binds, and the TLS fixup is proven",
+      "published": "2026-11-28T19:29:07Z",
+      "url": "https://github.com/p-portela/SCARAB/releases/tag/v0.5.0",
+      "summary": "<p>Since v0.4.0:</p>\n<ul>\n<li>chad.dll, xapu.dll and AcpHal.dll exist as named shims. They refuse -- the<br>\nhardware is not on a PC -- but they no longer vanish into anonymous trampolines,<br>\nso \"0 stubbed\" now means something: all 587 of the title's imports bind to a<br>\nnamed module.</li>\n<li>--deps resolves by explicit path in argument order. AddDllDirectory let the<br>\nvendor's own d3d12_xs.dll outrank our bridge; G10 caught it the moment it<br>\nstarted checking which file a name resolved to, not just that it resolved.</li>\n<li>The launcher records module paths in --list mode, and G10 asserts d3d12_xs<br>\ncomes from the bridge and xmem from the memory adapter.</li>\n<li>TLS slot 0 is covered by a test: slot 0 must point at that thread's own copy of<br>\nthe title's block, in the entry thread and in a CreateThread thread. It does.</li>\n</ul>\n<p>Two items from the previous gap list are closed as \"not a gap\" on evidence: the<br>\ntitle references no XAsync* symbol anywhere in its image, and the GDK family<br>\nvtables have no declared slot order in any shipped header -- implementing either<br>\nwould have been invention, which is what the previous vtable bug was.</p>\n<p>Still open: no console shader can be translated to PC (another workstream); the<br>\npresent adapter has only been driven by a mocked swapchain; 87 of 93 extension<br>\nslots still refuse, now at the right indices.</p>"
+    },
+    {
+      "id": "tag:github.com,2008:Repository/1466572492/v0.4.0",
+      "repository": "p-portela/SCARAB",
+      "title": "v0.4.0 -- the title executes and every import binds",
+      "published": "2026-11-28T19:23:22Z",
+      "url": "https://github.com/p-portela/SCARAB/releases/tag/v0.4.0",
+      "summary": "<p>Since v0.3.0:</p>\n<ul>\n<li>G10 runs the real console image instead of only listing it. It maps, binds<br>\n587 imports across 68 modules, calls into our GameInput shim, initialises the<br>\nGDK user family and terminates. The fault it dies on is reported, not hidden.</li>\n<li>The console extension slots sit at their real ABI positions. The wrapper used<br>\nto declare them in its own order -- CreateCommandQueueX at slot 0 where the<br>\nconsole has slot 4 -- so a title calling an extension method jumped past the<br>\nend of the block. console_slots.json now records all 93 recovered slots and<br>\ntools/gen_console_slots.py generates from it.</li>\n<li>The console export surface matches the header: D3D12ZeroMemoryX, the<br>\nprocess-debug-flags getter and the memory-profiling toggle all had the wrong<br>\nABI, not merely untyped stubs.</li>\n<li>chad.dll, xapu.dll and AcpHal.dll exist as named shims. They cannot work (the<br>\nhardware is not on a PC) but they no longer vanish into anonymous trampolines.</li>\n<li>--deps precedence is explicit: the launcher resolves by path in argument<br>\norder, because AddDllDirectory let the vendor's d3d12_xs.dll shadow our bridge.</li>\n<li>Memory: the unified-memory band model and residency manager. Shaders: the<br>\ncooked-PSO container parser. Present: the DXGIX surface translated onto DXGI.</li>\n</ul>\n<p>Known gaps, unchanged: no console shader can be translated to PC yet, so no draw<br>\nis possible on a real title; the appended-slot order is fixed but 87 of the 93<br>\nslots still refuse; the GDK user/game/system/async families refuse; the TLS<br>\nindex-0 handling is still a shortcut.</p>"
+    },
+    {
+      "id": "tag:github.com,2008:Repository/1472451283/v2026.11.28.03",
+      "repository": "trustno1-coder/VIctory-NVIDIA",
+      "title": "v2026.11.28.03",
+      "published": "2026-11-28T14:37:04Z",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/releases/tag/v2026.11.28.03",
+      "summary": "<h2>victory.exe v2026.11.28.03</h2>\n<p>Put <code>victory.exe</code> beside <code>game_scarlett_master.exe</code> and double-click it, as before.</p>\n<p><strong>This is a quick release to get mouse and keyboard working properly.</strong> A lot of fixes for open issues are coming in the next release, but it will be a while: there is still lots to do.</p>\n<h3>New</h3>\n<ul>\n<li><strong>F1 frees the mouse.</strong> With mouse and keyboard on, the game holds the mouse for the camera, so there was no way to move the window or use the mouse elsewhere. Now, while the F1 menu is open, the mouse is free (a normal cursor, use it anywhere) and your keys only work the menu. Close F1 and the mouse goes back to the camera.</li>\n<li><strong>Key bindings in F1.</strong> At the bottom of the F1 list: <strong>KEY BINDINGS (MOUSE AND KEYBOARD)</strong>.\n<ul>\n<li>Pick a line, press Enter, then press the key or mouse button you want. Esc cancels.</li>\n<li>On <strong>MOUSE SENSITIVITY</strong>, Left and Right change it.</li>\n<li>Changes are saved to <code>%LOCALAPPDATA%\\victory\\bindings.ini</code> and used at once, with no restart.</li>\n<li>Mouse and keyboard has to be on first (<strong>F1, MOUSE AND KEYBOARD, ON</strong>, then restart).</li>\n</ul>\n</li>\n</ul>\n<p>Everything from v2026.11.28.02 is still in.</p>\n<p>SHA-256 of victory.exe: <code>1039c044bbb67760323f3abff7d17b924997c82c09a3ed5834eedb2e11528d8f</code></p>"
+    },
+    {
+      "id": "tag:github.com,2008:Repository/1472451283/v2026.11.28.02",
+      "repository": "trustno1-coder/VIctory-NVIDIA",
+      "title": "v2026.11.28.02",
+      "published": "2026-11-28T14:29:21Z",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/releases/tag/v2026.11.28.02",
+      "summary": "<h2>victory.exe v2026.11.28.02</h2>\n<p>Put <code>victory.exe</code> beside <code>game_scarlett_master.exe</code> and double-click it, as before.</p>\n<h3>New</h3>\n<ul>\n<li><strong>Mouse and keyboard</strong> (by ItsMK1, from <a href=\"https://github.com/ItsMK1/VIctory-MnK-patches\">VIctory-MnK-patches</a>): <strong>F1, MOUSE AND KEYBOARD, ON</strong>, then SAVE AND RESTART NOW.\n<ul>\n<li>Mouse for the camera, WASD to move, left click to shoot (accelerate in a car), right click to aim (brake), F to get in or out, Shift/Enter confirm, R/Backspace back, Space X, Tab/Q bumpers, Esc menu, arrow keys D-pad.</li>\n<li>Keys and sensitivity are in <code>%LOCALAPPDATA%\\victory\\bindings.ini</code>, written with the defaults the first time. Edit it and restart.</li>\n<li>While it's on, the controller is not used. Turn it off in F1 to play with a pad.</li>\n</ul>\n</li>\n</ul>\n<p>Everything from v2026.11.28.01 is still in.</p>\n<p>SHA-256 of victory.exe: <code>9d1673202a54e039793b753c2a0f63dde7da859fd111daee5f62dd8d05059800</code></p>"
     }
   ],
   "baselineComplete": true
