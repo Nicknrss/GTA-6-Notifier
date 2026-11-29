@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-11-28T20:21:07Z",
+  "lastUpdated": "2026-11-29T01:27:26Z",
   "repositories": [
     "anrq0/SeriesX-Emulator",
     "avatarmanz/VIctory-7900XTX",
@@ -610,6 +610,22 @@
       "published": "2026-11-28T14:29:21Z",
       "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/releases/tag/v2026.11.28.02",
       "summary": "<h2>victory.exe v2026.11.28.02</h2>\n<p>Put <code>victory.exe</code> beside <code>game_scarlett_master.exe</code> and double-click it, as before.</p>\n<h3>New</h3>\n<ul>\n<li><strong>Mouse and keyboard</strong> (by ItsMK1, from <a href=\"https://github.com/ItsMK1/VIctory-MnK-patches\">VIctory-MnK-patches</a>): <strong>F1, MOUSE AND KEYBOARD, ON</strong>, then SAVE AND RESTART NOW.\n<ul>\n<li>Mouse for the camera, WASD to move, left click to shoot (accelerate in a car), right click to aim (brake), F to get in or out, Shift/Enter confirm, R/Backspace back, Space X, Tab/Q bumpers, Esc menu, arrow keys D-pad.</li>\n<li>Keys and sensitivity are in <code>%LOCALAPPDATA%\\victory\\bindings.ini</code>, written with the defaults the first time. Edit it and restart.</li>\n<li>While it's on, the controller is not used. Turn it off in F1 to play with a pad.</li>\n</ul>\n</li>\n</ul>\n<p>Everything from v2026.11.28.01 is still in.</p>\n<p>SHA-256 of victory.exe: <code>9d1673202a54e039793b753c2a0f63dde7da859fd111daee5f62dd8d05059800</code></p>"
+    },
+    {
+      "id": "tag:github.com,2008:Repository/1464807522/0.0.11",
+      "repository": "sammwyy/xvalkyrie",
+      "title": "XValkyrie v0.0.11",
+      "published": "2026-11-28T21:54:35Z",
+      "url": "https://github.com/sammwyy/xvalkyrie/releases/tag/0.0.11",
+      "summary": "<p><strong>Full Changelog</strong>: <a class=\"commit-link\" href=\"https://github.com/sammwyy/xvalkyrie/compare/0.0.10...0.0.11\"><tt>0.0.10...0.0.11</tt></a></p>"
+    },
+    {
+      "id": "tag:github.com,2008:Repository/1464807522/0.0.10",
+      "repository": "sammwyy/xvalkyrie",
+      "title": "0.0.10",
+      "published": "2026-11-28T21:01:51Z",
+      "url": "https://github.com/sammwyy/xvalkyrie/releases/tag/0.0.10",
+      "summary": "<p>chore: bump version to 0.0.10</p>"
     }
   ],
   "baselineComplete": true
