@@ -1,0 +1,4636 @@
+{
+  "schemaVersion": 3,
+  "lastUpdated": "2026-11-30T00:00:00Z",
+  "categories": {
+    "all": "Todos",
+    "both": "Ambas",
+    "nvidia": "NVIDIA",
+    "amd": "AMD",
+    "unclassified": "Não classificados",
+    "xbox_emulator": "Xbox geral"
+  },
+  "classification": {
+    "method": "local-metadata-only",
+    "usesExternalApi": false,
+    "note": "Filtros de finalidade separados da classificação de GPU. Ports/recompilações GTA VI aparecem em Ambas conforme decisão do usuário; projetos com evidência de NVIDIA e AMD também aparecem em Ambas. Projetos PS5 Remote Play/controles são ignorados na taxonomia."
+  },
+  "repositories": {
+    "0v3rr/Tequesta": {
+      "repository": "0v3rr/Tequesta",
+      "category": "nvidia",
+      "evidence": [
+        {
+          "vendor": "nvidia",
+          "signals": [
+            "dlss",
+            "nvidia",
+            "nvngx",
+            "rtx",
+            "streamline"
+          ],
+          "source": "local-repository-and-release-metadata"
+        }
+      ],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only"
+    },
+    "3cvil/M1LK": {
+      "repository": "3cvil/M1LK",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "4lwayz/portwatch-vi": {
+      "repository": "4lwayz/portwatch-vi",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "AadityaCrazzy/GTA6-Free-clipping-setup": {
+      "repository": "AadityaCrazzy/GTA6-Free-clipping-setup",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "guide",
+      "projectTypeLabel": "Guias e documentação",
+      "projectTypeEvidence": "Release title/description from the supplied Preview 4 snapshot"
+    },
+    "aashiqkhan9568-ctrl/project-leonida-gta-vi-port": {
+      "repository": "aashiqkhan9568-ctrl/project-leonida-gta-vi-port",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "AdityaBahl/gtavi_portfolio": {
+      "repository": "AdityaBahl/gtavi_portfolio",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "afiqirsa0-beep/gta6-trophy-guide-01": {
+      "repository": "afiqirsa0-beep/gta6-trophy-guide-01",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "afredas/Slys": {
+      "repository": "afredas/Slys",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "aHenry480/GTA-PC-STABLE-PORT": {
+      "repository": "aHenry480/GTA-PC-STABLE-PORT",
+      "category": "both",
+      "evidence": [
+        {
+          "vendor": "nvidia",
+          "signals": [
+            "GTA VI PC port/recompilation policy"
+          ],
+          "source": "user-defined-project-classification"
+        },
+        {
+          "vendor": "amd",
+          "signals": [
+            "GTA VI PC port/recompilation policy"
+          ],
+          "source": "user-defined-project-classification"
+        }
+      ],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "user-defined-both-for-gta-vi-ports",
+      "projectType": "gta_port",
+      "projectTypeLabel": "GTA VI PC ports / recompilações",
+      "projectTypeEvidence": "Release title/description from the supplied Preview 4 snapshot"
+    },
+    "Ahmet-Dedeler/awesome-gta6-reverse-engineering": {
+      "repository": "Ahmet-Dedeler/awesome-gta6-reverse-engineering",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "Ahmet-Dedeler/bcpack-rs": {
+      "repository": "Ahmet-Dedeler/bcpack-rs",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "ahump20/gta6-mcp": {
+      "repository": "ahump20/gta6-mcp",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "for_developers",
+      "projectTypeLabel": "For Developers",
+      "projectTypeEvidence": "Release title/description from the supplied Preview 4 snapshot",
+      "projectSubType": "developer_tools",
+      "projectSubTypeLabel": "Ferramentas de desenvolvimento"
+    },
+    "airnod/gta6-pc-veille": {
+      "repository": "airnod/gta6-pc-veille",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "akane64243/GTA-6-port": {
+      "repository": "akane64243/GTA-6-port",
+      "category": "both",
+      "evidence": [
+        {
+          "vendor": "nvidia",
+          "signals": [
+            "GTA VI PC port/recompilation policy"
+          ],
+          "source": "user-defined-project-classification"
+        },
+        {
+          "vendor": "amd",
+          "signals": [
+            "GTA VI PC port/recompilation policy"
+          ],
+          "source": "user-defined-project-classification"
+        }
+      ],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "user-defined-both-for-gta-vi-ports",
+      "projectType": "gta_port",
+      "projectTypeLabel": "GTA VI PC ports / recompilações",
+      "projectTypeEvidence": "Release title/description from the supplied Preview 4 snapshot"
+    },
+    "alan-r-henry/gta6-pc-tracker": {
+      "repository": "alan-r-henry/gta6-pc-tracker",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "alexec0de/GTA6OptimizationPort": {
+      "repository": "alexec0de/GTA6OptimizationPort",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "aliangAI-Lab/gta6-pc-check": {
+      "repository": "aliangAI-Lab/gta6-pc-check",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "all3n1k/VIctory-RTX3090": {
+      "repository": "all3n1k/VIctory-RTX3090",
+      "category": "nvidia",
+      "evidence": [
+        {
+          "vendor": "nvidia",
+          "signals": [
+            "rtx",
+            "rtx-model"
+          ],
+          "source": "local-repository-and-release-metadata"
+        }
+      ],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only"
+    },
+    "allenzhang710901/gta6-pc-radar": {
+      "repository": "allenzhang710901/gta6-pc-radar",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "allukadev/OnionPort": {
+      "repository": "allukadev/OnionPort",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "aloneff7878-wq/gta6-pc-tracker": {
+      "repository": "aloneff7878-wq/gta6-pc-tracker",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "Amdavea/belobug-repost": {
+      "repository": "Amdavea/belobug-repost",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "amedevteam/AME": {
+      "repository": "amedevteam/AME",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "amirshaker000/PAG6Port": {
+      "repository": "amirshaker000/PAG6Port",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "andresgonzalezvaldivia-ui/Hyper30X": {
+      "repository": "andresgonzalezvaldivia-ui/Hyper30X",
+      "category": "both",
+      "evidence": [
+        {
+          "vendor": "nvidia",
+          "signals": [
+            "nvidia",
+            "rtx"
+          ],
+          "source": "local-repository-and-release-metadata"
+        },
+        {
+          "vendor": "amd",
+          "signals": [
+            "amd",
+            "radeon"
+          ],
+          "source": "local-repository-and-release-metadata"
+        }
+      ],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only"
+    },
+    "Androtim/MiniVI": {
+      "repository": "Androtim/MiniVI",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "anrq0/SeriesX-Emulator": {
+      "repository": "anrq0/SeriesX-Emulator",
+      "category": "xbox_emulator",
+      "evidence": [
+        {
+          "type": "general-xbox-emulation-or-compatibility",
+          "description": "Nome do repositório identifica explicitamente um emulador Series X; classificação provisória porque o snapshot local não contém releases.",
+          "source": "repository-name-only"
+        }
+      ],
+      "checkedAt": "2026-11-30T00:00:00Z",
+      "method": "documentation-reviewed"
+    },
+    "antocorvo3000/SixPort": {
+      "repository": "antocorvo3000/SixPort",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "Aoody743/MetalVI": {
+      "repository": "Aoody743/MetalVI",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "arafanh1/VIctory-Radeon-Lab": {
+      "repository": "arafanh1/VIctory-Radeon-Lab",
+      "category": "amd",
+      "evidence": [
+        {
+          "vendor": "amd",
+          "signals": [
+            "radeon"
+          ],
+          "source": "local-repository-and-release-metadata"
+        }
+      ],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only"
+    },
+    "arbbagiyo/gta6-trophy-guide": {
+      "repository": "arbbagiyo/gta6-trophy-guide",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "Archivist-Atlas/gta-vi-astral": {
+      "repository": "Archivist-Atlas/gta-vi-astral",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "asd3670576/gta6-leonida-field-notes": {
+      "repository": "asd3670576/gta6-leonida-field-notes",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "ashudotbuilds/Portfolio-gtaVI": {
+      "repository": "ashudotbuilds/Portfolio-gtaVI",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "avatarmanz/VIctory-7900XTX": {
+      "repository": "avatarmanz/VIctory-7900XTX",
+      "category": "amd",
+      "evidence": [
+        {
+          "vendor": "amd",
+          "signals": [
+            "7900xtx"
+          ],
+          "source": "local-repository-and-release-metadata"
+        }
+      ],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only"
+    },
+    "aweineverdie7/gta6-pc-status-benchmarks": {
+      "repository": "aweineverdie7/gta6-pc-status-benchmarks",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "ayan1809/oancake-and-doughnuts": {
+      "repository": "ayan1809/oancake-and-doughnuts",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "b2oaxzyoykzr22/PClabs": {
+      "repository": "b2oaxzyoykzr22/PClabs",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "bailu12300/chaomi": {
+      "repository": "bailu12300/chaomi",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "unrelated",
+      "projectTypeLabel": "Sem relação clara com GTA VI no snapshot",
+      "projectTypeEvidence": "Release title/description from the supplied Preview 4 snapshot"
+    },
+    "bapu09-crypto/gta6-port-vireo": {
+      "repository": "bapu09-crypto/gta6-port-vireo",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "basedhound/gtavi-portfolio_gsap": {
+      "repository": "basedhound/gtavi-portfolio_gsap",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "BasGame1/gta2pc": {
+      "repository": "BasGame1/gta2pc",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "BasGame1/gta6pc": {
+      "repository": "BasGame1/gta6pc",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "baummarder/xHoly": {
+      "repository": "baummarder/xHoly",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "bc160201983/gta6-pc-port-tracker": {
+      "repository": "bc160201983/gta6-pc-port-tracker",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "Bebrik229/VIctory-NVIDIA-Hybrid": {
+      "repository": "Bebrik229/VIctory-NVIDIA-Hybrid",
+      "category": "nvidia",
+      "evidence": [
+        {
+          "vendor": "nvidia",
+          "signals": [
+            "nvidia",
+            "rtx"
+          ],
+          "source": "local-repository-and-release-metadata"
+        }
+      ],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only"
+    },
+    "beecoder77/vice-harbor-3": {
+      "repository": "beecoder77/vice-harbor-3",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "Belobug/VIctory-Belobug-AMD": {
+      "repository": "Belobug/VIctory-Belobug-AMD",
+      "category": "amd",
+      "evidence": [
+        {
+          "vendor": "amd",
+          "signals": [
+            "amd"
+          ],
+          "source": "local-repository-and-release-metadata"
+        }
+      ],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only"
+    },
+    "biswalprince/can-my-pc-run-gta6": {
+      "repository": "biswalprince/can-my-pc-run-gta6",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "blobus01/GTA6-PS5-AI-by-Apofiz": {
+      "repository": "blobus01/GTA6-PS5-AI-by-Apofiz",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only"
+    },
+    "bolado-dev/mandy-port": {
+      "repository": "bolado-dev/mandy-port",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "brcly/TuxBox": {
+      "repository": "brcly/TuxBox",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "BrinkLarva75/GTA-VI-Victory-Nvidia-AMD-Recompile": {
+      "repository": "BrinkLarva75/GTA-VI-Victory-Nvidia-AMD-Recompile",
+      "category": "both",
+      "evidence": [
+        {
+          "vendor": "nvidia",
+          "signals": [
+            "nvidia"
+          ],
+          "source": "local-repository-and-release-metadata"
+        },
+        {
+          "vendor": "amd",
+          "signals": [
+            "amd"
+          ],
+          "source": "local-repository-and-release-metadata"
+        }
+      ],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only"
+    },
+    "bulkynomad/ScarlettEdge": {
+      "repository": "bulkynomad/ScarlettEdge",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "BVLGARISSK/hotscarlett-6gb": {
+      "repository": "BVLGARISSK/hotscarlett-6gb",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "byzzerMdl/rage62": {
+      "repository": "byzzerMdl/rage62",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "C00L3RWASTAKEN/GTA-VI-Discord-RPC": {
+      "repository": "C00L3RWASTAKEN/GTA-VI-Discord-RPC",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "integration",
+      "projectTypeLabel": "Integrações",
+      "projectTypeEvidence": "Release title/description from the supplied Preview 4 snapshot"
+    },
+    "californiaAlmonds/OpenScarlett": {
+      "repository": "californiaAlmonds/OpenScarlett",
+      "category": "both",
+      "evidence": [
+        {
+          "vendor": "nvidia",
+          "signals": [
+            "nvidia",
+            "rtx"
+          ],
+          "source": "local-repository-and-release-metadata"
+        },
+        {
+          "vendor": "amd",
+          "signals": [
+            "amd",
+            "fidelityfx"
+          ],
+          "source": "local-repository-and-release-metadata"
+        }
+      ],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only"
+    },
+    "Caliiu/DedSec": {
+      "repository": "Caliiu/DedSec",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "Cappi1998/LONDBackup": {
+      "repository": "Cappi1998/LONDBackup",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "CarverXI/victory-fork": {
+      "repository": "CarverXI/victory-fork",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "CavernaDoTorresmo/CavernaDoTorresmo-Portal": {
+      "repository": "CavernaDoTorresmo/CavernaDoTorresmo-Portal",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "cee3ee/port-of-the-americas": {
+      "repository": "cee3ee/port-of-the-americas",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "chenzejia9239/gta6-pc-port-progress": {
+      "repository": "chenzejia9239/gta6-pc-port-progress",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "ColtxKiLA/port-test-finder": {
+      "repository": "ColtxKiLA/port-test-finder",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "Cranefomo/gta6-pc-check": {
+      "repository": "Cranefomo/gta6-pc-check",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "crbns/victory-tapin": {
+      "repository": "crbns/victory-tapin",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "crossducking/RAZDA4A-XEN": {
+      "repository": "crossducking/RAZDA4A-XEN",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "crt4ever/DumbFloridaMoron": {
+      "repository": "crt4ever/DumbFloridaMoron",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "Currsey/gta6-pc-prank-assets": {
+      "repository": "Currsey/gta6-pc-prank-assets",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "prank_demo",
+      "projectTypeLabel": "Demonstrações / projetos de brincadeira",
+      "projectTypeEvidence": "Release title/description from the supplied Preview 4 snapshot"
+    },
+    "d1reevo/zhenek": {
+      "repository": "d1reevo/zhenek",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "DailyMok/Our-Leonida": {
+      "repository": "DailyMok/Our-Leonida",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "dankurniaone/gta6-trophy-guide-01-v4": {
+      "repository": "dankurniaone/gta6-trophy-guide-01-v4",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "Daolyap/leonida": {
+      "repository": "Daolyap/leonida",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "Dark3581/AnyBox": {
+      "repository": "Dark3581/AnyBox",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "Dathinel/victory-4gb": {
+      "repository": "Dathinel/victory-4gb",
+      "category": "nvidia",
+      "evidence": [
+        {
+          "vendor": "nvidia",
+          "signals": [
+            "nvidia",
+            "rtx",
+            "rtx-model"
+          ],
+          "source": "local-repository-and-release-metadata"
+        }
+      ],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only"
+    },
+    "dazacode/vilauncher": {
+      "repository": "dazacode/vilauncher",
+      "category": "both",
+      "evidence": [
+        {
+          "vendor": "nvidia",
+          "signals": [
+            "dlss",
+            "nvidia",
+            "streamline"
+          ],
+          "source": "local-repository-and-release-metadata"
+        },
+        {
+          "vendor": "amd",
+          "signals": [
+            "amd"
+          ],
+          "source": "local-repository-and-release-metadata"
+        }
+      ],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only"
+    },
+    "decantlabs/decant": {
+      "repository": "decantlabs/decant",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "DeeDop/gitwatch-vi": {
+      "repository": "DeeDop/gitwatch-vi",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "deepdev237/victory-mac": {
+      "repository": "deepdev237/victory-mac",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "delysidemanYT1/viceport": {
+      "repository": "delysidemanYT1/viceport",
+      "category": "nvidia",
+      "evidence": [
+        {
+          "vendor": "nvidia",
+          "signals": [
+            "nvidia"
+          ],
+          "source": "local-repository-and-release-metadata"
+        }
+      ],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only"
+    },
+    "deployjackson/Americas-Native-mac": {
+      "repository": "deployjackson/Americas-Native-mac",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "DesignWithTommy/i95-GTA6-PC-Launcher": {
+      "repository": "DesignWithTommy/i95-GTA6-PC-Launcher",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "launcher",
+      "projectTypeLabel": "Launchers e gerenciadores",
+      "projectTypeEvidence": "Release title/description from the supplied Preview 4 snapshot"
+    },
+    "deuxdoom/FrameDoubler": {
+      "repository": "deuxdoom/FrameDoubler",
+      "category": "nvidia",
+      "evidence": [
+        {
+          "vendor": "nvidia",
+          "signals": [
+            "dlss",
+            "geforce",
+            "nvidia",
+            "rtx"
+          ],
+          "source": "local-repository-and-release-metadata"
+        }
+      ],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only"
+    },
+    "dev-drozd/GTA6SubVoice": {
+      "repository": "dev-drozd/GTA6SubVoice",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "accessibility_audio",
+      "projectTypeLabel": "Áudio e acessibilidade",
+      "projectTypeEvidence": "Release title/description from the supplied Preview 4 snapshot"
+    },
+    "DexNom/VIctory": {
+      "repository": "DexNom/VIctory",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "Deya012/gta6-macos-metal": {
+      "repository": "Deya012/gta6-macos-metal",
+      "category": "both",
+      "evidence": [
+        {
+          "vendor": "nvidia",
+          "signals": [
+            "GTA VI PC port/recompilation policy"
+          ],
+          "source": "user-defined-project-classification"
+        },
+        {
+          "vendor": "amd",
+          "signals": [
+            "GTA VI PC port/recompilation policy"
+          ],
+          "source": "user-defined-project-classification"
+        }
+      ],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "user-defined-both-for-gta-vi-ports",
+      "projectType": "gta_port",
+      "projectTypeLabel": "GTA VI PC ports / recompilações",
+      "projectTypeEvidence": "Release title/description from the supplied Preview 4 snapshot"
+    },
+    "didgori-1121/VIctory-Lite": {
+      "repository": "didgori-1121/VIctory-Lite",
+      "category": "nvidia",
+      "evidence": [
+        {
+          "vendor": "nvidia",
+          "signals": [
+            "dlss",
+            "nvidia",
+            "rtx"
+          ],
+          "source": "local-repository-and-release-metadata"
+        }
+      ],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only"
+    },
+    "Dio77799/neon-atlas": {
+      "repository": "Dio77799/neon-atlas",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "dkoz/leonida": {
+      "repository": "dkoz/leonida",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "DKTTT/gta6-pc-launcher": {
+      "repository": "DKTTT/gta6-pc-launcher",
+      "category": "nvidia",
+      "evidence": [
+        {
+          "vendor": "nvidia",
+          "signals": [
+            "nvidia",
+            "rtx"
+          ],
+          "source": "local-repository-and-release-metadata"
+        }
+      ],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only"
+    },
+    "Dmitry18758/GTA6-Stable-port": {
+      "repository": "Dmitry18758/GTA6-Stable-port",
+      "category": "both",
+      "evidence": [
+        {
+          "vendor": "nvidia",
+          "signals": [
+            "GTA VI PC port/recompilation policy"
+          ],
+          "source": "user-defined-project-classification"
+        },
+        {
+          "vendor": "amd",
+          "signals": [
+            "GTA VI PC port/recompilation policy"
+          ],
+          "source": "user-defined-project-classification"
+        }
+      ],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "user-defined-both-for-gta-vi-ports",
+      "projectType": "gta_port",
+      "projectTypeLabel": "GTA VI PC ports / recompilações",
+      "projectTypeEvidence": "Release title/description from the supplied Preview 4 snapshot"
+    },
+    "dodo4154/vi-small-vram": {
+      "repository": "dodo4154/vi-small-vram",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "Dolberthi/neptune-dolberth-nvidia-8gb": {
+      "repository": "Dolberthi/neptune-dolberth-nvidia-8gb",
+      "category": "nvidia",
+      "evidence": [
+        {
+          "vendor": "nvidia",
+          "signals": [
+            "nvidia"
+          ],
+          "source": "local-repository-and-release-metadata"
+        }
+      ],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only"
+    },
+    "Dom-in/Gta6AchivmentsList": {
+      "repository": "Dom-in/Gta6AchivmentsList",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "DoubleGhosty/cool_fox": {
+      "repository": "DoubleGhosty/cool_fox",
+      "category": "nvidia",
+      "evidence": [
+        {
+          "vendor": "nvidia",
+          "signals": [
+            "nvidia",
+            "rtx"
+          ],
+          "source": "local-repository-and-release-metadata"
+        }
+      ],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only"
+    },
+    "dreaming66/VICauseway": {
+      "repository": "dreaming66/VICauseway",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "Dremaus/gta6-xcl": {
+      "repository": "Dremaus/gta6-xcl",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "DrUnsinn0/gta6-pc-tracker": {
+      "repository": "DrUnsinn0/gta6-pc-tracker",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "eazyleaks-cyber/Gta6-Xbox-Pc-Port": {
+      "repository": "eazyleaks-cyber/Gta6-Xbox-Pc-Port",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "ECHOZwei/TRIDENT": {
+      "repository": "ECHOZwei/TRIDENT",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "EdisonTKPcom/Awesome-Craft-GTA6": {
+      "repository": "EdisonTKPcom/Awesome-Craft-GTA6",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "edupode/anyxboxseries": {
+      "repository": "edupode/anyxboxseries",
+      "category": "nvidia",
+      "evidence": [
+        {
+          "vendor": "nvidia",
+          "signals": [
+            "geforce",
+            "nvidia",
+            "rtx"
+          ],
+          "source": "local-repository-and-release-metadata"
+        }
+      ],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only"
+    },
+    "elaboratecl/VIctory-AMD-4K": {
+      "repository": "elaboratecl/VIctory-AMD-4K",
+      "category": "amd",
+      "evidence": [
+        {
+          "vendor": "amd",
+          "signals": [
+            "amd"
+          ],
+          "source": "local-repository-and-release-metadata"
+        }
+      ],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only"
+    },
+    "eldavier888/gta6-port-check": {
+      "repository": "eldavier888/gta6-port-check",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "electrondonoradapter/gta-6-install": {
+      "repository": "electrondonoradapter/gta-6-install",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "ethan00013/keylime": {
+      "repository": "ethan00013/keylime",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "ExCorvus/gta-pipeline-reconstruction": {
+      "repository": "ExCorvus/gta-pipeline-reconstruction",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "ExCorvus/whibwhi-own": {
+      "repository": "ExCorvus/whibwhi-own",
+      "category": "both",
+      "evidence": [
+        {
+          "vendor": "nvidia",
+          "signals": [
+            "GTA VI PC port/recompilation policy"
+          ],
+          "source": "user-defined-project-classification"
+        },
+        {
+          "vendor": "amd",
+          "signals": [
+            "GTA VI PC port/recompilation policy"
+          ],
+          "source": "user-defined-project-classification"
+        }
+      ],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "user-defined-both-for-gta-vi-ports",
+      "projectType": "for_developers",
+      "projectTypeLabel": "For Developers",
+      "projectTypeEvidence": "Release title/description from the supplied Preview 4 snapshot",
+      "projectSubType": "gta_port_research",
+      "projectSubTypeLabel": "Pesquisa de ports / recompilações"
+    },
+    "f0rgent/gta6-pc-dlss5": {
+      "repository": "f0rgent/gta6-pc-dlss5",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "faisalajaah/gta6-trophy-guide-01": {
+      "repository": "faisalajaah/gta6-trophy-guide-01",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "Faldyreza/makefun-gta6-trophy-guide": {
+      "repository": "Faldyreza/makefun-gta6-trophy-guide",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "fedor655/gta6-port": {
+      "repository": "fedor655/gta6-port",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "felixwaschosenn/littlethings-build": {
+      "repository": "felixwaschosenn/littlethings-build",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "fitgirlrecomp/FitGirl": {
+      "repository": "fitgirlrecomp/FitGirl",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "fixafail/gta6-codex-racer-xbox-pc-port": {
+      "repository": "fixafail/gta6-codex-racer-xbox-pc-port",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "fixafail/VIctory-FixaFail-Fidelity": {
+      "repository": "fixafail/VIctory-FixaFail-Fidelity",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "FlaMeCr0Wn/opti-vicity": {
+      "repository": "FlaMeCr0Wn/opti-vicity",
+      "category": "unclassified",
+      "evidence": [],
+      "method": "manual-project-classification",
+      "projectType": "xbox_general",
+      "projectTypeLabel": "XBOX GERAL",
+      "projectTypeEvidence": "Portable Windows runtime / Xbox Series compatibility layer associated with VIctory."
+    },
+    "FQY55kai/leonida-gta6-pc-notes": {
+      "repository": "FQY55kai/leonida-gta6-pc-notes",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "FQY55kai/ZJOU-VICTORY": {
+      "repository": "FQY55kai/ZJOU-VICTORY",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "FQY55kai/ZJOU_PS5toPC_GTA6": {
+      "repository": "FQY55kai/ZJOU_PS5toPC_GTA6",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "FREE-GTA-6-FOR-PC/.github": {
+      "repository": "FREE-GTA-6-FOR-PC/.github",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "FREE-GTA-6-PC/.github": {
+      "repository": "FREE-GTA-6-PC/.github",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "FREE-GTA6-LAUNC-HER/.github": {
+      "repository": "FREE-GTA6-LAUNC-HER/.github",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "FREE-GTA6-MODS/.github": {
+      "repository": "FREE-GTA6-MODS/.github",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "Freminet/ScarlettX": {
+      "repository": "Freminet/ScarlettX",
+      "category": "xbox_emulator",
+      "evidence": [
+        {
+          "type": "general-xbox-emulation-or-compatibility",
+          "description": "README público descreve um emulador HLE geral para software Xbox Series X|S e camada de compatibilidade.",
+          "source": "public-project-documentation"
+        }
+      ],
+      "checkedAt": "2026-11-30T00:00:00Z",
+      "method": "documentation-reviewed"
+    },
+    "furrVIco/furrVI-launcher": {
+      "repository": "furrVIco/furrVI-launcher",
+      "category": "nvidia",
+      "evidence": [
+        {
+          "vendor": "nvidia",
+          "signals": [
+            "rtx"
+          ],
+          "source": "local-repository-and-release-metadata"
+        }
+      ],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only"
+    },
+    "fxceless/victory-fork": {
+      "repository": "fxceless/victory-fork",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "fxh2o/gta6pc": {
+      "repository": "fxh2o/gta6pc",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "G-T-A-6-DOWNLOADER/.github": {
+      "repository": "G-T-A-6-DOWNLOADER/.github",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "G-t-a-6-L-a-u-n-c-h-e-r/.github": {
+      "repository": "G-t-a-6-L-a-u-n-c-h-e-r/.github",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "gabenddos/proton-scarlett": {
+      "repository": "gabenddos/proton-scarlett",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "GabrieelDuart/GabeGTA6": {
+      "repository": "GabrieelDuart/GabeGTA6",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "gdzali/i-will-wait-for-gta6-pc": {
+      "repository": "gdzali/i-will-wait-for-gta6-pc",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "tracker_notifications",
+      "projectTypeLabel": "Trackers e notificações",
+      "projectTypeEvidence": "Release title/description from the supplied Preview 4 snapshot"
+    },
+    "ge9x0/gta6-linux": {
+      "repository": "ge9x0/gta6-linux",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "Geckomacabre/GTA-VI-Inspired-HUD": {
+      "repository": "Geckomacabre/GTA-VI-Inspired-HUD",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "mod_customization",
+      "projectTypeLabel": "Mods e personalização",
+      "projectTypeEvidence": "Release title/description from the supplied Preview 4 snapshot"
+    },
+    "GiovannaSGuerrera/Victory-RTX2080": {
+      "repository": "GiovannaSGuerrera/Victory-RTX2080",
+      "category": "nvidia",
+      "evidence": [
+        {
+          "vendor": "nvidia",
+          "signals": [
+            "rtx-model"
+          ],
+          "source": "local-repository-and-release-metadata"
+        }
+      ],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only"
+    },
+    "go2afri/gta6-vi-port": {
+      "repository": "go2afri/gta6-vi-port",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "godinfinity19/GTA6-Fixer": {
+      "repository": "godinfinity19/GTA6-Fixer",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "gokuplayshard-cloud/portwatch-vi": {
+      "repository": "gokuplayshard-cloud/portwatch-vi",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "Gomes40044/GTA6-pc-port": {
+      "repository": "Gomes40044/GTA6-pc-port",
+      "category": "both",
+      "evidence": [
+        {
+          "vendor": "nvidia",
+          "signals": [
+            "GTA VI PC port/recompilation policy"
+          ],
+          "source": "user-defined-project-classification"
+        },
+        {
+          "vendor": "amd",
+          "signals": [
+            "GTA VI PC port/recompilation policy"
+          ],
+          "source": "user-defined-project-classification"
+        }
+      ],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "user-defined-both-for-gta-vi-ports",
+      "projectType": "gta_port",
+      "projectTypeLabel": "GTA VI PC ports / recompilações",
+      "projectTypeEvidence": "Release title/description from the supplied Preview 4 snapshot"
+    },
+    "GreyNadeOfficial/TitanLeo": {
+      "repository": "GreyNadeOfficial/TitanLeo",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "GTA-6-DOWNLOADER-LAUNCHER/.github": {
+      "repository": "GTA-6-DOWNLOADER-LAUNCHER/.github",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "GTA-6-ON-PC/.github": {
+      "repository": "GTA-6-ON-PC/.github",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "GTA-6-Port/gta6port": {
+      "repository": "GTA-6-Port/gta6port",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "gta6-pc-port-emulator/gta6-pc-port-emulator.github.io": {
+      "repository": "gta6-pc-port-emulator/gta6-pc-port-emulator.github.io",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "gta6pcworld/gta6pcworld.github.io": {
+      "repository": "gta6pcworld/gta6pcworld.github.io",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "Guernica4u/GTA6-PC-Port-Archive": {
+      "repository": "Guernica4u/GTA6-PC-Port-Archive",
+      "category": "both",
+      "evidence": [
+        {
+          "vendor": "nvidia",
+          "signals": [
+            "dlss",
+            "nvidia",
+            "rtx"
+          ],
+          "source": "local-repository-and-release-metadata"
+        },
+        {
+          "vendor": "amd",
+          "signals": [
+            "7900xtx",
+            "amd"
+          ],
+          "source": "local-repository-and-release-metadata"
+        }
+      ],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only"
+    },
+    "halfwave50/VIctory-macOS-halfwave50": {
+      "repository": "halfwave50/VIctory-macOS-halfwave50",
+      "category": "both",
+      "evidence": [
+        {
+          "vendor": "nvidia",
+          "signals": [
+            "GTA VI PC port/recompilation policy"
+          ],
+          "source": "user-defined-project-classification"
+        },
+        {
+          "vendor": "amd",
+          "signals": [
+            "GTA VI PC port/recompilation policy"
+          ],
+          "source": "user-defined-project-classification"
+        }
+      ],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "user-defined-both-for-gta-vi-ports",
+      "projectType": "gta_port",
+      "projectTypeLabel": "GTA VI PC ports / recompilações",
+      "projectTypeEvidence": "Release title/description from the supplied Preview 4 snapshot"
+    },
+    "halo-tom/gta6-xbox-on-pc": {
+      "repository": "halo-tom/gta6-xbox-on-pc",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "hammadxcm/gta6-pc-tracker": {
+      "repository": "hammadxcm/gta6-pc-tracker",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "hchy-guy/leonida": {
+      "repository": "hchy-guy/leonida",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "hello3928/Project-VI": {
+      "repository": "hello3928/Project-VI",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "hubby121/portwatch-vi": {
+      "repository": "hubby121/portwatch-vi",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "hunterciki-droid/gta6-trophy-guide": {
+      "repository": "hunterciki-droid/gta6-trophy-guide",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "Hylanderry/DedSec": {
+      "repository": "Hylanderry/DedSec",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "HyperExtendedReality/strata": {
+      "repository": "HyperExtendedReality/strata",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "igvcc/luacias": {
+      "repository": "igvcc/luacias",
+      "category": "xbox_emulator",
+      "evidence": [
+        {
+          "type": "general-xbox-emulation-or-compatibility",
+          "description": "Release notes descrevem uma camada de pesquisa de compatibilidade para executar binários Xbox Series X Scarlett em hardware de PC.",
+          "source": "locally-cached-release-metadata"
+        }
+      ],
+      "checkedAt": "2026-11-30T00:00:00Z",
+      "method": "local-metadata-reviewed"
+    },
+    "ihaterockstargames/sixth-star": {
+      "repository": "ihaterockstargames/sixth-star",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "iIshigaami/gta6-vice-port": {
+      "repository": "iIshigaami/gta6-vice-port",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "imyatesy-cmd/gta6-pc-tracker": {
+      "repository": "imyatesy-cmd/gta6-pc-tracker",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "INSTALL-GTA-6-PC/.github": {
+      "repository": "INSTALL-GTA-6-PC/.github",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "isaac-btw/AmericasLauncher": {
+      "repository": "isaac-btw/AmericasLauncher",
+      "category": "nvidia",
+      "evidence": [
+        {
+          "vendor": "nvidia",
+          "signals": [
+            "dlss",
+            "nvidia"
+          ],
+          "source": "local-repository-and-release-metadata"
+        }
+      ],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only"
+    },
+    "itkomarov/dirtemu": {
+      "repository": "itkomarov/dirtemu",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "Itsbatt/victory-unified": {
+      "repository": "Itsbatt/victory-unified",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "ItsNotRexed/Leonida": {
+      "repository": "ItsNotRexed/Leonida",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "jadeowaowa/scarlett-layer": {
+      "repository": "jadeowaowa/scarlett-layer",
+      "category": "nvidia",
+      "evidence": [
+        {
+          "vendor": "nvidia",
+          "signals": [
+            "rtx"
+          ],
+          "source": "local-repository-and-release-metadata"
+        }
+      ],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only"
+    },
+    "JamesCicada/GTAVI-Recomp": {
+      "repository": "JamesCicada/GTAVI-Recomp",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "Jamesn20202/GTA6-stable-pc-port": {
+      "repository": "Jamesn20202/GTA6-stable-pc-port",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "jeason1997/Leonida3D": {
+      "repository": "jeason1997/Leonida3D",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "jhannesreimann/dux-portwatch": {
+      "repository": "jhannesreimann/dux-portwatch",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "Jitheswar/VIspot": {
+      "repository": "Jitheswar/VIspot",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "for_developers",
+      "projectTypeLabel": "For Developers",
+      "projectTypeEvidence": "Release title/description from the supplied Preview 4 snapshot",
+      "projectSubType": "developer_tools",
+      "projectSubTypeLabel": "Ferramentas de desenvolvimento"
+    },
+    "JokiiiBoy/GTA6-btw": {
+      "repository": "JokiiiBoy/GTA6-btw",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "joojprays/vi-orbis-research": {
+      "repository": "joojprays/vi-orbis-research",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "JoseArranzSanchez/GTA6_PCPORT_INFO": {
+      "repository": "JoseArranzSanchez/GTA6_PCPORT_INFO",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "JoshuuDev/victory-amd": {
+      "repository": "JoshuuDev/victory-amd",
+      "category": "amd",
+      "evidence": [
+        {
+          "vendor": "amd",
+          "signals": [
+            "amd"
+          ],
+          "source": "local-repository-and-release-metadata"
+        }
+      ],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only"
+    },
+    "JozefDeTremmerie/CCS03": {
+      "repository": "JozefDeTremmerie/CCS03",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "unrelated",
+      "projectTypeLabel": "Sem relação clara com GTA VI no snapshot",
+      "projectTypeEvidence": "Release title/description from the supplied Preview 4 snapshot"
+    },
+    "JPDL8901/leonida-specs": {
+      "repository": "JPDL8901/leonida-specs",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "JPTuba9/xlaunch-vi": {
+      "repository": "JPTuba9/xlaunch-vi",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "JuePort/JueVI": {
+      "repository": "JuePort/JueVI",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "JusticeRox98577/Leonida": {
+      "repository": "JusticeRox98577/Leonida",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "JustJoeKingz/leonida": {
+      "repository": "JustJoeKingz/leonida",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "Justyyin/Cyberleek-Gta6-Malware": {
+      "repository": "Justyyin/Cyberleek-Gta6-Malware",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "for_developers",
+      "projectTypeLabel": "For Developers",
+      "projectTypeEvidence": "Release title/description from the supplied Preview 4 snapshot",
+      "projectSubType": "security_research",
+      "projectSubTypeLabel": "Segurança e análise técnica"
+    },
+    "K66773/KPort": {
+      "repository": "K66773/KPort",
+      "category": "nvidia",
+      "evidence": [
+        {
+          "vendor": "nvidia",
+          "signals": [
+            "dlss",
+            "nvidia",
+            "rtx"
+          ],
+          "source": "local-repository-and-release-metadata"
+        }
+      ],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only"
+    },
+    "ka1qux/victory-ka1qux": {
+      "repository": "ka1qux/victory-ka1qux",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "Kajcsi/G6Recomp": {
+      "repository": "Kajcsi/G6Recomp",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "kalinizer/victory-polaris": {
+      "repository": "kalinizer/victory-polaris",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "Kalpajit0406/Pink": {
+      "repository": "Kalpajit0406/Pink",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "karma-stbl/KARMA": {
+      "repository": "karma-stbl/KARMA",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "kazuto-nyx/gta-vi-tracker": {
+      "repository": "kazuto-nyx/gta-vi-tracker",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "Keel62155/VIctoryUnified": {
+      "repository": "Keel62155/VIctoryUnified",
+      "category": "both",
+      "evidence": [
+        {
+          "vendor": "nvidia",
+          "signals": [
+            "dlss",
+            "geforce",
+            "nvidia",
+            "reflex",
+            "rtx",
+            "streamline"
+          ],
+          "source": "local-repository-and-release-metadata"
+        },
+        {
+          "vendor": "amd",
+          "signals": [
+            "7900xtx",
+            "amd",
+            "fidelityfx"
+          ],
+          "source": "local-repository-and-release-metadata"
+        }
+      ],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only"
+    },
+    "KevinPratap/ApexVI": {
+      "repository": "KevinPratap/ApexVI",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "kfedora/GTAVI-Xbox2PC": {
+      "repository": "kfedora/GTAVI-Xbox2PC",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "KillianG/gta6-mod-sdk": {
+      "repository": "KillianG/gta6-mod-sdk",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "kingzzim7-create/gta6--port-tracker-live-": {
+      "repository": "kingzzim7-create/gta6--port-tracker-live-",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "Kiosok/GameVoiceGTA6": {
+      "repository": "Kiosok/GameVoiceGTA6",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "Kiowayyy2109/makefun-gta6-01-v3": {
+      "repository": "Kiowayyy2109/makefun-gta6-01-v3",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "KOLRNCH/gta6-pc-race-ru": {
+      "repository": "KOLRNCH/gta6-pc-race-ru",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "konem-popolam-sketch/portwatch-ru": {
+      "repository": "konem-popolam-sketch/portwatch-ru",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "Krys600/gta6-race-rss": {
+      "repository": "Krys600/gta6-race-rss",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "kui123456789/makefun-gta6-trophy-guide": {
+      "repository": "kui123456789/makefun-gta6-trophy-guide",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "kylepelham/El1xr": {
+      "repository": "kylepelham/El1xr",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "KyleS98/VIctory-Neo": {
+      "repository": "KyleS98/VIctory-Neo",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "laicailcll/gta6pcwatch.com": {
+      "repository": "laicailcll/gta6pcwatch.com",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "LakshanSivakumar/Native-Victory-macOS": {
+      "repository": "LakshanSivakumar/Native-Victory-macOS",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "lameloball2813-ui/cool-fox": {
+      "repository": "lameloball2813-ui/cool-fox",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "Lanza17/VIctory-GTX1060-ES": {
+      "repository": "Lanza17/VIctory-GTX1060-ES",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "Lavande/project-leonida-status-archive": {
+      "repository": "Lavande/project-leonida-status-archive",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "lawrence03053/gta6-pc-port": {
+      "repository": "lawrence03053/gta6-pc-port",
+      "category": "both",
+      "evidence": [
+        {
+          "vendor": "nvidia",
+          "signals": [
+            "GTA VI PC port/recompilation policy"
+          ],
+          "source": "user-defined-project-classification"
+        },
+        {
+          "vendor": "amd",
+          "signals": [
+            "GTA VI PC port/recompilation policy"
+          ],
+          "source": "user-defined-project-classification"
+        }
+      ],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "user-defined-both-for-gta-vi-ports",
+      "projectType": "gta_port",
+      "projectTypeLabel": "GTA VI PC ports / recompilações",
+      "projectTypeEvidence": "Release title/description from the supplied Preview 4 snapshot"
+    },
+    "Leandroazc/Azc-Low-End": {
+      "repository": "Leandroazc/Azc-Low-End",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "lepotane/VIctory-leonida": {
+      "repository": "lepotane/VIctory-leonida",
+      "category": "both",
+      "evidence": [
+        {
+          "vendor": "nvidia",
+          "signals": [
+            "dlss",
+            "geforce",
+            "nvidia",
+            "rtx"
+          ],
+          "source": "local-repository-and-release-metadata"
+        },
+        {
+          "vendor": "amd",
+          "signals": [
+            "amd"
+          ],
+          "source": "local-repository-and-release-metadata"
+        }
+      ],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only"
+    },
+    "Linox-IDK/LNX-victory": {
+      "repository": "Linox-IDK/LNX-victory",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "LiRang804/GTA6-PC-Launcher": {
+      "repository": "LiRang804/GTA6-PC-Launcher",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "ljm-233/Xbgtasix": {
+      "repository": "ljm-233/Xbgtasix",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "lm3dptfy/Install-GTA6-PC-Working-Verified": {
+      "repository": "lm3dptfy/Install-GTA6-PC-Working-Verified",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "LooperSalty/AnyXboxX": {
+      "repository": "LooperSalty/AnyXboxX",
+      "category": "both",
+      "evidence": [
+        {
+          "vendor": "nvidia",
+          "signals": [
+            "dlss",
+            "nvapi",
+            "nvidia",
+            "reflex",
+            "rtx",
+            "streamline"
+          ],
+          "source": "local-repository-and-release-metadata"
+        },
+        {
+          "vendor": "amd",
+          "signals": [
+            "amd"
+          ],
+          "source": "local-repository-and-release-metadata"
+        }
+      ],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only"
+    },
+    "Lostimow/GTA6-Logo": {
+      "repository": "Lostimow/GTA6-Logo",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "LowBacon/HybridGt": {
+      "repository": "LowBacon/HybridGt",
+      "category": "both",
+      "evidence": [
+        {
+          "vendor": "nvidia",
+          "signals": [
+            "dlss",
+            "nvidia",
+            "rtx"
+          ],
+          "source": "local-repository-and-release-metadata"
+        },
+        {
+          "vendor": "amd",
+          "signals": [
+            "amd",
+            "fidelityfx"
+          ],
+          "source": "local-repository-and-release-metadata"
+        }
+      ],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only"
+    },
+    "lpy214/gta6-trophy-guide-01": {
+      "repository": "lpy214/gta6-trophy-guide-01",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "lucas-TagDev/VKarameloVI": {
+      "repository": "lucas-TagDev/VKarameloVI",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "LuckyHead11/ViceLauncher": {
+      "repository": "LuckyHead11/ViceLauncher",
+      "category": "both",
+      "evidence": [
+        {
+          "vendor": "nvidia",
+          "signals": [
+            "nvidia",
+            "rtx"
+          ],
+          "source": "local-repository-and-release-metadata"
+        },
+        {
+          "vendor": "amd",
+          "signals": [
+            "amd"
+          ],
+          "source": "local-repository-and-release-metadata"
+        }
+      ],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only"
+    },
+    "luizwidmer/palmetto": {
+      "repository": "luizwidmer/palmetto",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "lukinhasnojento/gta6-port-knowledge": {
+      "repository": "lukinhasnojento/gta6-port-knowledge",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "Lumice/victory-linux": {
+      "repository": "Lumice/victory-linux",
+      "category": "both",
+      "evidence": [
+        {
+          "vendor": "nvidia",
+          "signals": [
+            "dlss",
+            "rtx",
+            "streamline"
+          ],
+          "source": "local-repository-and-release-metadata"
+        },
+        {
+          "vendor": "amd",
+          "signals": [
+            "amd"
+          ],
+          "source": "local-repository-and-release-metadata"
+        }
+      ],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only"
+    },
+    "Luzers-Store/gta6_pc_news": {
+      "repository": "Luzers-Store/gta6_pc_news",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "Luzers-Store/gta6_pc_test": {
+      "repository": "Luzers-Store/gta6_pc_test",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "MacosPorters/betterxen": {
+      "repository": "MacosPorters/betterxen",
+      "category": "xbox_emulator",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "xbox_general",
+      "projectTypeLabel": "XBOX GERAL",
+      "projectTypeEvidence": "Release notes plus public repository description: general Xbox Series compatibility research, not a GTA VI-only port"
+    },
+    "Mali34465/gta-vi-pc-port-leonida": {
+      "repository": "Mali34465/gta-vi-pc-port-leonida",
+      "category": "both",
+      "evidence": [
+        {
+          "vendor": "nvidia",
+          "signals": [
+            "GTA VI PC port/recompilation policy"
+          ],
+          "source": "user-defined-project-classification"
+        },
+        {
+          "vendor": "amd",
+          "signals": [
+            "GTA VI PC port/recompilation policy"
+          ],
+          "source": "user-defined-project-classification"
+        }
+      ],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "user-defined-both-for-gta-vi-ports",
+      "projectType": "gta_port",
+      "projectTypeLabel": "GTA VI PC ports / recompilações",
+      "projectTypeEvidence": "Release title/description from the supplied Preview 4 snapshot"
+    },
+    "manueee123456-ctrl/RecompHub-GTA6": {
+      "repository": "manueee123456-ctrl/RecompHub-GTA6",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "for_developers",
+      "projectTypeLabel": "For Developers",
+      "projectTypeEvidence": "Release title/description from the supplied Preview 4 snapshot",
+      "projectSubType": "tracker_compatibility",
+      "projectSubTypeLabel": "Análise de compatibilidade"
+    },
+    "martindevbr/VItoria-Spark": {
+      "repository": "martindevbr/VItoria-Spark",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "Marvisak/VIctory": {
+      "repository": "Marvisak/VIctory",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "mavis140/mavis-9070xt": {
+      "repository": "mavis140/mavis-9070xt",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "maximjames80-cell/ViceCry": {
+      "repository": "maximjames80-cell/ViceCry",
+      "category": "both",
+      "evidence": [
+        {
+          "vendor": "nvidia",
+          "signals": [
+            "GTA VI PC port/recompilation policy"
+          ],
+          "source": "user-defined-project-classification"
+        },
+        {
+          "vendor": "amd",
+          "signals": [
+            "GTA VI PC port/recompilation policy"
+          ],
+          "source": "user-defined-project-classification"
+        }
+      ],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "user-defined-both-for-gta-vi-ports",
+      "projectType": "gta_port",
+      "projectTypeLabel": "GTA VI PC ports / recompilações",
+      "projectTypeEvidence": "Release title/description from the supplied Preview 4 snapshot"
+    },
+    "Maykzera/victory-rtx3060": {
+      "repository": "Maykzera/victory-rtx3060",
+      "category": "nvidia",
+      "evidence": [
+        {
+          "vendor": "nvidia",
+          "signals": [
+            "rtx",
+            "rtx-model"
+          ],
+          "source": "local-repository-and-release-metadata"
+        }
+      ],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only"
+    },
+    "miguelpaula738-art/GTA-VI-ps2": {
+      "repository": "miguelpaula738-art/GTA-VI-ps2",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "MistAccountantSwitch/gta-6-pc-emulator-ps5": {
+      "repository": "MistAccountantSwitch/gta-6-pc-emulator-ps5",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "modpapi/scripthook-vi": {
+      "repository": "modpapi/scripthook-vi",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "monte-alt/vesper": {
+      "repository": "monte-alt/vesper",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "moraza/GTA6-recomp": {
+      "repository": "moraza/GTA6-recomp",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "mouad45286/checkm8": {
+      "repository": "mouad45286/checkm8",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "mrbabayeen-Linux/mandy6": {
+      "repository": "mrbabayeen-Linux/mandy6",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "Msohaib012/gta6-live-clipper-web": {
+      "repository": "Msohaib012/gta6-live-clipper-web",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "Mumet69/gta6-trophy-guide": {
+      "repository": "Mumet69/gta6-trophy-guide",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "n-romanovich/NVIctory": {
+      "repository": "n-romanovich/NVIctory",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "naixue2233/Yuk1-nvdia-gta6": {
+      "repository": "naixue2233/Yuk1-nvdia-gta6",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "nalyDzzz/palmrest": {
+      "repository": "nalyDzzz/palmrest",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only"
+    },
+    "navaz7/neon-harbor-vice-run": {
+      "repository": "navaz7/neon-harbor-vice-run",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "NeonTideVI/neon-tide": {
+      "repository": "NeonTideVI/neon-tide",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only"
+    },
+    "NexoridaVI/hispaport": {
+      "repository": "NexoridaVI/hispaport",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "nguyentran113/vicetide": {
+      "repository": "nguyentran113/vicetide",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "nicugnm/ViNetwork": {
+      "repository": "nicugnm/ViNetwork",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "nlhomme/trmnl-gtavi-portwatch": {
+      "repository": "nlhomme/trmnl-gtavi-portwatch",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "Noamb15/gta6-ps5-to-victory": {
+      "repository": "Noamb15/gta6-ps5-to-victory",
+      "category": "nvidia",
+      "evidence": [
+        {
+          "vendor": "nvidia",
+          "signals": [
+            "nvidia"
+          ],
+          "source": "local-repository-and-release-metadata"
+        }
+      ],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only"
+    },
+    "NoOneCanSeeThruTheM00n/FakeGTAVILauncher": {
+      "repository": "NoOneCanSeeThruTheM00n/FakeGTAVILauncher",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "prank_demo",
+      "projectTypeLabel": "Demonstrações / projetos de brincadeira",
+      "projectTypeEvidence": "Release title/description from the supplied Preview 4 snapshot"
+    },
+    "NotHGM/save-garage": {
+      "repository": "NotHGM/save-garage",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "for_developers",
+      "projectTypeLabel": "For Developers",
+      "projectTypeEvidence": "Release title/description from the supplied Preview 4 snapshot",
+      "projectSubType": "save_management",
+      "projectSubTypeLabel": "Gerenciamento de saves"
+    },
+    "nowrokink/flamingo-port": {
+      "repository": "nowrokink/flamingo-port",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "nullroot200-arch/Leonida": {
+      "repository": "nullroot200-arch/Leonida",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "NUXX-G/gta6-pc-tracker": {
+      "repository": "NUXX-G/gta6-pc-tracker",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "nyalone/gta6-victory-pc": {
+      "repository": "nyalone/gta6-victory-pc",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "ocoyan31-sys/vice-harbor": {
+      "repository": "ocoyan31-sys/vice-harbor",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "oguzhanozfe/gta-vi-port-research": {
+      "repository": "oguzhanozfe/gta-vi-port-research",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "omonkeyz/xbox-emulator": {
+      "repository": "omonkeyz/xbox-emulator",
+      "category": "xbox_emulator",
+      "evidence": [
+        {
+          "type": "general-xbox-emulation-or-compatibility",
+          "description": "Nome do repositório e descrição pública identificam emulação Xbox Series X|S no PC; classificação provisória porque o snapshot local não contém releases.",
+          "source": "repository-name-and-public-project-description"
+        }
+      ],
+      "checkedAt": "2026-11-30T00:00:00Z",
+      "method": "documentation-reviewed"
+    },
+    "OnlyMoisties/GTA6-BootTest": {
+      "repository": "OnlyMoisties/GTA6-BootTest",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "for_developers",
+      "projectTypeLabel": "For Developers",
+      "projectTypeEvidence": "Release title/description from the supplied Preview 4 snapshot",
+      "projectSubType": "developer_tools",
+      "projectSubTypeLabel": "Ferramentas de desenvolvimento"
+    },
+    "OpenCommunityEdition/OpenScarlett": {
+      "repository": "OpenCommunityEdition/OpenScarlett",
+      "category": "xbox_emulator",
+      "evidence": [
+        {
+          "type": "general-xbox-emulation-or-compatibility",
+          "description": "README público descreve uma camada de compatibilidade geral para jogos Xbox Series X|S em Windows e Linux; o próprio projeto esclarece que não é um emulador tradicional.",
+          "source": "public-project-documentation"
+        }
+      ],
+      "checkedAt": "2026-11-30T00:00:00Z",
+      "method": "documentation-reviewed"
+    },
+    "openragee/openrage": {
+      "repository": "openragee/openrage",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "for_developers",
+      "projectTypeLabel": "For Developers",
+      "projectTypeEvidence": "Release title/description from the supplied Preview 4 snapshot",
+      "projectSubType": "modding_framework",
+      "projectSubTypeLabel": "Frameworks de modding"
+    },
+    "orbit-potter/gta-6-pc-trainer": {
+      "repository": "orbit-potter/gta-6-pc-trainer",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "ozqari/Unified-VI": {
+      "repository": "ozqari/Unified-VI",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "p-portela/SCARAB": {
+      "repository": "p-portela/SCARAB",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "xbox_compatibility",
+      "projectTypeLabel": "Compatibilidade Xbox (foco GTA VI)",
+      "projectTypeEvidence": "Release title/description from the supplied Preview 4 snapshot"
+    },
+    "pagiii/gta6-tracker": {
+      "repository": "pagiii/gta6-tracker",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "pandeymynk/clipcutter": {
+      "repository": "pandeymynk/clipcutter",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "media_tools",
+      "projectTypeLabel": "Ferramentas de mídia",
+      "projectTypeEvidence": "Release title/description from the supplied Preview 4 snapshot"
+    },
+    "pavelryandrop/gta6-trophy-forecast": {
+      "repository": "pavelryandrop/gta6-trophy-forecast",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "pavelryandrop/gta6-trophy-guide": {
+      "repository": "pavelryandrop/gta6-trophy-guide",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "Peppacodes/playablegames-peppa": {
+      "repository": "Peppacodes/playablegames-peppa",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "Perfecto23/portwatch-vi": {
+      "repository": "Perfecto23/portwatch-vi",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "permanasyidikf-sys/gta-6-vice-city-ps5-remote-play-60fps-letalan": {
+      "repository": "permanasyidikf-sys/gta-6-vice-city-ps5-remote-play-60fps-letalan",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "petisposor1/Vasperty": {
+      "repository": "petisposor1/Vasperty",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "pixl27/ProjectReCity": {
+      "repository": "pixl27/ProjectReCity",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "Planetaalternator/PS5-GTAVI-Emulation": {
+      "repository": "Planetaalternator/PS5-GTAVI-Emulation",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "POMXARK/bcpack-gpu-hlsl": {
+      "repository": "POMXARK/bcpack-gpu-hlsl",
+      "category": "both",
+      "evidence": [
+        {
+          "vendor": "nvidia",
+          "signals": [
+            "geforce",
+            "nvidia",
+            "rtx"
+          ],
+          "source": "local-repository-and-release-metadata"
+        },
+        {
+          "vendor": "amd",
+          "signals": [
+            "amd"
+          ],
+          "source": "local-repository-and-release-metadata"
+        }
+      ],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only"
+    },
+    "portrace-vi/portrace-vi.github.io": {
+      "repository": "portrace-vi/portrace-vi.github.io",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "PossiblyPix/ProjectNeptune": {
+      "repository": "PossiblyPix/ProjectNeptune",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "pragyaangaur/VIctory-macOS": {
+      "repository": "pragyaangaur/VIctory-macOS",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "project_media",
+      "projectTypeLabel": "Mídia e documentação de projeto",
+      "projectTypeEvidence": "Release title/description from the supplied Preview 4 snapshot"
+    },
+    "PrimeVexx/PS5-GTA6-EMULATOR-FALSO-PARA-TROLEAR-AMIGOS": {
+      "repository": "PrimeVexx/PS5-GTA6-EMULATOR-FALSO-PARA-TROLEAR-AMIGOS",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "ProhorovIlja/NativeX-Runtime": {
+      "repository": "ProhorovIlja/NativeX-Runtime",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "ProjectLeonida/mandy": {
+      "repository": "ProjectLeonida/mandy",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "ProjectLeonida/Mandy-MacOS": {
+      "repository": "ProjectLeonida/Mandy-MacOS",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "ProjectLeonidaL/leonida": {
+      "repository": "ProjectLeonidaL/leonida",
+      "category": "both",
+      "evidence": [
+        {
+          "vendor": "nvidia",
+          "signals": [
+            "GTA VI PC port/recompilation policy"
+          ],
+          "source": "user-defined-project-classification"
+        },
+        {
+          "vendor": "amd",
+          "signals": [
+            "GTA VI PC port/recompilation policy"
+          ],
+          "source": "user-defined-project-classification"
+        }
+      ],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "user-defined-both-for-gta-vi-ports",
+      "projectType": "gta_port",
+      "projectTypeLabel": "GTA VI PC ports / recompilações",
+      "projectTypeEvidence": "Release title/description from the supplied Preview 4 snapshot"
+    },
+    "psviethoa/gta6-text-lang": {
+      "repository": "psviethoa/gta6-text-lang",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "qevyx16/GTA-6-Port-Xbox-Series-S-to-PC": {
+      "repository": "qevyx16/GTA-6-Port-Xbox-Series-S-to-PC",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "QuasarFlash/LONDBackup": {
+      "repository": "QuasarFlash/LONDBackup",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "queridao-2025/gta6-controller-on-pc": {
+      "repository": "queridao-2025/gta6-controller-on-pc",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "quietdom/gta6-pc-dexnom": {
+      "repository": "quietdom/gta6-pc-dexnom",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "R0Y00/Xbox2Windows": {
+      "repository": "R0Y00/Xbox2Windows",
+      "category": "both",
+      "evidence": [
+        {
+          "vendor": "nvidia",
+          "signals": [
+            "rtx"
+          ],
+          "source": "local-repository-and-release-metadata"
+        },
+        {
+          "vendor": "amd",
+          "signals": [
+            "radeon"
+          ],
+          "source": "local-repository-and-release-metadata"
+        }
+      ],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only"
+    },
+    "ragetools/openrage": {
+      "repository": "ragetools/openrage",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "rainer32303/GTA6-KytyPS5-GTA-6": {
+      "repository": "rainer32303/GTA6-KytyPS5-GTA-6",
+      "category": "both",
+      "evidence": [
+        {
+          "vendor": "nvidia",
+          "signals": [
+            "GTA VI PC port/recompilation policy"
+          ],
+          "source": "user-defined-project-classification"
+        },
+        {
+          "vendor": "amd",
+          "signals": [
+            "GTA VI PC port/recompilation policy"
+          ],
+          "source": "user-defined-project-classification"
+        }
+      ],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "user-defined-both-for-gta-vi-ports",
+      "projectType": "gta_port",
+      "projectTypeLabel": "GTA VI PC ports / recompilações",
+      "projectTypeEvidence": "Release title/description from the supplied Preview 4 snapshot"
+    },
+    "Razerjrs/gta6-trophy-guide-01": {
+      "repository": "Razerjrs/gta6-trophy-guide-01",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "ReachProject-Git/Reach-Project-Emulator-For-GTA-6": {
+      "repository": "ReachProject-Git/Reach-Project-Emulator-For-GTA-6",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "readmet3xt-lab/foxhound": {
+      "repository": "readmet3xt-lab/foxhound",
+      "category": "both",
+      "evidence": [
+        {
+          "vendor": "nvidia",
+          "signals": [
+            "dlss",
+            "nvidia",
+            "rtx",
+            "streamline"
+          ],
+          "source": "local-repository-and-release-metadata"
+        },
+        {
+          "vendor": "amd",
+          "signals": [
+            "amd",
+            "fidelityfx"
+          ],
+          "source": "local-repository-and-release-metadata"
+        }
+      ],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only"
+    },
+    "realdody/americas-recomp": {
+      "repository": "realdody/americas-recomp",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "revunix/6Radio": {
+      "repository": "revunix/6Radio",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "companion_app",
+      "projectTypeLabel": "Aplicativos complementares",
+      "projectTypeEvidence": "Release title/description from the supplied Preview 4 snapshot"
+    },
+    "ReZOnGithub/VIctory-lap": {
+      "repository": "ReZOnGithub/VIctory-lap",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "RipcuBAN/victory-fork": {
+      "repository": "RipcuBAN/victory-fork",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "rmems/lucia-portkit": {
+      "repository": "rmems/lucia-portkit",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "rodrigogrx-blip/gta6-leonida-strategic-map": {
+      "repository": "rodrigogrx-blip/gta6-leonida-strategic-map",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "RParagon/roda-o-vi": {
+      "repository": "RParagon/roda-o-vi",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "for_developers",
+      "projectTypeLabel": "For Developers",
+      "projectTypeEvidence": "Release title/description from the supplied Preview 4 snapshot",
+      "projectSubType": "tracker_compatibility",
+      "projectSubTypeLabel": "Análise de compatibilidade"
+    },
+    "rpatty-dev/PercyScarlett": {
+      "repository": "rpatty-dev/PercyScarlett",
+      "category": "xbox_emulator",
+      "evidence": [
+        {
+          "type": "general-xbox-emulation-or-compatibility",
+          "description": "Release notes documentam um título Xbox Series comercial (Minecraft) rodando no emulador, além de GTA VI.",
+          "source": "locally-cached-release-metadata"
+        }
+      ],
+      "checkedAt": "2026-11-30T00:00:00Z",
+      "method": "local-metadata-reviewed"
+    },
+    "rpatty-dev/phantomframe": {
+      "repository": "rpatty-dev/phantomframe",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "streaming_tools",
+      "projectTypeLabel": "Ferramentas de streaming",
+      "projectTypeEvidence": "Release title/description from the supplied Preview 4 snapshot"
+    },
+    "ruisibai-cloud/makefun-gta6-meme": {
+      "repository": "ruisibai-cloud/makefun-gta6-meme",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "RVDFeen/leonida": {
+      "repository": "RVDFeen/leonida",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "Ryukein19/gta6-trophy-guide": {
+      "repository": "Ryukein19/gta6-trophy-guide",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "saltdam36/VIctibard": {
+      "repository": "saltdam36/VIctibard",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "sammwyy/xvalkyrie": {
+      "repository": "sammwyy/xvalkyrie",
+      "category": "xbox_emulator",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "xbox_general",
+      "projectTypeLabel": "XBOX GERAL",
+      "projectTypeEvidence": "Release title/description from the supplied Preview 4 snapshot"
+    },
+    "saqibkayani2077/fakesix": {
+      "repository": "saqibkayani2077/fakesix",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "security_guide",
+      "projectTypeLabel": "Segurança e guias",
+      "projectTypeEvidence": "Release title/description from the supplied Preview 4 snapshot"
+    },
+    "sbaha-ship-it/gta6-pc-tracker": {
+      "repository": "sbaha-ship-it/gta6-pc-tracker",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "Sean19824/GTA6-GTAVI-GTA6-GTAVI-GTA6-GTAVI-GTA6-GTAVI-GTA6-GTAVI-GTA6-GTAVI-GTA6-GTAVI-GTA6-GTAVI": {
+      "repository": "Sean19824/GTA6-GTAVI-GTA6-GTAVI-GTA6-GTAVI-GTA6-GTAVI-GTA6-GTAVI-GTA6-GTAVI-GTA6-GTAVI-GTA6-GTAVI",
+      "category": "both",
+      "evidence": [
+        {
+          "vendor": "nvidia",
+          "signals": [
+            "nvidia"
+          ],
+          "source": "local-repository-and-release-metadata"
+        },
+        {
+          "vendor": "amd",
+          "signals": [
+            "amd"
+          ],
+          "source": "local-repository-and-release-metadata"
+        }
+      ],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only"
+    },
+    "sefaalcn/half-step-game-project": {
+      "repository": "sefaalcn/half-step-game-project",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "settlementwaybreak/GTAVI-PS5-Compatibility": {
+      "repository": "settlementwaybreak/GTAVI-PS5-Compatibility",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "Sewer2K/VIce6ty-NVIDIA-8GB": {
+      "repository": "Sewer2K/VIce6ty-NVIDIA-8GB",
+      "category": "nvidia",
+      "evidence": [
+        {
+          "vendor": "nvidia",
+          "signals": [
+            "nvidia"
+          ],
+          "source": "local-repository-and-release-metadata"
+        }
+      ],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only"
+    },
+    "Shoaib03969/GTA6-PC-Archive-2026": {
+      "repository": "Shoaib03969/GTA6-PC-Archive-2026",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "Silexia-Studio/gta6-game-launcher": {
+      "repository": "Silexia-Studio/gta6-game-launcher",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "Simple96/gta6-pc-data": {
+      "repository": "Simple96/gta6-pc-data",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "sink0216/canmyrunit-gta6-methodology": {
+      "repository": "sink0216/canmyrunit-gta6-methodology",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "sixthin016/gta6-trophy-rarity-forecast-01-v6": {
+      "repository": "sixthin016/gta6-trophy-rarity-forecast-01-v6",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "Slaktarn700/SlaktarnVI": {
+      "repository": "Slaktarn700/SlaktarnVI",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "Smtx199/GTA6-CYD-Tracker": {
+      "repository": "Smtx199/GTA6-CYD-Tracker",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "Soffizlly/grand-theft-auto-vi-keyboard-mouse-mod-for-pc": {
+      "repository": "Soffizlly/grand-theft-auto-vi-keyboard-mouse-mod-for-pc",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only"
+    },
+    "Solarthis/victory-macos-m5": {
+      "repository": "Solarthis/victory-macos-m5",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "soldsawn/ps5-gta6-rawaim": {
+      "repository": "soldsawn/ps5-gta6-rawaim",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only"
+    },
+    "soldsawn/victory-nvidia-8gb": {
+      "repository": "soldsawn/victory-nvidia-8gb",
+      "category": "nvidia",
+      "evidence": [
+        {
+          "vendor": "nvidia",
+          "signals": [
+            "nvidia"
+          ],
+          "source": "local-repository-and-release-metadata"
+        }
+      ],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only"
+    },
+    "SomeTweaks/ViceWin": {
+      "repository": "SomeTweaks/ViceWin",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "for_developers",
+      "projectTypeLabel": "For Developers",
+      "projectTypeEvidence": "Release title/description from the supplied Preview 4 snapshot",
+      "projectSubType": "gta_tool",
+      "projectSubTypeLabel": "Ferramentas GTA VI"
+    },
+    "SonnyTaylor/VickiHub": {
+      "repository": "SonnyTaylor/VickiHub",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "spk-c/ViceHex": {
+      "repository": "spk-c/ViceHex",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "for_developers",
+      "projectTypeLabel": "For Developers",
+      "projectTypeEvidence": "Release title/description from the supplied Preview 4 snapshot",
+      "projectSubType": "save_management",
+      "projectSubTypeLabel": "Gerenciamento de saves"
+    },
+    "SPOOKEXE/victory-fork": {
+      "repository": "SPOOKEXE/victory-fork",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "SSTGxf/ScarlettCompat": {
+      "repository": "SSTGxf/ScarlettCompat",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "St0rmzly/gta6-port-intel": {
+      "repository": "St0rmzly/gta6-port-intel",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "StartProjectz/take6mod": {
+      "repository": "StartProjectz/take6mod",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "Steinkoloss/port-of-the-americas": {
+      "repository": "Steinkoloss/port-of-the-americas",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "stellarr-studio/kelvaroq": {
+      "repository": "stellarr-studio/kelvaroq",
+      "category": "nvidia",
+      "evidence": [
+        {
+          "vendor": "nvidia",
+          "signals": [
+            "rtx"
+          ],
+          "source": "local-repository-and-release-metadata"
+        }
+      ],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only"
+    },
+    "subastian1998/gta6-trophy-guide": {
+      "repository": "subastian1998/gta6-trophy-guide",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "Suirobot/vice-harbor-makefun": {
+      "repository": "Suirobot/vice-harbor-makefun",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "SZZH/gta6-safe-codes-checklist": {
+      "repository": "SZZH/gta6-safe-codes-checklist",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "TaynanGT/Vice-Tay": {
+      "repository": "TaynanGT/Vice-Tay",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "Tempestkurumi/gta6-pc-release-checker": {
+      "repository": "Tempestkurumi/gta6-pc-release-checker",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "tracker_notifications",
+      "projectTypeLabel": "Trackers e notificações",
+      "projectTypeEvidence": "Release title/description from the supplied Preview 4 snapshot"
+    },
+    "Test3690/gta6-pc-status-tracker": {
+      "repository": "Test3690/gta6-pc-status-tracker",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "thaqifT/Frutiger2": {
+      "repository": "thaqifT/Frutiger2",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "ThatRecompDev/five-star-recomp": {
+      "repository": "ThatRecompDev/five-star-recomp",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "tiadiff/VIctory-NVIDIA-LowStutter": {
+      "repository": "tiadiff/VIctory-NVIDIA-LowStutter",
+      "category": "both",
+      "evidence": [
+        {
+          "vendor": "nvidia",
+          "signals": [
+            "dlss",
+            "nvidia",
+            "streamline"
+          ],
+          "source": "local-repository-and-release-metadata"
+        },
+        {
+          "vendor": "amd",
+          "signals": [
+            "amd"
+          ],
+          "source": "local-repository-and-release-metadata"
+        }
+      ],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only"
+    },
+    "ToLIManl/VIctory-Hydra": {
+      "repository": "ToLIManl/VIctory-Hydra",
+      "category": "both",
+      "evidence": [
+        {
+          "vendor": "nvidia",
+          "signals": [
+            "dlss",
+            "nvidia",
+            "rtx"
+          ],
+          "source": "local-repository-and-release-metadata"
+        },
+        {
+          "vendor": "amd",
+          "signals": [
+            "amd"
+          ],
+          "source": "local-repository-and-release-metadata"
+        }
+      ],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only"
+    },
+    "trustno1-coder/VIctory-NVIDIA": {
+      "repository": "trustno1-coder/VIctory-NVIDIA",
+      "category": "both",
+      "evidence": [
+        {
+          "vendor": "nvidia",
+          "signals": [
+            "dlss",
+            "geforce",
+            "nvidia",
+            "rtx",
+            "streamline"
+          ],
+          "source": "local-repository-and-release-metadata"
+        },
+        {
+          "vendor": "amd",
+          "signals": [
+            "amd",
+            "fidelityfx"
+          ],
+          "source": "local-repository-and-release-metadata"
+        }
+      ],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only"
+    },
+    "tshadofr/Leila": {
+      "repository": "tshadofr/Leila",
+      "category": "nvidia",
+      "evidence": [
+        {
+          "vendor": "nvidia",
+          "signals": [
+            "dlss"
+          ],
+          "source": "local-repository-and-release-metadata"
+        }
+      ],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only"
+    },
+    "Two-Play/openRAGE": {
+      "repository": "Two-Play/openRAGE",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "for_developers",
+      "projectTypeLabel": "For Developers",
+      "projectTypeEvidence": "Release title/description from the supplied Preview 4 snapshot",
+      "projectSubType": "modding_framework",
+      "projectSubTypeLabel": "Frameworks de modding"
+    },
+    "ubiquitarianism/leonida": {
+      "repository": "ubiquitarianism/leonida",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "uiliannn/VItoriaBr": {
+      "repository": "uiliannn/VItoriaBr",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "unclemelo/PortwatchTracker": {
+      "repository": "unclemelo/PortwatchTracker",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "Vaximous/Victory-Blueyes": {
+      "repository": "Vaximous/Victory-Blueyes",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "verad-xe/vice-tide": {
+      "repository": "verad-xe/vice-tide",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "vexify-build/gta-port-watch": {
+      "repository": "vexify-build/gta-port-watch",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "viceport-online/gta-vi-pc": {
+      "repository": "viceport-online/gta-vi-pc",
+      "category": "amd",
+      "evidence": [
+        {
+          "vendor": "amd",
+          "signals": [
+            "amd"
+          ],
+          "source": "local-repository-and-release-metadata"
+        }
+      ],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only"
+    },
+    "viceport/viceport.github.io": {
+      "repository": "viceport/viceport.github.io",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "VIctory-GTA-6-PC-Port-From-Xbox/.github": {
+      "repository": "VIctory-GTA-6-PC-Port-From-Xbox/.github",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "VIctory-GTA6-PC-Version/.github": {
+      "repository": "VIctory-GTA6-PC-Version/.github",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "viper-community/viper": {
+      "repository": "viper-community/viper",
+      "category": "nvidia",
+      "evidence": [
+        {
+          "vendor": "nvidia",
+          "signals": [
+            "dlss",
+            "nvidia",
+            "streamline"
+          ],
+          "source": "local-repository-and-release-metadata"
+        }
+      ],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only"
+    },
+    "vix0e0e/VIctory-LITE": {
+      "repository": "vix0e0e/VIctory-LITE",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "vladbondarenko97/gta6-testbench": {
+      "repository": "vladbondarenko97/gta6-testbench",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "voidharbor/gta6-unlocked": {
+      "repository": "voidharbor/gta6-unlocked",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only"
+    },
+    "voidopcode/vilocity": {
+      "repository": "voidopcode/vilocity",
+      "category": "xbox_emulator",
+      "evidence": [
+        {
+          "type": "general-xbox-emulation-or-compatibility",
+          "description": "Release notes listam explicitamente compatibilidade com outros títulos Xbox Series X|S GDK.",
+          "source": "locally-cached-release-metadata"
+        }
+      ],
+      "checkedAt": "2026-11-30T00:00:00Z",
+      "method": "local-metadata-reviewed"
+    },
+    "WASDeKeys/victory-low-end-pc": {
+      "repository": "WASDeKeys/victory-low-end-pc",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "Wertrex/Americas": {
+      "repository": "Wertrex/Americas",
+      "category": "nvidia",
+      "evidence": [
+        {
+          "vendor": "nvidia",
+          "signals": [
+            "rtx"
+          ],
+          "source": "local-repository-and-release-metadata"
+        }
+      ],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only"
+    },
+    "whoalin1/victory-altracing": {
+      "repository": "whoalin1/victory-altracing",
+      "category": "both",
+      "evidence": [
+        {
+          "vendor": "nvidia",
+          "signals": [
+            "dlss",
+            "rtx",
+            "streamline"
+          ],
+          "source": "local-repository-and-release-metadata"
+        },
+        {
+          "vendor": "amd",
+          "signals": [
+            "amd"
+          ],
+          "source": "local-repository-and-release-metadata"
+        }
+      ],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only"
+    },
+    "x6j1ZiqfbxA3u12HVk/Project-Americas": {
+      "repository": "x6j1ZiqfbxA3u12HVk/Project-Americas",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "Xbygone/victory-bygone": {
+      "repository": "Xbygone/victory-bygone",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "xcl-dev/xcl": {
+      "repository": "xcl-dev/xcl",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "XcrazymofoX/victory": {
+      "repository": "XcrazymofoX/victory",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "xeeshan7342/GTA6PC": {
+      "repository": "xeeshan7342/GTA6PC",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "xheloz/gta6-in-pc": {
+      "repository": "xheloz/gta6-in-pc",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "xiaoranbot/gta6-trophy-guide": {
+      "repository": "xiaoranbot/gta6-trophy-guide",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "ximing2026/harbor-vice": {
+      "repository": "ximing2026/harbor-vice",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "XinYulian/xin-leonida": {
+      "repository": "XinYulian/xin-leonida",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "Xipli69/vice-tide": {
+      "repository": "Xipli69/vice-tide",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "xpbeats00-sudo/gta6-hq": {
+      "repository": "xpbeats00-sudo/gta6-hq",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "companion_app",
+      "projectTypeLabel": "Aplicativos complementares",
+      "projectTypeEvidence": "Release title/description from the supplied Preview 4 snapshot"
+    },
+    "Xyloechoon/GTA-rpocket-team-VI-Inspired-HUD": {
+      "repository": "Xyloechoon/GTA-rpocket-team-VI-Inspired-HUD",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "yonsko-xuma/GTA6-XUMA": {
+      "repository": "yonsko-xuma/GTA6-XUMA",
+      "category": "both",
+      "evidence": [
+        {
+          "vendor": "nvidia",
+          "signals": [
+            "dlss",
+            "nvidia",
+            "rtx",
+            "streamline"
+          ],
+          "source": "local-repository-and-release-metadata"
+        },
+        {
+          "vendor": "amd",
+          "signals": [
+            "amd"
+          ],
+          "source": "local-repository-and-release-metadata"
+        }
+      ],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only"
+    },
+    "youyouguoke/https-portwatchvi-com-https-gta6porttracker-app-seo-gta6": {
+      "repository": "youyouguoke/https-portwatchvi-com-https-gta6porttracker-app-seo-gta6",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "Yuan1145408/bird-gta6": {
+      "repository": "Yuan1145408/bird-gta6",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "YunxiRamito/GTA6PC-PortTracker": {
+      "repository": "YunxiRamito/GTA6PC-PortTracker",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "Zarexdevs/GMAC": {
+      "repository": "Zarexdevs/GMAC",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "zenitsunox-crypto/gta6pc": {
+      "repository": "zenitsunox-crypto/gta6pc",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "Zettrox/ztrx": {
+      "repository": "Zettrox/ztrx",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "zhangtongxin888/gta6-pc-guide": {
+      "repository": "zhangtongxin888/gta6-pc-guide",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "zohaiblazuli/GrandTheftXbox": {
+      "repository": "zohaiblazuli/GrandTheftXbox",
+      "category": "unclassified",
+      "evidence": [],
+      "checkedAt": "2026-11-30T11:18:29Z",
+      "method": "local-metadata-only",
+      "projectType": "to_define",
+      "projectTypeLabel": "A definir",
+      "projectTypeEvidence": "No release or descriptive metadata in supplied snapshot"
+    },
+    "zortos293/XSEmu": {
+      "repository": "zortos293/XSEmu",
+      "category": "xbox_emulator",
+      "evidence": [
+        {
+          "type": "general-xbox-emulation-or-compatibility",
+          "description": "Release notes descrevem o XSEmu Core como emulador que executa jogos Xbox Series no Windows, com biblioteca de jogos e runners selecionáveis.",
+          "source": "locally-cached-release-metadata"
+        }
+      ],
+      "checkedAt": "2026-11-30T00:00:00Z",
+      "method": "local-metadata-reviewed"
+    }
+  },
+  "projectTypes": {
+    "gta_port": "Ports / recompilações GTA VI",
+    "launcher": "Launchers",
+    "for_developers": "For Developers",
+    "guide": "Guias / documentação",
+    "tracker_notifications": "Trackers / notificações",
+    "mod_customization": "Mods / personalização",
+    "integration": "Integrações",
+    "prank_demo": "Demonstrações / brincadeiras",
+    "accessibility_audio": "Áudio / acessibilidade",
+    "xbox_compatibility": "Compatibilidade Xbox (GTA VI)",
+    "xbox_general": "XBOX GERAL",
+    "security_guide": "Guias de segurança",
+    "media_tools": "Ferramentas de mídia",
+    "project_media": "Mídia / documentação",
+    "companion_app": "Aplicativos complementares",
+    "streaming_tools": "Streaming",
+    "unrelated": "Sem relação clara",
+    "to_define": "A definir"
+  },
+  "analysis": {
+    "snapshotRepositories": 390,
+    "analyzedPreviouslyUnclassifiedWithReleases": 49,
+    "leftToDefineWithoutReleaseOrDescription": 283,
+    "basis": "Stored release titles and descriptions only; no additional GitHub API calls"
+  },
+  "projectSubTypes": {
+    "developer_tools": "Ferramentas de desenvolvimento",
+    "tracker_compatibility": "Análise de compatibilidade",
+    "save_management": "Gerenciamento de saves",
+    "modding_framework": "Frameworks de modding",
+    "security_research": "Segurança e análise técnica",
+    "gta_port_research": "Pesquisa de ports / recompilações",
+    "gta_tool": "Ferramentas GTA VI"
+  }
+}
