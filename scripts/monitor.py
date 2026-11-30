@@ -59,6 +59,8 @@ REPOS_DEFAULT = [
     'zohaiblazuli/GrandTheftXbox',
 ]
 TRACKER_URL = "https://portwatch-vi.xyz/data/tracker.json"
+VIPORTLIVE_URL = "https://viportlive.com/api/launcher"
+MANUAL_REPOS = ["readmet3xt-lab/foxhound"]
 PORTWATCH_HOME = "https://portwatch-vi.xyz/"
 USER_AGENT = "GTA-6-Notifier-Central/3.0.0 (+https://github.com/Nicknrss/GTA-6-Notifier)"
 MAX_WORKERS = 10
@@ -111,7 +113,7 @@ def repo_from_value(value) -> str | None:
 
 def discover_repositories(tracker: dict, existing: list[str]) -> list[str]:
     """Expand the central list using GitHub links explicitly present in PortWatch."""
-    repos = {r for r in REPOS_DEFAULT}
+    repos = {r for r in REPOS_DEFAULT} | set(MANUAL_REPOS)
     for value in existing if isinstance(existing, list) else []:
         repo = repo_from_value(value)
         if repo:
@@ -347,7 +349,8 @@ def make_event(source: str, category: str, title: str, message: str, url: str, e
 
 def main() -> None:
     DATA.mkdir(parents=True, exist_ok=True)
-    now = utc_now()
+    started_at = utc_now()
+    now = started_at
     history = load_json("history.json", {"schemaVersion": 1, "lastUpdated": None, "events": []})
     gh = load_json("github-releases.json", {"schemaVersion": 1, "lastUpdated": None, "repositories": REPOS_DEFAULT, "releases": []})
     progress = load_json("portwatch-progress.json", {"schemaVersion": 1, "lastUpdated": None, "currentProgress": None, "highestRecorded": None, "history": []})
@@ -360,8 +363,9 @@ def main() -> None:
     leaderboard.setdefault("entries", [])
     leaderboard.setdefault("history", [])
 
-    # Fetch PortWatch once and use its explicit GitHub links to expand the source list.
+    # Fetch PortWatch and the VILauncher library; only active rows with an explicit GitHub repo are imported.
     tracker = None
+    vilibrary = None
     tracker_error = None
     try:
         tracker = json.loads(fetch(TRACKER_URL, "application/json", 20).decode("utf-8"))
@@ -369,11 +373,21 @@ def main() -> None:
         tracker_error = f"{type(exc).__name__}: {exc}"
         print(f"PortWatch tracker fetch error: {tracker_error}")
 
-    # Discover new repositories dynamically, then check feeds concurrently.
+    vilibrary_error = None
+    try:
+        vilibrary = json.loads(fetch(VIPORTLIVE_URL, "application/json", 20).decode("utf-8"))
+    except Exception as exc:
+        vilibrary_error = f"{type(exc).__name__}: {exc}"
+        print(f"VIPortLive library fetch error: {vilibrary_error}")
+
+    # Discover from both community sources; nuked and repo-less entries are excluded.
     portwatch_repos = discover_repositories(tracker or {}, gh["repositories"])
+    vilauncher_repos = discover_repositories(vilibrary or {}, gh["repositories"])
     search_repos, search_errors = discover_github_search_repositories(os.environ.get("GITHUB_TOKEN"))
-    gh["repositories"] = sorted(set(portwatch_repos) | set(search_repos), key=str.casefold)
+    gh["repositories"] = sorted(set(portwatch_repos) | set(vilauncher_repos) | set(search_repos) | set(MANUAL_REPOS), key=str.casefold)
     gh["discovery"] = {"lastUpdated": now, "portwatchRepositories": len(portwatch_repos),
+                       "vilauncherLibraryRepositories": len(vilauncher_repos),
+                       "vilauncherLibraryError": vilibrary_error,
                        "githubSearchRepositories": len(search_repos), "githubSearchErrors": search_errors}
     for message in search_errors:
         print(message)
@@ -509,10 +523,32 @@ def main() -> None:
     gh["releases"] = sorted(gh["releases"], key=lambda r: (str(r.get("published") or ""), str(r.get("repository") or "")), reverse=True)
     # Preserve the complete central history; no arbitrary 300-event truncation.
     history["lastUpdated"] = now
+    # Publish a single freshness/version marker alongside the shared snapshots.
+    # Clients use this marker to verify that Desktop, Extension and PWA consumed
+    # the same central generation rather than relying on their local polling time.
+    completed_at = utc_now()
+    status = {
+        "schemaVersion": 1,
+        "dataVersion": completed_at,
+        "monitorStartedAt": started_at,
+        "monitorCompletedAt": completed_at,
+        "repositories": len(gh.get("repositories", [])),
+        "releases": len(gh.get("releases", [])),
+        "historyEvents": len(history.get("events", [])),
+        "githubLastUpdated": gh.get("lastUpdated"),
+        "historyLastUpdated": history.get("lastUpdated"),
+        "portwatchLastUpdated": leaderboard.get("lastUpdated"),
+        "sources": {
+            "github": {"ok": any(x.get("ok") for x in repo_status.values() if isinstance(x, dict)), "checked": len(repo_status)},
+            "portwatch": {"ok": tracker is not None, "error": tracker_error},
+            "vilauncherLibrary": {"ok": vilibrary is not None, "error": vilibrary_error}
+        }
+    }
     save_json("history.json", history)
     save_json("github-releases.json", gh)
     save_json("portwatch-progress.json", progress)
     save_json("portwatch-leaderboard.json", leaderboard)
+    save_json("status.json", status)
 
     print(f"Completed at {now}: {len(appended)} new event(s), {len(gh['repositories'])} GitHub feeds configured; {sum(1 for x in repo_status.values() if x.get('ok'))} successful feed(s).")
 

@@ -12,4 +12,4 @@ VAPID_SUBJECT = "mailto:ssalessynergy@gmail.com"
 PWA_URL = "https://nicknrss.github.io/GTA-6-Notifier/pwa/"
 
 [triggers]
-crons = ["*/5 * * * *"]
+crons = ["*/2 * * * *"]
