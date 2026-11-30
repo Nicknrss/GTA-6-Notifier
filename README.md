@@ -4,9 +4,10 @@
 
 # GTA 6 Notifier
 
-### Stay updated. Never miss a GTA 6 community milestone.
+#
+## Stay updated. Never miss a GTA 6 community milestone.
 
-[![Version](https://img.shields.io/badge/version-1.0.0-9b5cff?style=for-the-badge)](https://github.com/Nicknrss/GTA-6-Notifier)
+[![Version](https://img.shields.io/badge/version-3.0.0-9b5cff?style=for-the-badge)](https://github.com/Nicknrss/GTA-6-Notifier)
 [![Platform](https://img.shields.io/badge/platform-Chrome%20%7C%20Brave%20%7C%20Firefox-ec4899?style=for-the-badge)](https://github.com/Nicknrss/GTA-6-Notifier)
 [![License](https://img.shields.io/badge/license-see%20repository-64748b?style=for-the-badge)](https://github.com/Nicknrss/GTA-6-Notifier)
 
@@ -16,13 +17,23 @@
 
 ---
 
+## VILauncher em destaque
+
+O GTA 6 Notifier destaca o [VILauncher](https://github.com/dazacode/vilauncher), ferramenta independente da comunidade para instalar, atualizar e gerenciar projetos comunitários.
+
+- [Baixar VILauncher portátil para Windows](https://github.com/dazacode/vilauncher/releases/latest/download/VILauncher.exe)
+- [Instalador e downloads para outras plataformas](https://github.com/dazacode/vilauncher/releases/latest)
+- [Repositório oficial](https://github.com/dazacode/vilauncher)
+
+VILauncher permanece um projeto independente; não há afiliação ou endosso implícito.
+
 # 🇺🇸 English
 
 ## 🚀 About the project
 
 **GTA 6 Notifier** is a monitoring and notification project designed to keep the community informed about important GTA 6-related developments.
 
-It monitors new GitHub Releases from selected repositories and tracks PortWatch VI leaderboard and progress updates.
+It continuously discovers relevant public GitHub repositories, monitors their Releases, and tracks PortWatch VI leaderboard and progress updates.
 
 The project includes a browser extension, a monitoring dashboard, and a companion Progressive Web App (PWA).
 
@@ -30,7 +41,9 @@ The project includes a browser extension, a monitoring dashboard, and a companio
 
 | Feature | Description |
 |---|---|
-| 🎮 GitHub Releases | Detects new Releases from configured repositories. |
+| 🎮 GitHub Releases | Detects new Releases from dynamically discovered and monitored repositories. |
+| ⚡ Central Monitoring | Checks up to 10 public GitHub Atom feeds concurrently and publishes a shared history. |
+| 🔄 Cross-device Sync | Keeps Desktop and browser extension history/counts aligned through central data. |
 | 🏆 PortWatch VI | Tracks leaderboard changes, rankings and scores. |
 | 📊 Dashboard | Displays monitoring information, history and statistics. |
 | 🔔 Browser Notifications | Sends local notifications through the browser. |
@@ -137,17 +150,17 @@ Background Web Push requires the optional external push service and VAPID config
 
 ## ⚙️ Central monitoring
 
-The repository includes a GitHub Actions workflow and a Python monitoring script.
+The repository includes a GitHub Actions workflow, a Cloudflare scheduler, and Python monitoring scripts. The central monitor checks up to 10 public GitHub Atom feeds concurrently, discovers repositories linked from PortWatch VI, and searches GitHub for additional GTA 6 PC-related projects. The server publishes the shared Release catalogue and history in `data/`.
 
-These components collect public GitHub Release feed information and PortWatch VI tracker data, then update JSON files in the `data/` directory.
+Desktop and browser extensions use the central history as the primary source when it is available, so Release and event counts are consistent across devices. Local history is used as an offline fallback. The first sync establishes a silent baseline; later central Releases can trigger local notifications.
 
-The first monitoring run establishes a baseline. Subsequent changes can be recorded in the central history.
+After publishing the repository, run **GTA 6 Notifier — One-time Release History Import** once in GitHub Actions to import older public Releases without retroactive notifications. The Cloudflare Worker is configured to dispatch central monitoring every five minutes; this cadence depends on its secrets and variables being configured.
 
 ## 🔒 Privacy
 
-- Browser monitoring data is stored locally by the extension.
+- User preferences and the Discord webhook remain stored locally on each device.
+- Central Release catalogues and history are public repository data.
 - Discord notifications require a webhook configured by the user.
-- Public central monitoring data is stored in the repository.
 - Never publish private tokens, webhook URLs or secret keys.
 
 ## ❤️ Credits
@@ -158,7 +171,7 @@ If you find this project useful, consider starring the repository!
 
 <div align="center">
 
-**GTA 6 Notifier 1.0.0 · Made by Nicknrss**
+**GTA 6 Notifier 3.0.0 · Made by Nicknrss**
 
 [GitHub Repository](https://github.com/Nicknrss/GTA-6-Notifier) · [Developer Profile](https://github.com/Nicknrss)
 
@@ -172,7 +185,7 @@ If you find this project useful, consider starring the repository!
 
 O **GTA 6 Notifier** é um projeto de monitoramento e notificações criado para manter a comunidade informada sobre novidades importantes relacionadas ao GTA 6.
 
-Ele monitora novos Releases de repositórios selecionados no GitHub e acompanha atualizações de pontuação e ranking do PortWatch VI.
+Ele descobre continuamente repositórios públicos relevantes no GitHub, monitora seus Releases e acompanha atualizações de pontuação e ranking do PortWatch VI.
 
 O projeto conta com uma extensão para navegadores, um painel de monitoramento e um aplicativo complementar em formato PWA.
 
@@ -180,7 +193,9 @@ O projeto conta com uma extensão para navegadores, um painel de monitoramento e
 
 | Recurso | Descrição |
 |---|---|
-| 🎮 GitHub Releases | Detecta novos Releases dos repositórios configurados. |
+| 🎮 GitHub Releases | Detecta novos Releases de repositórios descobertos e monitorados dinamicamente. |
+| ⚡ Monitoramento central | Consulta até 10 feeds Atom do GitHub simultaneamente e publica um histórico compartilhado. |
+| 🔄 Sincronização entre dispositivos | Mantém histórico e contagens alinhados no Desktop e nas extensões. |
 | 🏆 PortWatch VI | Acompanha mudanças no ranking, posições e pontuações. |
 | 📊 Painel | Apresenta informações, histórico e estatísticas do monitoramento. |
 | 🔔 Notificações | Envia notificações locais pelo navegador. |
@@ -190,9 +205,11 @@ O projeto conta com uma extensão para navegadores, um painel de monitoramento e
 
 ## 🖥️ Como funciona
 
-O GTA 6 Notifier consulta as fontes configuradas, identifica atualizações e apresenta as informações no painel.
+O monitor central consulta até 10 feeds Atom públicos do GitHub simultaneamente, descobre repositórios vinculados ao PortWatch VI e pesquisa o GitHub por novos projetos relacionados ao GTA 6 no PC. Os dados compartilhados são publicados nos arquivos JSON da pasta `data/`.
 
-As notificações podem ser enviadas pelo navegador e, opcionalmente, pelo Discord.
+Desktop e extensões usam o histórico central como fonte principal quando disponível, mantendo as mesmas contagens entre dispositivos. O histórico local é usado como alternativa quando o servidor está offline. A primeira sincronização não envia notificações retroativas; Releases novos podem gerar notificações locais e pelo Discord.
+
+Depois de publicar o repositório, execute uma vez o workflow **GTA 6 Notifier — One-time Release History Import** em GitHub Actions para importar Releases antigos sem notificações retroativas. O Cloudflare Worker dispara o monitor central a cada cinco minutos, desde que seus secrets e variáveis estejam configurados.
 
 ## 🌐 Navegadores compatíveis
 
@@ -266,7 +283,7 @@ Se você gostou do projeto, considere deixar uma estrela no repositório!
 
 <div align="center">
 
-**GTA 6 Notifier 1.0.0 · Feito por Nicknrss**
+**GTA 6 Notifier 3.0.0 · Feito por Nicknrss**
 
 [Repositório no GitHub](https://github.com/Nicknrss/GTA-6-Notifier) · [Perfil do desenvolvedor](https://github.com/Nicknrss)
 

@@ -76,6 +76,11 @@ async function handle(request, env) {
       if (!event.id) continue;
       const eventKey = `event:${event.id}`;
       if (await env.SUBSCRIPTIONS.get(eventKey)) continue;
+      // Imported/backfilled history is shared for display only; never push it retroactively.
+      if (event.historical || event.notify === false) {
+        await env.SUBSCRIPTIONS.put(eventKey, '1');
+        continue;
+      }
       fresh++;
       const kind = category(event);
       const payload = { title: event.title || 'GTA 6 Notifier', body: String(event.message || 'Nova atualização detectada.').slice(0, 220), url: env.PWA_URL || '/', tag: `gta6-${String(event.id).replace(/[^a-zA-Z0-9_-]/g, '').slice(0, 40)}` };

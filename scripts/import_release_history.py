@@ -10,12 +10,14 @@ from __future__ import annotations
 import hashlib, json, os, re, time, urllib.error, urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
+from monitor import discover_repositories as central_discover_repositories, discover_github_search_repositories
 
 ROOT=Path(__file__).resolve().parents[1]
 DATA=ROOT/'data'
 TRACKER='https://portwatch-vi.xyz/data/tracker.json'
-UA='GTA-6-Notifier-History-Importer/2.0 (+https://github.com/Nicknrss/GTA-6-Notifier)'
+UA='GTA-6-Notifier-History-Importer/3.0.0 (+https://github.com/Nicknrss/GTA-6-Notifier)'
 DEFAULT_REPOS=[
+    'dazacode/vilauncher',
     'anrq0/SeriesX-Emulator',
     'avatarmanz/VIctory-7900XTX',
     'Belobug/VIctory-Belobug-AMD',
@@ -79,21 +81,35 @@ def repo_from_value(v):
 def discover_repos(tracker,existing):
  repos=set(DEFAULT_REPOS)
  repos.update(x for x in existing if isinstance(x,str) and repo_from_value(x))
- for e in tracker.get('efforts',[]) if isinstance(tracker,dict) else []:
-  for key in ('github','githubUrl','github_url','repositoryUrl','repository_url','repoUrl','repo_url','repository','repo'):
-   candidate=repo_from_value(e.get(key))
-   if candidate: repos.add(candidate)
-  owner=e.get('githubOwner') or e.get('repoOwner') or e.get('owner')
-  name=e.get('githubRepo') or e.get('repoName')
-  if owner and name: repos.add(f'{owner}/{name}')
+ for group in ('efforts','candidates'):
+  for e in tracker.get(group,[]) if isinstance(tracker,dict) and isinstance(tracker.get(group),list) else []:
+   if not isinstance(e,dict) or e.get('nuked'): continue
+   for key in ('github','githubUrl','github_url','repositoryUrl','repository_url','repoUrl','repo_url','repository','repo'):
+    value=e.get(key)
+    if isinstance(value,dict):
+     owner=value.get('owner'); owner=owner.get('login') or owner.get('name') if isinstance(owner,dict) else owner
+     name=value.get('name') or value.get('repo')
+     value=f'{owner}/{name}' if owner and name else None
+    candidate=repo_from_value(value)
+    if candidate: repos.add(candidate)
+   owner=e.get('githubOwner') or e.get('github_owner') or e.get('repoOwner')
+   name=e.get('githubRepo') or e.get('github_repo') or e.get('repoName')
+   if owner and name:
+    candidate=repo_from_value(f'{owner}/{name}')
+    if candidate: repos.add(candidate)
  return sorted(repos,key=str.casefold)
 def main():
  DATA.mkdir(exist_ok=True)
  stamp=now()
  tracker=request(TRACKER)
  old=read_json('github-releases.json',{'schemaVersion':1,'repositories':DEFAULT_REPOS,'releases':[]})
- repos=discover_repos(tracker,old.get('repositories',[]))
+ repos=central_discover_repositories(tracker,old.get('repositories',[]))
+ search_repos,search_errors=discover_github_search_repositories(os.environ.get('GH_HISTORY_TOKEN') or os.environ.get('GITHUB_TOKEN'))
+ repos=sorted(set(repos)|set(search_repos),key=str.casefold)
  by_id={str(x.get('id')):x for x in old.get('releases',[]) if isinstance(x,dict) and x.get('id')}
+ def canonical_url(value):
+  return str(value or '').strip().split('?',1)[0].rstrip('/').replace('http://github.com/','https://github.com/').casefold()
+ known_urls={canonical_url(x.get('url')) for x in by_id.values() if x.get('url')}
  added=0; failed=[]
  for idx,repo in enumerate(repos,1):
   page=1
@@ -112,21 +128,29 @@ def main():
     if not rid: continue
     key=f'github-release:{repo}:{rid}'
     record={'id':key,'githubId':rid,'repository':repo,'title':raw.get('name') or raw.get('tag_name') or 'Release','tag':raw.get('tag_name') or '', 'published':raw.get('published_at') or raw.get('created_at') or '', 'url':raw.get('html_url') or f'https://github.com/{repo}/releases','summary':raw.get('body') or '', 'draft':bool(raw.get('draft')),'prerelease':bool(raw.get('prerelease')),'historical':True,'notify':False,'importedAt':stamp}
-    if key not in by_id: by_id[key]=record; added+=1
+    release_url=canonical_url(record['url'])
+    if key not in by_id and (not release_url or release_url not in known_urls):
+     by_id[key]=record; added+=1
+     if release_url: known_urls.add(release_url)
    if len(batch)<100: break
    page+=1
    time.sleep(0.08)
   print(f'[{idx}/{len(repos)}] {repo}: {sum(1 for x in by_id.values() if x.get("repository")==repo)} release(s)')
  releases=sorted(by_id.values(),key=lambda x:(x.get('published') or '',x.get('repository') or '',x.get('tag') or ''),reverse=True)
- gh={'schemaVersion':2,'lastUpdated':stamp,'repositories':repos,'releases':releases,'baselineComplete':True,'historicalImport':{'completedAt':stamp,'complete':not failed,'repositoriesAttempted':len(repos),'releaseCount':len(releases),'newlyImported':added,'errors':failed,'source':'GitHub REST API; server-side one-time import only'}}
+ failed_repos={x.get('repository') for x in failed}
+ gh={'schemaVersion':3,'lastUpdated':stamp,'repositories':repos,'baselineRepositories':[r for r in repos if r not in failed_repos],'releases':releases,'repositoryStatus':old.get('repositoryStatus',{}),'discovery':old.get('discovery',{}),'baselineComplete':True,'historicalImport':{'completedAt':stamp,'complete':not failed,'repositoriesAttempted':len(repos),'releaseCount':len(releases),'newlyImported':added,'errors':failed,'githubSearchRepositories':len(search_repos),'githubSearchErrors':search_errors,'source':'GitHub REST API; server-side one-time import only'}}
  # Historical releases also appear as non-notifying rows in the central event log.
  history=read_json('history.json',{'schemaVersion':1,'events':[]})
  events={str(e.get('id')):e for e in history.get('events',[]) if isinstance(e,dict) and e.get('id')}
+ event_urls={canonical_url(e.get('url')) for e in events.values() if e.get('url')}
  for r in releases:
+  release_url=canonical_url(r.get('url'))
+  if release_url and release_url in event_urls: continue
   eid=hashlib.sha256(r['id'].encode()).hexdigest()[:24]
   events.setdefault(eid,{'id':eid,'timestamp':r.get('published') or stamp,'source':'github','category':'githubRelease','title':r.get('title') or 'GitHub Release','message':f"{r['repository']} — {r.get('tag') or r.get('title','Release')}",'url':r.get('url'),'externalId':r['id'],'historical':True,'notify':False})
+  if release_url: event_urls.add(release_url)
  history.update({'schemaVersion':2,'lastUpdated':stamp,'events':sorted(events.values(),key=lambda e:str(e.get('timestamp') or ''),reverse=True),'historicalImportComplete':not failed})
  write_json('github-releases.json',gh); write_json('history.json',history)
  print(json.dumps({'repositories':len(repos),'releases':len(releases),'newlyImported':added,'errors':len(failed),'complete':not failed},ensure_ascii=False))
- if failed: raise SystemExit(2)
+ # Partial imports are useful: keep successful data and report inaccessible repositories.
 if __name__=='__main__': main()

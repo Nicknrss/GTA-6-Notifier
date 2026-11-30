@@ -1,6 +1,6 @@
 # Installation and central integration | Instalação e integração central
 
-**GTA Notifier 1.0.0**
+**GTA 6 Notifier 3.0.0**
 
 ## Central monitor | Monitor central
 

@@ -14,8 +14,14 @@
 <main id="main">
   <section id="overview" class="page active">
     <div class="hero"><div class="eyebrow">GTA VI · CENTRAL DE MONITORAMENTO</div><h1 id="heroTitle">Seu painel GTA 6 Notifier</h1><p id="heroText">GitHub Releases e progresso PortWatch em um só lugar.</p><div class="hero-meta"><span id="updatedAt">Aguardando sincronização</span><span id="refreshing">●</span></div></div>
+    <article class="vil-feature" aria-labelledby="vilTitle">
+      <div class="vil-brand"><span class="vil-mark">VI</span><div><span class="vil-kicker">FERRAMENTA DA COMUNIDADE · EM DESTAQUE</span><h2 id="vilTitle">VILauncher</h2></div></div>
+      <p>Gerencie, instale, atualize e inicie projetos comunitários de GTA VI. O launcher também oferece verificações e ferramentas para ajudar a diagnosticar problemas de compatibilidade.</p>
+      <div class="vil-actions"><a class="vil-primary" href="https://github.com/dazacode/vilauncher/releases/latest/download/VILauncher.exe" target="_blank" rel="noopener noreferrer">Baixar versão portátil para Windows ↗</a><a class="vil-secondary" href="https://github.com/dazacode/vilauncher/releases/latest" target="_blank" rel="noopener noreferrer">Instalador e outras plataformas</a><a class="vil-text" href="https://github.com/dazacode/vilauncher" target="_blank" rel="noopener noreferrer">Repositório oficial</a></div>
+      <small>Projeto independente da comunidade. GTA 6 Notifier não é afiliado ao VILauncher.</small>
+    </article>
     <div class="stat-grid">
-      <article class="stat"><span>Fontes monitoradas</span><b>9</b><small>8 repositórios + PortWatch</small></article>
+      <article class="stat"><span>Fontes monitoradas</span><b id="sourceCount">—</b><small>Repositórios GitHub + PortWatch</small></article>
       <article class="stat"><span>Releases detectados</span><b id="releaseCount">—</b><small>Dados centrais do GitHub</small></article>
       <article class="stat"><span>Eventos no histórico</span><b id="eventCount">—</b><small>Histórico central</small></article>
       <article class="stat"><span>Progresso líder</span><b id="progressValue">—</b><small id="leaderLabel">PortWatch VI</small></article>
@@ -33,7 +39,7 @@
   </section>
 
   <section id="repos" class="page">
-    <div class="page-heading"><div><span class="eyebrow">GITHUB</span><h1>Repositórios</h1><p>Os oito projetos acompanhados pelo monitor central.</p></div><span class="count-badge">8</span></div>
+    <div class="page-heading"><div><span class="eyebrow">GITHUB</span><h1>Repositórios</h1><p>Projetos identificados e monitorados pelo servidor central.</p></div><span id="repoCount" class="count-badge">—</span></div>
     <div id="repoList" class="stack"></div>
     <p class="footnote">O monitor central verifica novos Releases. A atualização dos dados ocorre pelo GitHub Actions.</p>
   </section>

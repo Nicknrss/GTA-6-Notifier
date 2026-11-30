@@ -4,6 +4,10 @@ from __future__ import annotations
 
 import hashlib
 import json
+import os
+import re
+import urllib.parse
+import concurrent.futures
 import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -13,6 +17,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
 REPOS_DEFAULT = [
+    'dazacode/vilauncher',
     'anrq0/SeriesX-Emulator',
     'avatarmanz/VIctory-7900XTX',
     'Belobug/VIctory-Belobug-AMD',
@@ -55,7 +60,9 @@ REPOS_DEFAULT = [
 ]
 TRACKER_URL = "https://portwatch-vi.xyz/data/tracker.json"
 PORTWATCH_HOME = "https://portwatch-vi.xyz/"
-USER_AGENT = "GTA-6-Notifier-Central/3.0 (+https://github.com/Nicknrss/GTA-6-Notifier)"
+USER_AGENT = "GTA-6-Notifier-Central/3.0.0 (+https://github.com/Nicknrss/GTA-6-Notifier)"
+MAX_WORKERS = 10
+FEED_TIMEOUT_SECONDS = 18
 
 
 def utc_now() -> str:
@@ -79,10 +86,115 @@ def save_json(name: str, value: dict) -> None:
     tmp.replace(path)
 
 
-def fetch(url: str, accept: str = "*/*") -> bytes:
+def fetch(url: str, accept: str = "*/*", timeout: int = FEED_TIMEOUT_SECONDS) -> bytes:
     req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": accept})
-    with urllib.request.urlopen(req, timeout=35) as response:
+    with urllib.request.urlopen(req, timeout=timeout) as response:
         return response.read()
+
+
+def repo_from_value(value) -> str | None:
+    """Accept only explicit GitHub owner/repository references."""
+    if not isinstance(value, str):
+        return None
+    value = value.strip()
+    match = re.search(r"(?:https?://)?(?:www\.)?github\.com/([^/\s]+)/([^/#?\s]+)", value, re.I)
+    if match:
+        owner, repo = match.group(1), match.group(2).removesuffix(".git")
+    elif re.fullmatch(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+", value):
+        owner, repo = value.split("/", 1)
+    else:
+        return None
+    if owner in {"features", "topics", "collections", "orgs", "users", "settings"}:
+        return None
+    return f"{owner}/{repo}"
+
+
+def discover_repositories(tracker: dict, existing: list[str]) -> list[str]:
+    """Expand the central list using GitHub links explicitly present in PortWatch."""
+    repos = {r for r in REPOS_DEFAULT}
+    for value in existing if isinstance(existing, list) else []:
+        repo = repo_from_value(value)
+        if repo:
+            repos.add(repo)
+    if isinstance(tracker, dict):
+        for group in ("efforts", "candidates"):
+            rows = tracker.get(group)
+            if not isinstance(rows, list):
+                continue
+            for effort in rows:
+                if not isinstance(effort, dict) or effort.get("nuked"):
+                    continue
+                for key in ("github", "githubUrl", "github_url", "repositoryUrl", "repository_url", "repoUrl", "repo_url", "repository", "repo"):
+                    candidate = effort.get(key)
+                    if isinstance(candidate, dict):
+                        owner = candidate.get("owner")
+                        if isinstance(owner, dict):
+                            owner = owner.get("login") or owner.get("name")
+                        name = candidate.get("name") or candidate.get("repo")
+                        candidate = f"{owner}/{name}" if owner and name else None
+                    repo = repo_from_value(candidate)
+                    if repo:
+                        repos.add(repo)
+                owner = effort.get("githubOwner") or effort.get("github_owner")
+                name = effort.get("githubRepo") or effort.get("github_repo")
+                if isinstance(owner, str) and isinstance(name, str):
+                    repo = repo_from_value(f"{owner}/{name}")
+                    if repo:
+                        repos.add(repo)
+    return sorted(repos, key=str.casefold)
+
+
+def check_release_feed(repo: str) -> tuple[str, list[dict], str | None]:
+    try:
+        raw = fetch(f"https://github.com/{repo}/releases.atom", "application/atom+xml, application/xml", FEED_TIMEOUT_SECONDS)
+        return repo, parse_atom(raw, repo), None
+    except Exception as exc:
+        return repo, [], f"{type(exc).__name__}: {exc}"
+
+
+def discover_github_search_repositories(token: str | None) -> tuple[list[str], list[str]]:
+    """Find additional public PC-focused GTA VI projects through GitHub Search."""
+    if not token:
+        return [], ["GITHUB_TOKEN unavailable; GitHub Search discovery skipped"]
+    queries = (
+        "GTA6 PC in:name,description",
+        '\"Grand Theft Auto VI\" in:name,description',
+        "GTA-6 emulator in:name,description",
+        "GTA VI port in:name,description",
+        "topic:gta6",
+    )
+    relevant_terms = ("pc", "windows", "emulator", "recomp", "runtime", "launcher",
+                      "compat", "port", "directx", "vulkan", "xbox", "playstation", "graphics")
+    found: set[str] = set()
+    errors: list[str] = []
+    for query in queries:
+        url = "https://api.github.com/search/repositories?" + urllib.parse.urlencode({
+            "q": query, "sort": "updated", "order": "desc", "per_page": 100
+        })
+        req = urllib.request.Request(url, headers={
+            "User-Agent": USER_AGENT, "Accept": "application/vnd.github+json",
+            "Authorization": f"Bearer {token}", "X-GitHub-Api-Version": "2022-11-28"
+        })
+        try:
+            with urllib.request.urlopen(req, timeout=18) as response:
+                payload = json.loads(response.read().decode("utf-8"))
+            for item in payload.get("items", []):
+                if not isinstance(item, dict) or item.get("archived") or item.get("private"):
+                    continue
+                full_name = repo_from_value(item.get("full_name"))
+                if not full_name:
+                    continue
+                haystack = " ".join([
+                    str(item.get("name") or ""), str(item.get("description") or ""),
+                    " ".join(item.get("topics") or [])
+                ]).casefold()
+                gta_signal = any(term in haystack for term in ("gta6", "gta 6", "gta-6", "gta vi", "grand theft auto vi", "gtavi"))
+                pc_signal = any(term in haystack for term in relevant_terms)
+                if gta_signal and pc_signal:
+                    found.add(full_name)
+        except Exception as exc:
+            errors.append(f"GitHub Search [{query}]: {type(exc).__name__}: {exc}")
+    return sorted(found, key=str.casefold), errors
 
 
 def parse_atom(raw: bytes, repo: str) -> list[dict]:
@@ -229,6 +341,7 @@ def make_event(source: str, category: str, title: str, message: str, url: str, e
         "message": message,
         "url": url,
         "externalId": external_id,
+        "notify": True,
     }
 
 
@@ -247,43 +360,78 @@ def main() -> None:
     leaderboard.setdefault("entries", [])
     leaderboard.setdefault("history", [])
 
+    # Fetch PortWatch once and use its explicit GitHub links to expand the source list.
+    tracker = None
+    tracker_error = None
+    try:
+        tracker = json.loads(fetch(TRACKER_URL, "application/json", 20).decode("utf-8"))
+    except Exception as exc:
+        tracker_error = f"{type(exc).__name__}: {exc}"
+        print(f"PortWatch tracker fetch error: {tracker_error}")
+
+    # Discover new repositories dynamically, then check feeds concurrently.
+    portwatch_repos = discover_repositories(tracker or {}, gh["repositories"])
+    search_repos, search_errors = discover_github_search_repositories(os.environ.get("GITHUB_TOKEN"))
+    gh["repositories"] = sorted(set(portwatch_repos) | set(search_repos), key=str.casefold)
+    gh["discovery"] = {"lastUpdated": now, "portwatchRepositories": len(portwatch_repos),
+                       "githubSearchRepositories": len(search_repos), "githubSearchErrors": search_errors}
+    for message in search_errors:
+        print(message)
+    repo_status = gh.get("repositoryStatus") if isinstance(gh.get("repositoryStatus"), dict) else {}
     known_release_ids = {str(r.get("id")) for r in gh["releases"] if isinstance(r, dict) and r.get("id")}
-    # REST-imported IDs differ from Atom entry IDs. Canonical release URLs are
-    # the common key, preventing historical Releases from being re-announced.
     def canonical_release_url(value):
         value = str(value or "").strip().split("?", 1)[0].rstrip("/")
         value = value.replace("http://github.com/", "https://github.com/")
         return value.casefold()
     known_release_urls = {canonical_release_url(r.get("url")) for r in gh["releases"]
                           if isinstance(r, dict) and r.get("url")}
-    gh_baseline = bool(gh.get("baselineComplete"))
+    baseline_repositories = set(gh.get("baselineRepositories", []))
     new_events: list[dict] = []
 
-    # GitHub: poll only public Atom feeds. First run is intentionally silent.
-    for repo in gh["repositories"]:
-        try:
-            entries = parse_atom(fetch(f"https://github.com/{repo}/releases.atom", "application/atom+xml, application/xml"), repo)
+    with concurrent.futures.ThreadPoolExecutor(max_workers=MAX_WORKERS) as pool:
+        futures = [pool.submit(check_release_feed, repo) for repo in gh["repositories"]]
+        for future in concurrent.futures.as_completed(futures):
+            repo, entries, error = future.result()
+            if error:
+                previous = repo_status.get(repo, {})
+                repo_status[repo] = {**previous, "ok": False, "error": error, "lastError": now}
+                print(f"GitHub feed error [{repo}]: {error}")
+                continue
+            latest = entries[0] if entries else None
+            repo_had_baseline = repo in baseline_repositories
+            repo_status[repo] = {"ok": True, "error": None, "lastSuccess": now,
+                                 "entries": len(entries),
+                                 "lastRelease": ({"title": latest.get("title"), "published": latest.get("published"), "url": latest.get("url")} if latest else None)}
+            # Compare every entry exposed by the Atom feed, not just its newest item.
             for release in entries:
                 release_url = canonical_release_url(release.get("url"))
                 already_known = release["id"] in known_release_ids or (release_url and release_url in known_release_urls)
-                if not already_known:
-                    if gh_baseline:
-                        new_events.append(make_event(
-                            "github", "githubRelease", f"Novo Release: {repo}",
-                            f"{release['title']} — {repo}", release["url"], release["id"], now
-                        ))
-                    gh["releases"].append(release)
-                    known_release_ids.add(release["id"])
-                    if release_url:
-                        known_release_urls.add(release_url)
-        except Exception as exc:
-            print(f"GitHub feed error [{repo}]: {exc}")
+                if already_known:
+                    continue
+                if repo_had_baseline:
+                    event = make_event(
+                        "github", "githubRelease", f"Novo Release: {repo}",
+                        f"{release['title']} — {repo}", release["url"], release["id"],
+                        release.get("published") or now
+                    )
+                    event["detectedAt"] = now
+                    new_events.append(event)
+                gh["releases"].append(release)
+                known_release_ids.add(release["id"])
+                if release_url:
+                    known_release_urls.add(release_url)
+            # First successful check for a newly discovered repo is a silent baseline.
+            baseline_repositories.add(repo)
+
+    gh["baselineRepositories"] = sorted(baseline_repositories, key=str.casefold)
+    gh["repositoryStatus"] = repo_status
     gh["baselineComplete"] = True
     gh["lastUpdated"] = now
 
     # PortWatch: only tracked, non-nuked efforts. First read silently establishes baseline.
     try:
-        tracker = json.loads(fetch(TRACKER_URL, "application/json").decode("utf-8"))
+        if tracker is None:
+            raise RuntimeError(tracker_error or "PortWatch tracker unavailable")
         current = get_ranking(tracker)
         previous = leaderboard["entries"]
         pw_baseline = bool(leaderboard.get("baselineComplete"))
@@ -357,6 +505,8 @@ def main() -> None:
             existing_ids.add(event["id"])
             appended.append(event)
 
+    # Keep the central release catalogue deterministic and deduplicated.
+    gh["releases"] = sorted(gh["releases"], key=lambda r: (str(r.get("published") or ""), str(r.get("repository") or "")), reverse=True)
     # Preserve the complete central history; no arbitrary 300-event truncation.
     history["lastUpdated"] = now
     save_json("history.json", history)
@@ -364,7 +514,7 @@ def main() -> None:
     save_json("portwatch-progress.json", progress)
     save_json("portwatch-leaderboard.json", leaderboard)
 
-    print(f"Completed at {now}: {len(appended)} new event(s), {len(gh['repositories'])} GitHub feeds configured.")
+    print(f"Completed at {now}: {len(appended)} new event(s), {len(gh['repositories'])} GitHub feeds configured; {sum(1 for x in repo_status.values() if x.get('ok'))} successful feed(s).")
 
 
 if __name__ == "__main__":
