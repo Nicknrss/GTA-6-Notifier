@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-11-30T09:20:39Z",
+  "lastUpdated": "2026-11-30T11:11:17Z",
   "events": [
     {
       "category": "githubRelease",
@@ -1385,6 +1385,42 @@
       "timestamp": "2026-11-26T03:26:25Z",
       "historical": true,
       "notify": false
+    },
+    {
+      "id": "85a3e44d89bd281a97a971cb",
+      "timestamp": "2026-11-30T09:47:53Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: dazacode/vilauncher",
+      "message": "VILauncher v2.1.0 — dazacode/vilauncher",
+      "url": "https://github.com/dazacode/vilauncher/releases/tag/v2.1.0",
+      "externalId": "tag:github.com,2008:Repository/1473835621/v2.1.0",
+      "notify": true,
+      "detectedAt": "2026-11-30T11:11:17Z"
+    },
+    {
+      "id": "ef44b14d4b7d829040eaab58",
+      "timestamp": "2026-11-30T10:14:39Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: xpbeats00-sudo/gta6-hq",
+      "message": "GTA 6 HQ 0.3.6 — xpbeats00-sudo/gta6-hq",
+      "url": "https://github.com/xpbeats00-sudo/gta6-hq/releases/tag/v0.3.6",
+      "externalId": "tag:github.com,2008:Repository/1455650222/v0.3.6",
+      "notify": true,
+      "detectedAt": "2026-11-30T11:11:17Z"
+    },
+    {
+      "id": "399ff54bbff3e99ce1de9525",
+      "timestamp": "2026-11-30T11:09:20Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: zortos293/XSEmu",
+      "message": "XSEmu 0.2.5 — zortos293/XSEmu",
+      "url": "https://github.com/zortos293/XSEmu/releases/tag/v0.2.5",
+      "externalId": "tag:github.com,2008:Repository/1468767195/v0.2.5",
+      "notify": true,
+      "detectedAt": "2026-11-30T11:11:17Z"
     }
   ],
   "historicalImportComplete": true,
