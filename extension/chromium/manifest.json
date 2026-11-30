@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
   "name": "GTA 6 Notifier",
-  "version": "1.0.9",
-  "description": "Made by Nicknrss. Monitors GitHub Releases and PortWatch VI progress/rankings. / Feita por Nicknrss. Monitora Releases do GitHub e progresso/rankings do PortWatch VI.",
+  "version": "3.0.0",
+  "description": "GTA 6 Notifier 3.0.0 — monitoramento GitHub, PortWatch, histórico central e VILauncher.",
   "permissions": [
     "storage",
     "alarms",

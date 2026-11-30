@@ -1,11 +1,13 @@
-/* GTA 6 Notifier 2.2.1
+/* GTA 6 Notifier 3.0.0
  * GitHub Releases via public per-repository Atom feeds (latest feed entry only).
  * PortWatch VI via public tracker JSON + news Atom feed.
  */
 try { importScripts('locale.js'); } catch (e) { console.warn('Localization load:', e); }
 const api = globalThis.browser || globalThis.chrome;
+const netFetch = (url, options={}) => { if(typeof globalThis.fetch==='function') return globalThis.fetch(url, options); throw new Error('Fetch API indisponível neste contexto da extensão.'); };
 const t = globalThis.GTA6I18N?.t || ((key, vars={}) => key.replace(/\{(\w+)\}/g, (_, k) => vars[k] ?? `{${k}}`));
 const REPOS = [
+  {owner:'dazacode',repo:'vilauncher',name:'VILauncher',developer:'dazacode'},
   {owner:'xcl-dev',repo:'xcl',name:'XCL',developer:'xcl-dev'},
   {owner:'Marvisak',repo:'VIctory',name:'Project Victory',developer:'Marvisak'},
   {owner:'uiliannn',repo:'VItoriaBr',name:'VItoriaBr',developer:'uiliannn'},
@@ -37,7 +39,7 @@ function parseAtom(xml){
 async function getText(url){
  const h={'Accept':'application/atom+xml, application/xml, application/json, text/plain, */*'};
  // Public GET without cookies or conditional headers: avoids unnecessary CORS preflights.
- const r=await fetch(url,{method:'GET',headers:h,credentials:'omit',redirect:'follow',cache:'no-store'});
+ const r=await netFetch(url,{method:'GET',headers:h,credentials:'omit',redirect:'follow',cache:'no-store'});
  if(!r.ok)throw new Error(`HTTP ${r.status} em ${url}`);
  return {text:await r.text(),etag:null};
 }
@@ -65,7 +67,7 @@ async function notify(title,message,url,source='github',category='githubRelease'
  }
  if(discordAllowed&&s.discordEnabled!==false&&s.webhookUrl&&/^https:\/\/discord\.com\/api\/webhooks\/\d+\//.test(s.webhookUrl)){
   const body=`**${title}**\n${message}\n${url||''}`;
-  try{const r=await fetch(s.webhookUrl,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({content:body.slice(0,1900),allowed_mentions:{parse:[]}})});if(!r.ok)console.warn('Discord HTTP',r.status);}catch(e){console.warn('Discord:',e);}
+  try{const r=await netFetch(s.webhookUrl,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({content:body.slice(0,1900),allowed_mentions:{parse:[]}})});if(!r.ok)console.warn('Discord HTTP',r.status);}catch(e){console.warn('Discord:',e);}
  }
 }
 async function recordProgress(value,name){
@@ -121,23 +123,27 @@ async function discoverProjects(){
 
 // GitHub Releases monitor: use each repository's public Atom feed.
 // The feed is polled without the REST API; only its newest entry is compared.
-async function monitorGithub(storage){
+async function monitorGithub(storage,bootstrap=false){
  let discovered=[];
  const discoveryErrors=[];
  try{discovered=await discoverProjects();}catch(e){discoveryErrors.push(`Project discovery: ${e.message||String(e)}`);await api.storage.local.set({projectDiscoveryError:e.message||String(e),projectDiscoveryLastCheck:Date.now()});}
  const repos=[...new Map([...REPOS,...discovered].map(r=>[K(r.owner,r.repo).toLowerCase(),r])).values()];
  const out={events:0,errors:discoveryErrors,successes:0,repoHealth:{}};
  const state={...(storage.githubReleaseState||{})};
- // One repository per alarm tick keeps requests staggered across the monitored list.
+ // On install/startup, perform a fast initial sweep of every repository.
+ // After the initial sweep, keep the normal one-repository-per-minute rotation.
  const cursor=Number(storage.githubRepoCursor)||0;
- const selected=repos.length?[repos[cursor%repos.length]]:[];
- await Promise.all(selected.map(async repo=>{
+ const selected=bootstrap?repos:(repos.length?[repos[cursor%repos.length]]:[]);
+ let nextIndex=0;
+ const worker=async()=>{while(true){
+  const repo=selected[nextIndex++];
+  if(!repo)return;
   const key=K(repo.owner,repo.repo);
   const repoUrl=`https://github.com/${repo.owner}/${repo.repo}`;
   const releasesUrl=`${repoUrl}/releases`;
   const feedUrl=`${repoUrl}/releases.atom`;
   try{
-   const response=await fetch(feedUrl,{method:'GET',headers:{'Accept':'application/atom+xml, application/xml, text/xml, */*'},credentials:'omit',redirect:'follow',cache:'no-store'});
+   const response=await netFetch(feedUrl,{method:'GET',headers:{'Accept':'application/atom+xml, application/xml, text/xml, */*'},credentials:'omit',redirect:'follow',cache:'no-store'});
    if(response.status===404){
     out.repoHealth[key]={ok:false,status:'unavailable',entries:0,lastError:Date.now(),error:'HTTP 404 — repositório não encontrado, privado ou inacessível',repoUrl,releasesUrl};
     return;
@@ -157,7 +163,8 @@ async function monitorGithub(storage){
    }
    state[key]={baseline:true,ids:[...(latest?.id?[latest.id]:[]),...(state[key]?.ids||[])].filter((v,i,a)=>a.indexOf(v)===i).slice(0,10)};
   }catch(e){out.errors.push(`${key}: ${e.message||String(e)}`);out.repoHealth[key]={ok:false,status:'error',lastError:Date.now(),error:e.message||String(e),repoUrl,releasesUrl};}
- }));
+ }};
+ await Promise.all(Array.from({length:Math.min(6,selected.length)},()=>worker()));
  const allRepoNames=[...new Set([...REPOS,...discovered].map(r=>K(r.owner,r.repo)))];
  await api.storage.local.set({githubReleaseState:state,githubRepoCursor:repos.length?(cursor+1)%repos.length:0,discoveredRepoCount:discovered.length,monitoredRepoCount:allRepoNames.length,monitoredRepositories:allRepoNames});
  return out;
@@ -264,8 +271,47 @@ async function monitorPortwatch(s){
  }catch(e){out.errors.push(`PortWatch ranking: ${e.message}`);}
  return out;
 }
+const CENTRAL_HISTORY_URL='https://raw.githubusercontent.com/Nicknrss/GTA-6-Notifier/main/data/history.json';
+async function syncCentralReleaseEvents(storage){
+ try{
+  const response=await fetch(`${CENTRAL_HISTORY_URL}?t=${Date.now()}`,{method:'GET',cache:'no-store',headers:{'Accept':'application/json'}});
+  if(!response.ok)throw new Error(`Central history HTTP ${response.status}`);
+  const data=await response.json();
+  const events=Array.isArray(data?.events)?data.events:[];
+  const known=new Set(Array.isArray(storage.centralEventIds)?storage.centralEventIds:[]);
+  if(!storage.centralSyncInitialized){
+   await api.storage.local.set({centralSyncInitialized:true,centralEventIds:events.slice().sort((a,b)=>String(b.timestamp||'').localeCompare(String(a.timestamp||''))).map(e=>e.id).filter(Boolean).slice(0,2000),centralHistoryLastSync:data.lastUpdated||new Date().toISOString()});
+   return {checked:events.length,notified:0,baseline:true,error:null};
+  }
+  const releaseState=storage.githubReleaseState||{};
+  const fresh=events.filter(e=>e?.id&&!known.has(e.id)&&e.source==='github'&&e.category==='githubRelease'&&!e.historical&&e.notify!==false)
+   .sort((a,b)=>String(a.timestamp||'').localeCompare(String(b.timestamp||'')));
+  let notified=0;
+  for(const event of fresh){
+   const match=String(event.url||'').match(/^https?:\/\/github\.com\/([^/]+\/[^/]+)\/releases/i);
+   const repo=match?.[1];
+   const alreadyLocal=repo&&releaseState[repo]?.ids?.includes(event.externalId);
+   if(!alreadyLocal){
+    await notify(event.title||'Novo Release no GitHub',event.message||'Um novo Release foi publicado.',event.url||'', 'github','githubRelease');
+    notified++;
+   }
+   known.add(event.id);
+  }
+  for(const event of events)if(event?.id)known.add(event.id);
+  await api.storage.local.set({centralEventIds:[...known].slice(-2000),centralHistoryLastSync:data.lastUpdated||new Date().toISOString(),centralHistoryError:null});
+  return {checked:events.length,notified,baseline:false,error:null};
+ }catch(error){
+  const message=error?.message||String(error);
+  await api.storage.local.set({centralHistoryError:message});
+  return {checked:0,notified:0,error:message};
+ }
+}
+
+
 let running=false,rerunRequested=false;
-async function poll(force=false){
+async function applySavedLanguage(){try{const saved=await api.storage.local.get('language');if(saved.language)globalThis.GTA6I18N?.setLocale?.(saved.language);}catch(e){console.warn('Language preference:',e);}}
+async function poll(force=false,bootstrap=false){
+ await applySavedLanguage();
  if(running){if(force)rerunRequested=true;while(running)await new Promise(resolve=>setTimeout(resolve,50));return;}
  running=true;
  try{
@@ -273,8 +319,10 @@ async function poll(force=false){
    rerunRequested=false;
    const s=await api.storage.local.get(null);if(s.enabled===false)break;
   let gh={events:0,errors:[],successes:0,repoHealth:{}},pw={events:0,errors:[],success:false};
-  try{gh=await monitorGithub(s);}catch(e){gh.errors.push(`GitHub: ${e.message||String(e)}`);}
+  try{gh=await monitorGithub(s,bootstrap);}catch(e){gh.errors.push(`GitHub: ${e.message||String(e)}`);}
   try{const fresh=await api.storage.local.get(null);pw=await monitorPortwatch(fresh);}catch(e){pw.errors.push(`PortWatch: ${e.message||String(e)}`);}
+  const central=await syncCentralReleaseEvents(await api.storage.local.get(null));
+  if(central.error)pw.errors.push(`Central history: ${central.error}`);
   const errors=[...gh.errors,...pw.errors];
   const oldHealth=(await api.storage.local.get('sourceHealth')).sourceHealth||{};
   const mergedRepos={...(oldHealth.repos||{}),...gh.repoHealth};
@@ -290,13 +338,29 @@ async function schedule(){
  // Chromium 120+ supports 0.5-minute alarms; use 1 minute for broad compatibility.
  api.alarms.create(ALARM,{periodInMinutes:Math.max(1,Math.min(60,Number(interval)||1)),delayInMinutes:0.1});
 }
+async function resendEventToDiscord(event){
+ const saved=await api.storage.local.get(['webhookUrl','discordManualSent']);
+ const webhookUrl=String(saved.webhookUrl||'').trim();
+ let parsed;try{parsed=new URL(webhookUrl);}catch{throw new Error(t('configureWebhook'));}
+ if(parsed.protocol!=='https:'||!['discord.com','discordapp.com'].includes(parsed.hostname)||!/^\/api\/webhooks\/\d+\//.test(parsed.pathname))throw new Error(t('configureWebhook'));
+ if(!event||typeof event!=='object'||!String(event.title||'').trim())throw new Error('Evento inválido.');
+ const key=String(event.id||event.url||`${event.timestamp||''}-${event.title||event.message||''}`).slice(0,500);
+ const sent=saved.discordManualSent&&typeof saved.discordManualSent==='object'?saved.discordManualSent:{};
+ if(sent[key])return {ok:true,duplicate:true,sentAt:sent[key]};
+ const body=`**${String(event.title).slice(0,300)}**\n${String(event.message||'').slice(0,1200)}\n${String(event.url||'').slice(0,500)}`;
+ const response=await netFetch(webhookUrl,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({content:body.slice(0,1900),allowed_mentions:{parse:[]}})});
+ if(!response.ok)throw new Error(`Discord HTTP ${response.status}`);
+ await api.storage.local.set({discordManualSent:{...sent,[key]:Date.now()}});return {ok:true,duplicate:false};
+}
 async function testDiscord(){
+ await applySavedLanguage();
  const {webhookUrl}=await api.storage.local.get('webhookUrl');
  if(!/^https:\/\/discord\.com\/api\/webhooks\/\d+\//.test(webhookUrl||''))throw new Error(t('configureWebhook'));
- const r=await fetch(webhookUrl,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({content:`**${t('discordTestTitle')}**\n${t('discordTestMessage')}`,allowed_mentions:{parse:[]}})});
+ const r=await netFetch(webhookUrl,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({content:`**${t('discordTestTitle')}**\n${t('discordTestMessage')}`,allowed_mentions:{parse:[]}})});
  if(!r.ok)throw new Error(`Discord HTTP ${r.status}`);return {ok:true};
 }
 async function testSystemNotification(){
+ await applySavedLanguage();
  if(!api.notifications?.create)throw new Error('Notifications API unavailable in this browser.');
  await api.notifications.create('gta6-test',{type:'basic',iconUrl:api.runtime.getURL('icon.png'),title:t('testNoticeTitle'),message:t('testNoticeMessage'),priority:2});
  return {ok:true};
@@ -306,14 +370,15 @@ api.runtime.onInstalled.addListener(async(details)=>{
  const defaults={enabled:true,interval:1,discordEnabled:true,systemNotificationsEnabled:true,alertPreferences:{githubRelease:true,portRanking:true,portGeneral:true},systemAlertPreferences:{githubRelease:true,portRanking:true,portGeneral:true},discordAlertPreferences:{githubRelease:true,portRanking:true,portGeneral:true},eventHistory:[],progressHistory:[]};
  if(details.reason==='install')await api.storage.local.set({...defaults,...existing});
  else {const missing={};for(const [k,v] of Object.entries(defaults))if(existing[k]===undefined)missing[k]=v;if(Object.keys(missing).length)await api.storage.local.set(missing);}
- await schedule();await poll();
+ await schedule();await poll(false,true);
 });
-api.runtime.onStartup.addListener(async()=>{await schedule();await poll();});
+api.runtime.onStartup.addListener(async()=>{await schedule();await poll(false,true);});
 api.alarms.onAlarm.addListener(a=>{if(a.name===ALARM)poll();});
 api.storage.onChanged.addListener((c,area)=>{if(area==='local'&&c.interval)schedule();});
 api.runtime.onMessage.addListener((m,s,reply)=>{
  if(m?.type==='DOWNLOAD_UPDATE'){(async()=>{try{if(!m.url||!/^https:\/\//i.test(m.url))throw new Error('Invalid download URL');const result=await api.downloads.download({url:m.url,filename:String(m.filename||'GTA-6-Notifier-Extension-update.zip').replace(/[\\/:*?\"<>|]/g,'_'),saveAs:true,conflictAction:'uniquify'});reply({ok:true,downloadId:result});}catch(e){reply({ok:false,error:e.message||String(e)});}})();return true;}
  if(m?.type==='CHECK_NOW'){poll(true).then(()=>api.storage.local.get(['lastCheck','lastError','lastEventCount','lastCheckedCount','lastGithubEvents','lastPortwatchEvents'])).then(reply).catch(e=>reply({lastError:String(e)}));return true;}
+ if(m?.type==='RESEND_EVENT_DISCORD'){resendEventToDiscord(m.event).then(reply).catch(e=>reply({ok:false,error:e.message||String(e)}));return true;}
  if(m?.type==='TEST_DISCORD'){testDiscord().then(reply).catch(e=>reply({ok:false,error:e.message||String(e)}));return true;}
  if(m?.type==='TEST_NOTIFICATION'||m?.type==='TEST_WINDOWS'){testSystemNotification().then(reply).catch(e=>reply({ok:false,error:e.message||String(e)}));return true;}
  if(m?.type==='GET_DASHBOARD'){api.storage.local.get(null).then(reply).catch(e=>reply({error:String(e)}));return true;}
