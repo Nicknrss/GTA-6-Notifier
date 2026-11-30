@@ -1,10 +1,10 @@
 name: GTA 6 Notifier — Central Monitor
 
 on:
-  # Backup schedule. Cloudflare Cron independently dispatches this workflow
-  # every five minutes to avoid relying on GitHub's best-effort schedule queue.
+  # GitHub scheduled workflows have a 5-minute minimum interval.
+  # Cloudflare independently dispatches this workflow every 2 minutes.
   schedule:
-    - cron: "7,22,37,52 * * * *"
+    - cron: "*/5 * * * *"
   workflow_dispatch:
     inputs:
       source:
