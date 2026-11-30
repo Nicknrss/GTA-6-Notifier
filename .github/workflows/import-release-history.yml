@@ -1,4 +1,4 @@
-ame: GTA 6 Notifier — One-time Release History Import
+name: GTA 6 Notifier — One-time Release History Import
 
 on:
   workflow_dispatch:
