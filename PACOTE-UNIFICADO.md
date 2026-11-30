@@ -1,11 +1,12 @@
-# GTA 6 Notifier 3.0.0 — pacote unificado
+# GTA 6 Notifier 3.0.0 — pacote unificado corrigido
 
-- `extension/chromium`: extensão para Chrome, Edge, Brave e outros navegadores Chromium.
-- `extension/firefox`: extensão para Firefox.
-- `desktop/GTA-6-Notifier-Desktop-3.0.0/app`: código-fonte do aplicativo Electron para Windows.
-- `scripts`: monitor central e importador histórico.
-- `data`: JSONs centrais consumidos pelos clientes.
-- `cloudflare/push-worker`: Worker opcional de Push/dispatch.
-- `pwa`: painel web/mobile.
+- `desktop/GTA-6-Notifier-Desktop-3.0.0/app`: aplicativo Electron para Windows.
+- `extension/chromium`: extensão Chromium.
+- `extension/firefox`: extensão Firefox.
+- `pwa`: Progressive Web App.
+- `data`: histórico central, catálogo GitHub, PortWatch e backup bruto de migração.
+- `.github/workflows`: monitoramento e importação histórica.
+- `cloudflare/push-worker`: Worker de Push.
+- `scripts`: monitor e importador histórico.
 
-Para carregar a extensão, selecione a pasta do navegador que contém `manifest.json`. Para gerar o Desktop, use Node.js 20+ e execute `npm ci` e `npm run dist` na pasta `desktop/GTA-6-Notifier-Desktop-3.0.0/app`, em Windows.
+O Desktop e as extensões compartilham o mesmo contrato de dados central. Para instalar a extensão, carregue a pasta correspondente que contém `manifest.json`. Para compilar o Desktop, use Node.js 20+ e execute `npm ci` e `npm run dist` na pasta `desktop/GTA-6-Notifier-Desktop-3.0.0/app`, em Windows.

@@ -1,27 +1,12 @@
-# Automation notes | Notas de automação — GTA Notifier 1.0.0
+GTA 6 NOTIFIER 3.0.0 — BUILD CORRIGIDA
 
-## Important | Importante
+REPOSITÓRIO COMPLETO: contém desktop, extension/chromium, extension/firefox, PWA, data, workflows GitHub Actions, Cloudflare Worker e scripts.
 
-This document describes an optional Cloudflare-to-GitHub Actions trigger. Apply it only if the corresponding Cron Trigger and token-based workflow dispatch are part of the deployment you intend to use. Do not replace existing secrets or KV bindings without checking the live Worker configuration first.
+EXTENSÃO CHROMIUM: carregar sem compactação a pasta extension/chromium em chrome://extensions ou edge://extensions com Modo do desenvolvedor ativado.
+EXTENSÃO FIREFOX: carregar temporariamente extension/firefox em about:debugging#/runtime/this-firefox; para distribuição permanente, assinar/publicar no canal apropriado.
+DESKTOP: Windows x64; entrar em desktop/GTA-6-Notifier-Desktop-3.0.0/app, executar npm ci e npm run dist.
+PWA: publicar a pasta pwa em hospedagem HTTPS.
 
-Este documento descreve um disparo opcional da Cloudflare para o GitHub Actions. Aplique-o somente se o Cron Trigger correspondente e o disparo do workflow por token fizerem parte da publicação desejada. Não substitua secrets existentes nem vínculos KV sem conferir primeiro a configuração ativa do Worker.
+GITHUB: enviar o conteúdo desta pasta para a raiz de Nicknrss/GTA-6-Notifier, preservando .github. Configurar os secrets/variables documentados em cloudflare/push-worker e workflows. Executar o workflow de importação histórica uma vez e depois o monitor central.
 
-## GitHub token | Token do GitHub
-
-Create a fine-grained personal access token restricted to the `GTA-6-Notifier` repository, with only the Actions permission required to dispatch the workflow. Store it as a Cloudflare Worker secret named `GITHUB_ACTIONS_TOKEN`. Never paste the token into chat, source code, or committed files.
-
-Crie um token de acesso pessoal fine-grained restrito ao repositório `GTA-6-Notifier`, com somente a permissão Actions necessária para disparar o workflow. Armazene-o como secret do Cloudflare Worker chamado `GITHUB_ACTIONS_TOKEN`. Nunca cole o token no chat, no código-fonte ou em arquivos versionados.
-
-## Deploy and validate | Publicar e validar
-
-Use the existing deployment instructions for `cloudflare/push-worker`. After deployment, verify the configured Cron Trigger and inspect the GitHub Actions run history to confirm successful workflow dispatch and monitor completion.
-
-Use as instruções de publicação existentes de `cloudflare/push-worker`. Depois da publicação, verifique o Cron Trigger configurado e confira o histórico de execuções do GitHub Actions para confirmar o disparo do workflow e a conclusão bem-sucedida do monitor.
-
-## Preserve existing infrastructure | Preserve a infraestrutura existente
-
-Do not rotate or replace VAPID keys, `DISPATCH_SECRET`, or the existing KV namespace unless intentionally performing a coordinated migration. Keep all credentials in secret storage.
-
-Não altere nem substitua as chaves VAPID, `DISPATCH_SECRET` ou o namespace KV existente, a menos que esteja realizando intencionalmente uma migração coordenada. Mantenha todas as credenciais em armazenamento de secrets.
-
-**Version / Versão: 1.0.0**
+Não há credenciais embutidas. A publicação no GitHub e o deploy Cloudflare não foram executados por este pacote.

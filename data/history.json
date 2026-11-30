@@ -1,7 +1,1364 @@
 {
-  "schemaVersion": 1,
-  "lastUpdated": "2026-11-29T09:22:47Z",
+  "schemaVersion": 2,
+  "lastUpdated": "2026-11-30T02:17:22.963Z",
   "events": [
+    {
+      "category": "githubRelease",
+      "id": "1795999587945-i6zeeh",
+      "message": "v0.7.4 - Wave 13C-1 validation snapshot\nRepositório: lepotane/VIctory-leonida",
+      "source": "github",
+      "timestamp": "2026-11-30T00:46:27Z",
+      "title": "🚀 NOVO RELEASE — VIctory-leonida",
+      "url": "https://github.com/lepotane/VIctory-leonida/releases/tag/v0.7.4",
+      "historical": true,
+      "notify": false
+    },
+    {
+      "category": "githubRelease",
+      "id": "1795995687973-1qxr34",
+      "message": "v0.7.3 - Wave 13B-4\nRepositório: lepotane/VIctory-leonida",
+      "source": "github",
+      "timestamp": "2026-11-29T23:41:27Z",
+      "title": "🚀 NOVO RELEASE — VIctory-leonida",
+      "url": "https://github.com/lepotane/VIctory-leonida/releases/tag/v0.7.3",
+      "historical": true,
+      "notify": false
+    },
+    {
+      "category": "githubRelease",
+      "id": "1795992988830-swrig8",
+      "message": "v2026.11.29.05\nRepositório: trustno1-coder/VIctory-NVIDIA",
+      "source": "github",
+      "timestamp": "2026-11-29T22:56:28Z",
+      "title": "🚀 NOVO RELEASE — VIctory-NVIDIA",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/releases/tag/v2026.11.29.05",
+      "historical": true,
+      "notify": false
+    },
+    {
+      "category": "githubRelease",
+      "id": "1795985189218-msnry7",
+      "message": "v2026.11.29.04\nRepositório: trustno1-coder/VIctory-NVIDIA",
+      "source": "github",
+      "timestamp": "2026-11-29T20:46:29Z",
+      "title": "🚀 NOVO RELEASE — VIctory-NVIDIA",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/releases/tag/v2026.11.29.04",
+      "historical": true,
+      "notify": false
+    },
+    {
+      "category": "githubRelease",
+      "id": "1795981288802-3tyztq",
+      "message": "v2026.11.29.03\nRepositório: trustno1-coder/VIctory-NVIDIA",
+      "source": "github",
+      "timestamp": "2026-11-29T19:41:28Z",
+      "title": "🚀 NOVO RELEASE — VIctory-NVIDIA",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/releases/tag/v2026.11.29.03",
+      "historical": true,
+      "notify": false
+    },
+    {
+      "category": "githubRelease",
+      "id": "1795977388399-jcqerz",
+      "message": "v2026.11.29.02\nRepositório: trustno1-coder/VIctory-NVIDIA",
+      "source": "github",
+      "timestamp": "2026-11-29T18:36:28Z",
+      "title": "🚀 NOVO RELEASE — VIctory-NVIDIA",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/releases/tag/v2026.11.29.02",
+      "historical": true,
+      "notify": false
+    },
+    {
+      "category": "githubRelease",
+      "id": "1795968927820-xh7xbd",
+      "message": "i95 0.5.2\nRepositório: DesignWithTommy/i95-GTA6-PC-Launcher",
+      "source": "github",
+      "timestamp": "2026-11-29T16:15:27Z",
+      "title": "🚀 NOVO RELEASE — i95-GTA6-PC-Launcher",
+      "url": "https://github.com/DesignWithTommy/i95-GTA6-PC-Launcher/releases/tag/v0.5.2",
+      "historical": true,
+      "notify": false
+    },
+    {
+      "category": "githubRelease",
+      "id": "1795966527913-rjvs9s",
+      "message": "PercyScarlett v1.0.1\nRepositório: rpatty-dev/PercyScarlett",
+      "source": "github",
+      "timestamp": "2026-11-29T15:35:27Z",
+      "title": "🚀 NOVO RELEASE — PercyScarlett",
+      "url": "https://github.com/rpatty-dev/PercyScarlett/releases/tag/v1.0.1",
+      "historical": true,
+      "notify": false
+    },
+    {
+      "category": "githubRelease",
+      "id": "1795961128031-6i44tl",
+      "message": "i95 0.4.18\nRepositório: DesignWithTommy/i95-GTA6-PC-Launcher",
+      "source": "github",
+      "timestamp": "2026-11-29T14:05:28Z",
+      "title": "🚀 NOVO RELEASE — i95-GTA6-PC-Launcher",
+      "url": "https://github.com/DesignWithTommy/i95-GTA6-PC-Launcher/releases/tag/v0.4.18",
+      "historical": true,
+      "notify": false
+    },
+    {
+      "category": "githubRelease",
+      "id": "1795957107894-0cb8hq",
+      "message": "i95 0.4.17\nRepositório: DesignWithTommy/i95-GTA6-PC-Launcher",
+      "source": "github",
+      "timestamp": "2026-11-29T12:58:27Z",
+      "title": "🚀 NOVO RELEASE — i95-GTA6-PC-Launcher",
+      "url": "https://github.com/DesignWithTommy/i95-GTA6-PC-Launcher/releases/tag/v0.4.17",
+      "historical": true,
+      "notify": false
+    },
+    {
+      "id": "bf182adb052f4dc859c97bda",
+      "timestamp": "2026-11-29T09:22:47Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: sammwyy/xvalkyrie",
+      "message": "sammwyy/xvalkyrie — Full Changelog : 0.0.12...0.1.0",
+      "url": "https://github.com/sammwyy/xvalkyrie/releases/tag/0.1.0",
+      "externalId": "tag:github.com,2008:Repository/1464807522/0.1.0",
+      "sourceRecordIds": [
+        "1795935027987-mbambv",
+        "bf182adb052f4dc859c97bda",
+        "central-release:tag:github.com,2008:Repository/1464807522/0.1.0"
+      ],
+      "historical": true,
+      "notify": false
+    },
+    {
+      "id": "a10d154831d25582635a00d5",
+      "timestamp": "2026-11-29T09:22:47Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: sammwyy/xvalkyrie",
+      "message": "sammwyy/xvalkyrie — chore: bump version to 0.0.12",
+      "url": "https://github.com/sammwyy/xvalkyrie/releases/tag/0.0.12",
+      "externalId": "tag:github.com,2008:Repository/1464807522/0.0.12",
+      "sourceRecordIds": [
+        "a10d154831d25582635a00d5",
+        "central-release:tag:github.com,2008:Repository/1464807522/0.0.12"
+      ],
+      "historical": true,
+      "notify": false
+    },
+    {
+      "id": "a70343505c58f7c940c0f81f",
+      "timestamp": "2026-11-29T09:22:47Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: trustno1-coder/VIctory-NVIDIA",
+      "message": "trustno1-coder/VIctory-NVIDIA — VIctory-NVIDIA v2026.11.29.01 The biggest release so far: 490 community pull requests from 170 contributors , merged with their original commits so everyone keeps credit. Thank you all. Highlights Ray tracing is much faster. With ray tracing on we now see 25+ ",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/releases/tag/v2026.11.29.01",
+      "externalId": "tag:github.com,2008:Repository/1472451283/v2026.11.29.01",
+      "sourceRecordIds": [
+        "1795942288459-flid4r",
+        "a70343505c58f7c940c0f81f",
+        "central-release:tag:github.com,2008:Repository/1472451283/v2026.11.29.01"
+      ],
+      "historical": true,
+      "notify": false
+    },
+    {
+      "category": "githubRelease",
+      "id": "1795925907886-uptvju",
+      "message": "i95 0.4.14\nRepositório: DesignWithTommy/i95-GTA6-PC-Launcher",
+      "source": "github",
+      "timestamp": "2026-11-29T04:18:27Z",
+      "title": "🚀 NOVO RELEASE — i95-GTA6-PC-Launcher",
+      "url": "https://github.com/DesignWithTommy/i95-GTA6-PC-Launcher/releases/tag/v0.4.14",
+      "historical": true,
+      "notify": false
+    },
+    {
+      "category": "githubRelease",
+      "id": "1795922007842-mh0haw",
+      "message": "v0.1.2\nRepositório: 0v3rr/Tequesta",
+      "source": "github",
+      "timestamp": "2026-11-29T03:13:27Z",
+      "title": "🚀 NOVO RELEASE — Tequesta",
+      "url": "https://github.com/0v3rr/Tequesta/releases/tag/v0.1.2",
+      "historical": true,
+      "notify": false
+    },
+    {
+      "category": "githubRelease",
+      "id": "1795921947911-9sk24h",
+      "message": "i95 v0.4.13\nRepositório: DesignWithTommy/i95-GTA6-PC-Launcher",
+      "source": "github",
+      "timestamp": "2026-11-29T03:12:27Z",
+      "title": "🚀 NOVO RELEASE — i95-GTA6-PC-Launcher",
+      "url": "https://github.com/DesignWithTommy/i95-GTA6-PC-Launcher/releases/tag/v0.4.13",
+      "historical": true,
+      "notify": false
+    },
+    {
+      "category": "githubRelease",
+      "id": "1795918095494-ex3hcs",
+      "message": "Tequesta v0.1.0 : Native Vice Launcher, Unified Overlay & Victory-NVIDIA Backend\nRepository: 0v3rr/Tequesta",
+      "source": "github",
+      "timestamp": "2026-11-29T02:08:15Z",
+      "title": "🚀 NEW RELEASE — Tequesta",
+      "url": "https://github.com/0v3rr/Tequesta/releases/tag/v0.1.0",
+      "historical": true,
+      "notify": false
+    },
+    {
+      "id": "7c2e23c5a652c56498d4dae7",
+      "timestamp": "2026-11-29T01:27:26Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: sammwyy/xvalkyrie",
+      "message": "sammwyy/xvalkyrie — Full Changelog : 0.0.10...0.0.11",
+      "url": "https://github.com/sammwyy/xvalkyrie/releases/tag/0.0.11",
+      "externalId": "tag:github.com,2008:Repository/1464807522/0.0.11",
+      "sourceRecordIds": [
+        "7c2e23c5a652c56498d4dae7",
+        "central-release:tag:github.com,2008:Repository/1464807522/0.0.11"
+      ],
+      "historical": true,
+      "notify": false
+    },
+    {
+      "id": "ad8fa82c7746542cdbf321e6",
+      "timestamp": "2026-11-29T01:27:26Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: sammwyy/xvalkyrie",
+      "message": "sammwyy/xvalkyrie — chore: bump version to 0.0.10",
+      "url": "https://github.com/sammwyy/xvalkyrie/releases/tag/0.0.10",
+      "externalId": "tag:github.com,2008:Repository/1464807522/0.0.10",
+      "sourceRecordIds": [
+        "ad8fa82c7746542cdbf321e6",
+        "central-release:tag:github.com,2008:Repository/1464807522/0.0.10"
+      ],
+      "historical": true,
+      "notify": false
+    },
+    {
+      "id": "1b015cf411080468c1043ae4",
+      "timestamp": "2026-11-28T20:21:07Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "v0.5.0 -- every import binds, and the TLS fixup is proven",
+      "message": "p-portela/SCARAB — Since v0.4.0: chad.dll, xapu.dll and AcpHal.dll exist as named shims. They refuse -- the hardware is not on a PC -- but they no longer vanish into anonymous trampolines, so \"0 stubbed\" now means something: all 587 of the title's imports bind to a named module.",
+      "url": "https://github.com/p-portela/SCARAB/releases/tag/v0.5.0",
+      "externalId": "tag:github.com,2008:Repository/1466572492/v0.5.0",
+      "sourceRecordIds": [
+        "1b015cf411080468c1043ae4",
+        "central-release:tag:github.com,2008:Repository/1466572492/v0.5.0"
+      ],
+      "historical": true,
+      "notify": false
+    },
+    {
+      "id": "9effb1ff29c800b0b18064a3",
+      "timestamp": "2026-11-28T20:21:07Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "v0.4.0 -- the title executes and every import binds",
+      "message": "p-portela/SCARAB — Since v0.3.0: G10 runs the real console image instead of only listing it. It maps, binds 587 imports across 68 modules, calls into our GameInput shim, initialises the GDK user family and terminates. The fault it dies on is reported, not hidden. The console ext",
+      "url": "https://github.com/p-portela/SCARAB/releases/tag/v0.4.0",
+      "externalId": "tag:github.com,2008:Repository/1466572492/v0.4.0",
+      "sourceRecordIds": [
+        "9effb1ff29c800b0b18064a3",
+        "central-release:tag:github.com,2008:Repository/1466572492/v0.4.0"
+      ],
+      "historical": true,
+      "notify": false
+    },
+    {
+      "id": "7ff462e9e19656f661b4edf8",
+      "timestamp": "2026-11-28T20:21:07Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: trustno1-coder/VIctory-NVIDIA",
+      "message": "trustno1-coder/VIctory-NVIDIA — victory.exe v2026.11.28.03 Put victory.exe beside game_scarlett_master.exe and double-click it, as before. This is a quick release to get mouse and keyboard working properly. A lot of fixes for open issues are coming in the next release, but it will be a while",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/releases/tag/v2026.11.28.03",
+      "externalId": "tag:github.com,2008:Repository/1472451283/v2026.11.28.03",
+      "sourceRecordIds": [
+        "7ff462e9e19656f661b4edf8",
+        "central-release:tag:github.com,2008:Repository/1472451283/v2026.11.28.03"
+      ],
+      "historical": true,
+      "notify": false
+    },
+    {
+      "id": "280d96668c506044c07dadac",
+      "timestamp": "2026-11-28T20:21:07Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: trustno1-coder/VIctory-NVIDIA",
+      "message": "trustno1-coder/VIctory-NVIDIA — victory.exe v2026.11.28.02 Put victory.exe beside game_scarlett_master.exe and double-click it, as before. New Mouse and keyboard (by ItsMK1, from VIctory-MnK-patches ): F1, MOUSE AND KEYBOARD, ON , then SAVE AND RESTART NOW. Mouse for the camera, WASD to move",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/releases/tag/v2026.11.28.02",
+      "externalId": "tag:github.com,2008:Repository/1472451283/v2026.11.28.02",
+      "sourceRecordIds": [
+        "280d96668c506044c07dadac",
+        "central-release:tag:github.com,2008:Repository/1472451283/v2026.11.28.02"
+      ],
+      "historical": true,
+      "notify": false
+    },
+    {
+      "id": "98420c525b363e99c293df67",
+      "timestamp": "2026-11-28T12:16:39Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: trustno1-coder/VIctory-NVIDIA",
+      "message": "trustno1-coder/VIctory-NVIDIA — victory.exe v2026.11.28.01 Put victory.exe beside game_scarlett_master.exe and double-click it, as before. New Series S picture size in F1. With CONSOLE set to Series S, the menu shows SERIES S PICTURE in place of SERIES X PICTURE: 1920X1080 (DLAA) , 1280X720 ",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/releases/tag/v2026.11.28.01",
+      "externalId": "tag:github.com,2008:Repository/1472451283/v2026.11.28.01",
+      "sourceRecordIds": [
+        "98420c525b363e99c293df67",
+        "central-release:tag:github.com,2008:Repository/1472451283/v2026.11.28.01"
+      ],
+      "historical": true,
+      "notify": false
+    },
+    {
+      "id": "1954ecdb52389b7cb19cffc1",
+      "timestamp": "2026-11-28T03:22:38Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: trustno1-coder/VIctory-NVIDIA",
+      "message": "trustno1-coder/VIctory-NVIDIA — victory.exe v2026.11.27.10 Put victory.exe beside game_scarlett_master.exe and double-click it, as before. Fixed Stuck at 14 fps ( #515 , #574 ): frame generation is no longer made ready at every start. A start without it now plays at full speed, first run inc",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/releases/tag/v2026.11.27.10",
+      "externalId": "tag:github.com,2008:Repository/1472451283/v2026.11.27.10",
+      "sourceRecordIds": [
+        "1954ecdb52389b7cb19cffc1",
+        "central-release:tag:github.com,2008:Repository/1472451283/v2026.11.27.10"
+      ],
+      "historical": true,
+      "notify": false
+    },
+    {
+      "id": "aed1b79d3df211be2f4da9b7",
+      "timestamp": "2026-11-28T02:11:48Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "OpenScarlett v0.6.0-alpha (Early Portable Hardware Test Bundle)",
+      "message": "californiaAlmonds/OpenScarlett — OpenScarlett v0.6.0-alpha — All-in-One Native GUI + Portable Windows x64 Hardware Test Bundle Zero coding or Visual Studio required! Launch unpacked Xbox GDK packages, inspect PE32+ binaries, or run the 60-second hardware compatibility suite right from our bra",
+      "url": "https://github.com/californiaAlmonds/OpenScarlett/releases/tag/v0.6.0-alpha",
+      "externalId": "tag:github.com,2008:Repository/1466630994/v0.6.0-alpha",
+      "sourceRecordIds": [
+        "aed1b79d3df211be2f4da9b7",
+        "central-release:tag:github.com,2008:Repository/1466630994/v0.6.0-alpha"
+      ],
+      "historical": true,
+      "notify": false
+    },
+    {
+      "id": "5b208c00e6756c2faf728c66",
+      "timestamp": "2026-11-28T02:11:48Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "OpenScarlett v0.5.0-alpha (Early Portable Hardware Test Bundle)",
+      "message": "californiaAlmonds/OpenScarlett — OpenScarlett v0.5.0-alpha — All-in-One Native GUI + Portable Windows x64 Hardware Test Bundle Zero coding or Visual Studio required! Launch unpacked Xbox GDK packages, inspect PE32+ binaries, or run the 60-second hardware compatibility suite right from our bra",
+      "url": "https://github.com/californiaAlmonds/OpenScarlett/releases/tag/v0.5.0-alpha",
+      "externalId": "tag:github.com,2008:Repository/1466630994/v0.5.0-alpha",
+      "sourceRecordIds": [
+        "5b208c00e6756c2faf728c66",
+        "central-release:tag:github.com,2008:Repository/1466630994/v0.5.0-alpha"
+      ],
+      "historical": true,
+      "notify": false
+    },
+    {
+      "id": "0cddb218cc060dfa040844f7",
+      "timestamp": "2026-11-28T02:11:48Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "OpenScarlett v0.4.1-alpha (Early Portable Hardware Test Bundle)",
+      "message": "californiaAlmonds/OpenScarlett — OpenScarlett v0.4.1-alpha — All-in-One Native GUI + Portable Windows x64 Hardware Test Bundle Zero coding or Visual Studio required! Launch unpacked Xbox GDK packages, inspect PE32+ binaries, or run the 60-second hardware compatibility suite right from our bra",
+      "url": "https://github.com/californiaAlmonds/OpenScarlett/releases/tag/v0.4.1-alpha",
+      "externalId": "tag:github.com,2008:Repository/1466630994/v0.4.1-alpha",
+      "sourceRecordIds": [
+        "0cddb218cc060dfa040844f7",
+        "central-release:tag:github.com,2008:Repository/1466630994/v0.4.1-alpha"
+      ],
+      "historical": true,
+      "notify": false
+    },
+    {
+      "id": "53b080de31fdbb9f64a946f5",
+      "timestamp": "2026-11-28T02:11:48Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "OpenScarlett v0.4.0-alpha (Early Portable Hardware Test Bundle)",
+      "message": "californiaAlmonds/OpenScarlett — OpenScarlett v0.4.0-alpha — All-in-One Native GUI + Portable Windows x64 Hardware Test Bundle Zero coding or Visual Studio required! Launch unpacked Xbox GDK packages, inspect PE32+ binaries, or run the 60-second hardware compatibility suite right from our bra",
+      "url": "https://github.com/californiaAlmonds/OpenScarlett/releases/tag/v0.4.0-alpha",
+      "externalId": "tag:github.com,2008:Repository/1466630994/v0.4.0-alpha",
+      "sourceRecordIds": [
+        "53b080de31fdbb9f64a946f5",
+        "central-release:tag:github.com,2008:Repository/1466630994/v0.4.0-alpha"
+      ],
+      "historical": true,
+      "notify": false
+    },
+    {
+      "id": "0d9feeb9b3260ce79753ffbf",
+      "timestamp": "2026-11-28T02:11:48Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "OpenScarlett v0.3.1-alpha (Early Portable Hardware Test Bundle)",
+      "message": "californiaAlmonds/OpenScarlett — OpenScarlett v0.3.1-alpha — Portable Windows x64 Hardware Test Bundle Zero coding or Visual Studio required! Help us test OpenScarlett across real PC GPUs (NVIDIA RTX, AMD RDNA2/3/4, Intel Arc/iGPU) and Windows 10/11 builds: Download $zipName below and extract",
+      "url": "https://github.com/californiaAlmonds/OpenScarlett/releases/tag/v0.3.1-alpha",
+      "externalId": "tag:github.com,2008:Repository/1466630994/v0.3.1-alpha",
+      "sourceRecordIds": [
+        "0d9feeb9b3260ce79753ffbf",
+        "central-release:tag:github.com,2008:Repository/1466630994/v0.3.1-alpha"
+      ],
+      "historical": true,
+      "notify": false
+    },
+    {
+      "id": "4fd3295b258b4ab65804c24e",
+      "timestamp": "2026-11-28T02:11:48Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "OpenScarlett v0.3.0-alpha (Early Portable Hardware Test Bundle)",
+      "message": "californiaAlmonds/OpenScarlett — OpenScarlett v0.3.0-alpha — Portable Windows x64 Hardware Test Bundle Zero coding or Visual Studio required! Help us test OpenScarlett across real PC GPUs (NVIDIA RTX, AMD RDNA2/3/4, Intel Arc/iGPU) and Windows 10/11 builds: Download $zipName below and extract",
+      "url": "https://github.com/californiaAlmonds/OpenScarlett/releases/tag/v0.3.0-alpha",
+      "externalId": "tag:github.com,2008:Repository/1466630994/v0.3.0-alpha",
+      "sourceRecordIds": [
+        "4fd3295b258b4ab65804c24e",
+        "central-release:tag:github.com,2008:Repository/1466630994/v0.3.0-alpha"
+      ],
+      "historical": true,
+      "notify": false
+    },
+    {
+      "id": "8c42ee30e2deb40e7a424e0d",
+      "timestamp": "2026-11-28T02:11:48Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "OpenScarlett v0.2.1-alpha (Early Portable Hardware Test Bundle)",
+      "message": "californiaAlmonds/OpenScarlett — OpenScarlett v0.2.1-alpha — Portable Windows x64 Hardware Test Bundle Zero coding or Visual Studio required! Help us test OpenScarlett across real PC GPUs (NVIDIA RTX, AMD RDNA2/3, Intel Arc/iGPU) and Windows 10/11 builds: Download $zipName below and extract i",
+      "url": "https://github.com/californiaAlmonds/OpenScarlett/releases/tag/v0.2.1-alpha",
+      "externalId": "tag:github.com,2008:Repository/1466630994/v0.2.1-alpha",
+      "sourceRecordIds": [
+        "8c42ee30e2deb40e7a424e0d",
+        "central-release:tag:github.com,2008:Repository/1466630994/v0.2.1-alpha"
+      ],
+      "historical": true,
+      "notify": false
+    },
+    {
+      "id": "dbd78eef386d66c11837ba4a",
+      "timestamp": "2026-11-28T02:11:48Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "OpenScarlett v0.2.0-alpha (Early Portable Hardware Test Bundle)",
+      "message": "californiaAlmonds/OpenScarlett — OpenScarlett v0.2.0-alpha — Portable Windows x64 Hardware Test Bundle Zero coding or Visual Studio required! Help us test OpenScarlett across real PC GPUs (NVIDIA RTX, AMD RDNA2/3, Intel Arc/iGPU) and Windows 10/11 builds: Download $zipName below and extract i",
+      "url": "https://github.com/californiaAlmonds/OpenScarlett/releases/tag/v0.2.0-alpha",
+      "externalId": "tag:github.com,2008:Repository/1466630994/v0.2.0-alpha",
+      "sourceRecordIds": [
+        "central-release:tag:github.com,2008:Repository/1466630994/v0.2.0-alpha",
+        "dbd78eef386d66c11837ba4a"
+      ],
+      "historical": true,
+      "notify": false
+    },
+    {
+      "id": "ba753f294c9ff18907b1666d",
+      "timestamp": "2026-11-28T02:11:48Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: edupode/anyxboxseries",
+      "message": "edupode/anyxboxseries — Windows x64 portable preview Includes the Signal Run Windows sample, GameInput device hot-plug tracking for up to four gamepads, and a read-only index of GTA RPF UI resource metadata. Verified Windows Release regression: CTest 19/19, covering the hardware adap",
+      "url": "https://github.com/edupode/anyxboxseries/releases/tag/v0.4.0-preview.4",
+      "externalId": "tag:github.com,2008:Repository/1465981395/v0.4.0-preview.4",
+      "sourceRecordIds": [
+        "ba753f294c9ff18907b1666d",
+        "central-release:tag:github.com,2008:Repository/1465981395/v0.4.0-preview.4"
+      ],
+      "historical": true,
+      "notify": false
+    },
+    {
+      "id": "82fb8783f7490a0bca08e925",
+      "timestamp": "2026-11-28T02:11:48Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: edupode/anyxboxseries",
+      "message": "edupode/anyxboxseries — Windows x64 portable preview Signal Run reads D-pad and A/B/Y input through Windows GameInput, with XInput fallback. Added GameInput button mapping and startup tracing coverage. The portable package includes the edupode attribution and Microsoft sample API-ref",
+      "url": "https://github.com/edupode/anyxboxseries/releases/tag/v0.4.0-preview.3",
+      "externalId": "tag:github.com,2008:Repository/1465981395/v0.4.0-preview.3",
+      "sourceRecordIds": [
+        "82fb8783f7490a0bca08e925",
+        "central-release:tag:github.com,2008:Repository/1465981395/v0.4.0-preview.3"
+      ],
+      "historical": true,
+      "notify": false
+    },
+    {
+      "id": "48cf639d8646a4388064483b",
+      "timestamp": "2026-11-28T02:11:48Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: edupode/anyxboxseries",
+      "message": "edupode/anyxboxseries — AnyXboxSeries Windows x64 preview This portable package contains the Direct3D 12 startup and presentation probes, the Signal Run sample, shader diagnostics, documentation, and attribution/license files. Verified on this build CTest: 16/16 passed. Python toolin",
+      "url": "https://github.com/edupode/anyxboxseries/releases/tag/v0.4.0-preview.2",
+      "externalId": "tag:github.com,2008:Repository/1465981395/v0.4.0-preview.2",
+      "sourceRecordIds": [
+        "48cf639d8646a4388064483b",
+        "central-release:tag:github.com,2008:Repository/1465981395/v0.4.0-preview.2"
+      ],
+      "historical": true,
+      "notify": false
+    },
+    {
+      "id": "c3ef69c3afa1bc038936745a",
+      "timestamp": "2026-11-28T02:11:48Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "AnyXboxSeries v0.4.0-preview.1 Windows x64",
+      "message": "edupode/anyxboxseries — Windows x64 preview Inspect DXBC and DXIL parts, extract FSSM, and translate a bounded subset of RDNA 2 scalar instructions to HLSL. Compile and run cs_6_6 compute on Direct3D 12 using Microsoft DXC. The DXR probe builds and clones a triangle BLAS, builds its ",
+      "url": "https://github.com/edupode/anyxboxseries/releases/tag/v0.4.0-preview.1",
+      "externalId": "tag:github.com,2008:Repository/1465981395/v0.4.0-preview.1",
+      "sourceRecordIds": [
+        "c3ef69c3afa1bc038936745a",
+        "central-release:tag:github.com,2008:Repository/1465981395/v0.4.0-preview.1"
+      ],
+      "historical": true,
+      "notify": false
+    },
+    {
+      "id": "12777bdcb0a182470f4adfd8",
+      "timestamp": "2026-11-28T02:11:48Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "AnyXboxSeries v0.3.1 — Windows x64 preview",
+      "message": "edupode/anyxboxseries — Portable Windows x64 preview This portable build adds a one-click Start-SignalRun.cmd launcher. Extract the ZIP and double-click it to open the interactive Signal Run sample. Built with MSVC 19.51.36263.0 and Windows SDK 10.0.26100.0. 7/7 CTest and 3/3 Python ",
+      "url": "https://github.com/edupode/anyxboxseries/releases/tag/v0.3.1",
+      "externalId": "tag:github.com,2008:Repository/1465981395/v0.3.1",
+      "sourceRecordIds": [
+        "12777bdcb0a182470f4adfd8",
+        "central-release:tag:github.com,2008:Repository/1465981395/v0.3.1"
+      ],
+      "historical": true,
+      "notify": false
+    },
+    {
+      "id": "b898d334e45e2be303577875",
+      "timestamp": "2026-11-28T02:11:48Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "AnyXboxSeries v0.3.0 — Windows x64 preview",
+      "message": "edupode/anyxboxseries — Portable Windows x64 preview Experimental AnyXboxSeries Windows x64 build. The ZIP contains the runtime, build and compatibility notes, license, attribution and verified frame image. MSVC 19.51.36263.0 and Windows SDK 10.0.26100.0. 7/7 CTest and 2/2 Python tes",
+      "url": "https://github.com/edupode/anyxboxseries/releases/tag/v0.3.0",
+      "externalId": "tag:github.com,2008:Repository/1465981395/v0.3.0",
+      "sourceRecordIds": [
+        "b898d334e45e2be303577875",
+        "central-release:tag:github.com,2008:Repository/1465981395/v0.3.0"
+      ],
+      "historical": true,
+      "notify": false
+    },
+    {
+      "id": "d6856af96e8a8b6f8738944f",
+      "timestamp": "2026-11-28T02:11:48Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: edupode/anyxboxseries",
+      "message": "edupode/anyxboxseries — Extract the Windows x64 ZIP and run bin\\wsx_bootstrap.exe --sample to play Signal Run. The sample exercises the loader, a Direct3D 12 swap chain and keyboard and controller button mapping. Use --warp for software rendering. The import inspector now accepts --s",
+      "url": "https://github.com/edupode/anyxboxseries/releases/tag/v0.2.0",
+      "externalId": "tag:github.com,2008:Repository/1465981395/v0.2.0",
+      "sourceRecordIds": [
+        "central-release:tag:github.com,2008:Repository/1465981395/v0.2.0",
+        "d6856af96e8a8b6f8738944f"
+      ],
+      "historical": true,
+      "notify": false
+    },
+    {
+      "id": "dd32e6f0ff96a07ebc9ea3b8",
+      "timestamp": "2026-11-28T02:11:48Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: edupode/anyxboxseries",
+      "message": "edupode/anyxboxseries — Initial AnyXboxSeries release snapshot",
+      "url": "https://github.com/edupode/anyxboxseries/releases/tag/v0.1.0",
+      "externalId": "tag:github.com,2008:Repository/1465981395/v0.1.0",
+      "sourceRecordIds": [
+        "central-release:tag:github.com,2008:Repository/1465981395/v0.1.0",
+        "dd32e6f0ff96a07ebc9ea3b8"
+      ],
+      "historical": true,
+      "notify": false
+    },
+    {
+      "id": "1f9f3b5af40d9ac886659c0c",
+      "timestamp": "2026-11-28T02:11:48Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: jadeowaowa/scarlett-layer",
+      "message": "jadeowaowa/scarlett-layer — Scarlett Layer v0.69.0-pre (Pre-Release) Highlights Liquid Glass Scarlett Studio Desktop Launcher (scarlett_studio.exe): Upgraded to a Direct2D 1.1, DirectWrite, and DirectComposition UI layered over Windows 11 DWM Acrylic (DWMSBT_TRANSIENTWINDOW), dark mode, ",
+      "url": "https://github.com/jadeowaowa/scarlett-layer/releases/tag/v0.69.0-pre",
+      "externalId": "tag:github.com,2008:Repository/1466014709/v0.69.0-pre",
+      "sourceRecordIds": [
+        "1f9f3b5af40d9ac886659c0c",
+        "central-release:tag:github.com,2008:Repository/1466014709/v0.69.0-pre"
+      ],
+      "historical": true,
+      "notify": false
+    },
+    {
+      "id": "a18c77be593149d74f979013",
+      "timestamp": "2026-11-28T02:11:48Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: jadeowaowa/scarlett-layer",
+      "message": "jadeowaowa/scarlett-layer — Sprint 70 baseline: 74/74 Tier 1 CTests (42 cpu / 32 gpu) on RTX 5070…",
+      "url": "https://github.com/jadeowaowa/scarlett-layer/releases/tag/sprint-70-baseline",
+      "externalId": "tag:github.com,2008:Repository/1466014709/sprint-70-baseline",
+      "sourceRecordIds": [
+        "a18c77be593149d74f979013",
+        "central-release:tag:github.com,2008:Repository/1466014709/sprint-70-baseline"
+      ],
+      "historical": true,
+      "notify": false
+    },
+    {
+      "id": "cc6923cd90e7f35ca5373141",
+      "timestamp": "2026-11-28T02:11:48Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: jadeowaowa/scarlett-layer",
+      "message": "jadeowaowa/scarlett-layer — Sprint 66 baseline: security/correctness fixes, 67 individual CTests,…",
+      "url": "https://github.com/jadeowaowa/scarlett-layer/releases/tag/sprint-66-baseline",
+      "externalId": "tag:github.com,2008:Repository/1466014709/sprint-66-baseline",
+      "sourceRecordIds": [
+        "cc6923cd90e7f35ca5373141",
+        "central-release:tag:github.com,2008:Repository/1466014709/sprint-66-baseline"
+      ],
+      "historical": true,
+      "notify": false
+    },
+    {
+      "id": "a1542bf233e84e9fc1a3a056",
+      "timestamp": "2026-11-28T02:11:48Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: jadeowaowa/scarlett-layer",
+      "message": "jadeowaowa/scarlett-layer — first release of a compatibility layer for xbox series for windows. everything is hypothetical and has only been tested on my system",
+      "url": "https://github.com/jadeowaowa/scarlett-layer/releases/tag/v1.0.0-scarlett-layer",
+      "externalId": "tag:github.com,2008:Repository/1466014709/v1.0.0-scarlett-layer",
+      "sourceRecordIds": [
+        "a1542bf233e84e9fc1a3a056",
+        "central-release:tag:github.com,2008:Repository/1466014709/v1.0.0-scarlett-layer"
+      ],
+      "historical": true,
+      "notify": false
+    },
+    {
+      "id": "e3c2020576ef9d1573ef1c21",
+      "timestamp": "2026-11-28T02:11:48Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: jadeowaowa/scarlett-layer",
+      "message": "jadeowaowa/scarlett-layer — Sprint 65: 64/64 CTests passing, DXBC Xbox-chunk stripper + Enhanced …",
+      "url": "https://github.com/jadeowaowa/scarlett-layer/releases/tag/sprint-65-baseline",
+      "externalId": "tag:github.com,2008:Repository/1466014709/sprint-65-baseline",
+      "sourceRecordIds": [
+        "central-release:tag:github.com,2008:Repository/1466014709/sprint-65-baseline",
+        "e3c2020576ef9d1573ef1c21"
+      ],
+      "historical": true,
+      "notify": false
+    },
+    {
+      "id": "2a0a0a6e0aeedcb0d75bfd3f",
+      "timestamp": "2026-11-28T02:11:48Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: jadeowaowa/scarlett-layer",
+      "message": "jadeowaowa/scarlett-layer — Sprint 64: 61/61 CTests passing, JIT x64 auto-stub thunks + symbol co…",
+      "url": "https://github.com/jadeowaowa/scarlett-layer/releases/tag/sprint-64-baseline",
+      "externalId": "tag:github.com,2008:Repository/1466014709/sprint-64-baseline",
+      "sourceRecordIds": [
+        "2a0a0a6e0aeedcb0d75bfd3f",
+        "central-release:tag:github.com,2008:Repository/1466014709/sprint-64-baseline"
+      ],
+      "historical": true,
+      "notify": false
+    },
+    {
+      "id": "c782a58a30124c1b1cf9f35a",
+      "timestamp": "2026-11-28T02:11:48Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: jadeowaowa/scarlett-layer",
+      "message": "jadeowaowa/scarlett-layer — Sprint 63: 59/59 CTests passing, PE64 implicit TLS + XMem 16-byte ali…",
+      "url": "https://github.com/jadeowaowa/scarlett-layer/releases/tag/sprint-63-baseline",
+      "externalId": "tag:github.com,2008:Repository/1466014709/sprint-63-baseline",
+      "sourceRecordIds": [
+        "c782a58a30124c1b1cf9f35a",
+        "central-release:tag:github.com,2008:Repository/1466014709/sprint-63-baseline"
+      ],
+      "historical": true,
+      "notify": false
+    },
+    {
+      "id": "398ae92a84043b00eea9ada4",
+      "timestamp": "2026-11-28T02:11:48Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: jadeowaowa/scarlett-layer",
+      "message": "jadeowaowa/scarlett-layer — Sprint 62: 57/57 CTests passing, zero /W4 &amp; D3D12 warnings",
+      "url": "https://github.com/jadeowaowa/scarlett-layer/releases/tag/sprint-62-baseline",
+      "externalId": "tag:github.com,2008:Repository/1466014709/sprint-62-baseline",
+      "sourceRecordIds": [
+        "398ae92a84043b00eea9ada4",
+        "central-release:tag:github.com,2008:Repository/1466014709/sprint-62-baseline"
+      ],
+      "historical": true,
+      "notify": false
+    },
+    {
+      "id": "5d51071ad9be60049d8ecc1c",
+      "timestamp": "2026-11-28T02:11:48Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: jadeowaowa/scarlett-layer",
+      "message": "jadeowaowa/scarlett-layer — Sprint 61: 57/57 CTests passing, modular scarlett_tests",
+      "url": "https://github.com/jadeowaowa/scarlett-layer/releases/tag/sprint-61-baseline",
+      "externalId": "tag:github.com,2008:Repository/1466014709/sprint-61-baseline",
+      "sourceRecordIds": [
+        "5d51071ad9be60049d8ecc1c",
+        "central-release:tag:github.com,2008:Repository/1466014709/sprint-61-baseline"
+      ],
+      "historical": true,
+      "notify": false
+    },
+    {
+      "id": "af28de336e7cc619d88b30a5",
+      "timestamp": "2026-11-28T02:11:48Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: jadeowaowa/scarlett-layer",
+      "message": "jadeowaowa/scarlett-layer — Sprint 60: 57/57 CTests passing, modular d3d12_xs",
+      "url": "https://github.com/jadeowaowa/scarlett-layer/releases/tag/sprint-60-baseline",
+      "externalId": "tag:github.com,2008:Repository/1466014709/sprint-60-baseline",
+      "sourceRecordIds": [
+        "af28de336e7cc619d88b30a5",
+        "central-release:tag:github.com,2008:Repository/1466014709/sprint-60-baseline"
+      ],
+      "historical": true,
+      "notify": false
+    },
+    {
+      "id": "d5c8c4716087c5ecad41ae50",
+      "timestamp": "2026-11-28T02:11:48Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: LooperSalty/AnyXboxX",
+      "message": "LooperSalty/AnyXboxX — Launcher 0.3.1 ( crates/anyxboxx-launcher , branch main , commit 4bfb5bd8 ). Same install as 0.3.0 ; check the exe against anyxboxx-launcher.exe.sha256 . Fixed \"AnyXboxX folder not found ... pass --victory-exe \" when the launcher is not inside a clone ( #561 )",
+      "url": "https://github.com/LooperSalty/AnyXboxX/releases/tag/launcher-v0.3.1",
+      "externalId": "tag:github.com,2008:Repository/1466028817/launcher-v0.3.1",
+      "sourceRecordIds": [
+        "central-release:tag:github.com,2008:Repository/1466028817/launcher-v0.3.1",
+        "d5c8c4716087c5ecad41ae50"
+      ],
+      "historical": true,
+      "notify": false
+    },
+    {
+      "id": "a32b0e4d0ffaa9bd04d47714",
+      "timestamp": "2026-11-28T02:11:48Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: LooperSalty/AnyXboxX",
+      "message": "LooperSalty/AnyXboxX — Launcher 0.3.0 ( crates/anyxboxx-launcher , branch main , commit ac4efc9e ). Same install as before: put anyxboxx-launcher.exe in an up-to-date clone ( git pull , git submodule update --init ) and check it against anyxboxx-launcher.exe.sha256 . The launcher bu",
+      "url": "https://github.com/LooperSalty/AnyXboxX/releases/tag/launcher-v0.3.0",
+      "externalId": "tag:github.com,2008:Repository/1466028817/launcher-v0.3.0",
+      "sourceRecordIds": [
+        "a32b0e4d0ffaa9bd04d47714",
+        "central-release:tag:github.com,2008:Repository/1466028817/launcher-v0.3.0"
+      ],
+      "historical": true,
+      "notify": false
+    },
+    {
+      "id": "52d9518e1db92cc69cd399e4",
+      "timestamp": "2026-11-28T02:11:48Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: LooperSalty/AnyXboxX",
+      "message": "LooperSalty/AnyXboxX — Launcher 0.2.1 ( crates/anyxboxx-launcher , branch main , commit b62053fe ). Same install as 0.2.0 : put anyxboxx-launcher.exe in an up-to-date clone ( git pull , git submodule update --init ) and check it against anyxboxx-launcher.exe.sha256 . Important Still",
+      "url": "https://github.com/LooperSalty/AnyXboxX/releases/tag/launcher-v0.2.1",
+      "externalId": "tag:github.com,2008:Repository/1466028817/launcher-v0.2.1",
+      "sourceRecordIds": [
+        "52d9518e1db92cc69cd399e4",
+        "central-release:tag:github.com,2008:Repository/1466028817/launcher-v0.2.1"
+      ],
+      "historical": true,
+      "notify": false
+    },
+    {
+      "id": "6532231ffaa84f8cc27f8de6",
+      "timestamp": "2026-11-28T02:11:48Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: LooperSalty/AnyXboxX",
+      "message": "LooperSalty/AnyXboxX — Important Seeing error: unexpected argument 'F:\\GTA6\\anim.rpf' found under \"Warming the shader cache\"? That is launcher 0.1.0 on the new VIctory base. Update your clone ( git pull , then git submodule update --init ) and replace anyxboxx-launcher.exe with this",
+      "url": "https://github.com/LooperSalty/AnyXboxX/releases/tag/launcher-v0.2.0",
+      "externalId": "tag:github.com,2008:Repository/1466028817/launcher-v0.2.0",
+      "sourceRecordIds": [
+        "6532231ffaa84f8cc27f8de6",
+        "central-release:tag:github.com,2008:Repository/1466028817/launcher-v0.2.0"
+      ],
+      "historical": true,
+      "notify": false
+    },
+    {
+      "id": "3a5fbbb1ef5b291e4add8b08",
+      "timestamp": "2026-11-28T02:11:48Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: LooperSalty/AnyXboxX",
+      "message": "LooperSalty/AnyXboxX — First prebuilt release of the AnyXboxX graphical launcher ( crates/anyxboxx-launcher , branch rust/full , commit 89ab0f5b ). It checks your machine, verifies your game folder, builds VIctory, warms the shader cache and starts the game with the measured setting",
+      "url": "https://github.com/LooperSalty/AnyXboxX/releases/tag/launcher-v0.1.0",
+      "externalId": "tag:github.com,2008:Repository/1466028817/launcher-v0.1.0",
+      "sourceRecordIds": [
+        "3a5fbbb1ef5b291e4add8b08",
+        "central-release:tag:github.com,2008:Repository/1466028817/launcher-v0.1.0"
+      ],
+      "historical": true,
+      "notify": false
+    },
+    {
+      "id": "115537dfdb54f45d640ff426",
+      "timestamp": "2026-11-28T02:11:48Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: OnlyMoisties/GTA6-BootTest",
+      "message": "OnlyMoisties/GTA6-BootTest — Prebuilt stand-in DLLs and the debugger harness for the Xbox Series X|S GTA VI build ( game_scarlett_master.exe , v1.0.2.1). No game code or data is included. You need your own copy of the build. This is not playable: the game boots, streams its archives, gets",
+      "url": "https://github.com/OnlyMoisties/GTA6-BootTest/releases/tag/v0.1.0",
+      "externalId": "tag:github.com,2008:Repository/1469022902/v0.1.0",
+      "sourceRecordIds": [
+        "115537dfdb54f45d640ff426",
+        "central-release:tag:github.com,2008:Repository/1469022902/v0.1.0"
+      ],
+      "historical": true,
+      "notify": false
+    },
+    {
+      "id": "d0bcb131844387f70529ad27",
+      "timestamp": "2026-11-28T02:11:48Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: p-portela/SCARAB",
+      "message": "p-portela/SCARAB — v0.3.0: shader target pinned to DXIL; DXC emitter proven (gate G6); r…",
+      "url": "https://github.com/p-portela/SCARAB/releases/tag/v0.3.0",
+      "externalId": "tag:github.com,2008:Repository/1466572492/v0.3.0",
+      "sourceRecordIds": [
+        "1795978108019-h4cqqy",
+        "central-release:tag:github.com,2008:Repository/1466572492/v0.3.0",
+        "d0bcb131844387f70529ad27"
+      ],
+      "historical": true,
+      "notify": false
+    },
+    {
+      "id": "22eae2ffec3ba5c23e620720",
+      "timestamp": "2026-11-28T02:11:48Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: p-portela/SCARAB",
+      "message": "p-portela/SCARAB — v0.2.0: renamed SCARAB; Windows-native build; swappable D3D12 backend",
+      "url": "https://github.com/p-portela/SCARAB/releases/tag/v0.2.0",
+      "externalId": "tag:github.com,2008:Repository/1466572492/v0.2.0",
+      "sourceRecordIds": [
+        "22eae2ffec3ba5c23e620720",
+        "central-release:tag:github.com,2008:Repository/1466572492/v0.2.0"
+      ],
+      "historical": true,
+      "notify": false
+    },
+    {
+      "id": "bdb26dfff2505e77e3725165",
+      "timestamp": "2026-11-28T02:11:48Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: p-portela/SCARAB",
+      "message": "p-portela/SCARAB — v0.1.0: bridge (contract byte-exact) + extension wrapper (integrated …",
+      "url": "https://github.com/p-portela/SCARAB/releases/tag/v0.1.0",
+      "externalId": "tag:github.com,2008:Repository/1466572492/v0.1.0",
+      "sourceRecordIds": [
+        "bdb26dfff2505e77e3725165",
+        "central-release:tag:github.com,2008:Repository/1466572492/v0.1.0"
+      ],
+      "historical": true,
+      "notify": false
+    },
+    {
+      "id": "e330e30588f006f0fcb079c2",
+      "timestamp": "2026-11-28T02:11:48Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Windows GPU Check v0.1.0 — native wave64 testers wanted",
+      "message": "R0Y00/Xbox2Windows — We are looking for Windows GPU testers, especially Radeon owners with a wave64-capable adapter. The RTX 2060 and WARP baselines both passed the BVH differential check and skipped forced wave64. An independent run can fill that gap. This set of synthetic D3D12 ",
+      "url": "https://github.com/R0Y00/Xbox2Windows/releases/tag/gpu-check-v0.1.0",
+      "externalId": "tag:github.com,2008:Repository/1465728637/gpu-check-v0.1.0",
+      "sourceRecordIds": [
+        "central-release:tag:github.com,2008:Repository/1465728637/gpu-check-v0.1.0",
+        "e330e30588f006f0fcb079c2"
+      ],
+      "historical": true,
+      "notify": false
+    },
+    {
+      "id": "88de4241403b728c36211c22",
+      "timestamp": "2026-11-28T02:11:48Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: rpatty-dev/PercyScarlett",
+      "message": "rpatty-dev/PercyScarlett — PercyScarlett v1.0.0 TheBig6 😉 now reaches its opening prison scene: the yard, lit and textured, on the Series S profile with an 8 GB card. Getting there Prebuilt: unzip PercyScarlett_v1.0.0_runtime_Win64.zip and run play.bat \"D:\\path\\to\\your\\dump\" . From sou",
+      "url": "https://github.com/rpatty-dev/PercyScarlett/releases/tag/v1.0.0",
+      "externalId": "tag:github.com,2008:Repository/1466755883/v1.0.0",
+      "sourceRecordIds": [
+        "88de4241403b728c36211c22",
+        "central-release:tag:github.com,2008:Repository/1466755883/v1.0.0"
+      ],
+      "historical": true,
+      "notify": false
+    },
+    {
+      "id": "27d05efdfb5d2c684dc68eb3",
+      "timestamp": "2026-11-28T02:11:48Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "PercyScarlett v0.9.0 — ready for TheBig6 😉",
+      "message": "rpatty-dev/PercyScarlett — v0.9.0 — 2026-11-23 First retail Scarlett title running: Minecraft (Xbox Series X|S build) reaches the main menu and plays in-world. Pipeline ready for TheBig6 😉. New Library tab (now the start page): add a package folder before its exe exists, Check (plain P",
+      "url": "https://github.com/rpatty-dev/PercyScarlett/releases/tag/v0.9.0",
+      "externalId": "tag:github.com,2008:Repository/1466755883/v0.9.0",
+      "sourceRecordIds": [
+        "27d05efdfb5d2c684dc68eb3",
+        "central-release:tag:github.com,2008:Repository/1466755883/v0.9.0"
+      ],
+      "historical": true,
+      "notify": false
+    },
+    {
+      "id": "b154d13303a374754d3523d9",
+      "timestamp": "2026-11-28T02:11:48Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: rpatty-dev/PercyScarlett",
+      "message": "rpatty-dev/PercyScarlett — What's New in v0.4.0 6/6 Unmodified Scarlett GDKX Samples Booted Live (\\percyscarlett run) : \\SimpleCompute_GDKX, \\SimpleTriangle_GDKX, \\SimpleLighting_GDKX, \\SimpleTexture_GDKX, \\SimpleBezier_GDKX, and \\SimpleInstancing_GDKX\\ all map and enter live render loo",
+      "url": "https://github.com/rpatty-dev/PercyScarlett/releases/tag/v0.4.0",
+      "externalId": "tag:github.com,2008:Repository/1466755883/v0.4.0",
+      "sourceRecordIds": [
+        "b154d13303a374754d3523d9",
+        "central-release:tag:github.com,2008:Repository/1466755883/v0.4.0"
+      ],
+      "historical": true,
+      "notify": false
+    },
+    {
+      "id": "a903cd7c02e21d5f74258c76",
+      "timestamp": "2026-11-28T02:11:48Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: rpatty-dev/PercyScarlett",
+      "message": "rpatty-dev/PercyScarlett — PercyScarlett v0.3.11 Highlights Fixed D3D12_FEATURE_D3D12_OPTIONS1 Probe ( src/self_test.rs ) : Corrected CheckFeatureSupport feature index from 18 to 8 ( D3D12_FEATURE_D3D12_OPTIONS1 ), so Wave 32-32 / Wave 64-64 reports accurately on NVIDIA/AMD GPUs. Verifi",
+      "url": "https://github.com/rpatty-dev/PercyScarlett/releases/tag/v0.3.11",
+      "externalId": "tag:github.com,2008:Repository/1466755883/v0.3.11",
+      "sourceRecordIds": [
+        "a903cd7c02e21d5f74258c76",
+        "central-release:tag:github.com,2008:Repository/1466755883/v0.3.11"
+      ],
+      "historical": true,
+      "notify": false
+    },
+    {
+      "id": "586b9cc36044964cdf045892",
+      "timestamp": "2026-11-28T02:11:48Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: rpatty-dev/PercyScarlett",
+      "message": "rpatty-dev/PercyScarlett — PercyScarlett v0.3.10 Highlights Privacy-Safe Support &amp; Donations ( src/gui.rs , .github/FUNDING.yml , README.md ) : Added .github/FUNDING.yml ( github: rpatty-dev ) and a polite Support Development section in Settings ( Support via GitHub Sponsors (@rpatt",
+      "url": "https://github.com/rpatty-dev/PercyScarlett/releases/tag/v0.3.10",
+      "externalId": "tag:github.com,2008:Repository/1466755883/v0.3.10",
+      "sourceRecordIds": [
+        "586b9cc36044964cdf045892",
+        "central-release:tag:github.com,2008:Repository/1466755883/v0.3.10"
+      ],
+      "historical": true,
+      "notify": false
+    },
+    {
+      "id": "08ef3fe672462e41c6aa2427",
+      "timestamp": "2026-11-28T02:11:48Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: rpatty-dev/PercyScarlett",
+      "message": "rpatty-dev/PercyScarlett — PercyScarlett v0.3.9 Highlights Resilient Run_SelfTest_And_Report.bat Fallbacks : Checks local folder, target\\release\\ , and %LOCALAPPDATA%\\PercyScarlett\\runtime for percyscarlett.exe + d3d12_xs.dll + dxcompiler.dll . 3-tier download fallback: curl.exe HEAD re",
+      "url": "https://github.com/rpatty-dev/PercyScarlett/releases/tag/v0.3.9",
+      "externalId": "tag:github.com,2008:Repository/1466755883/v0.3.9",
+      "sourceRecordIds": [
+        "08ef3fe672462e41c6aa2427",
+        "central-release:tag:github.com,2008:Repository/1466755883/v0.3.9"
+      ],
+      "historical": true,
+      "notify": false
+    },
+    {
+      "id": "782e8815e58c51e869502b2f",
+      "timestamp": "2026-11-28T02:11:48Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: rpatty-dev/PercyScarlett",
+      "message": "rpatty-dev/PercyScarlett — PercyScarlett v0.3.8 Highlights Fixed s_mov_b64 High-Register Bounds ( crates/d3d12_xs/src/rdna2_hlsl.rs ) : s_mov_b64 ( SOP1 0x04 ) now resolves the upper register via fmt_sdst(sdst + 1) ( exec_hi for sdst=126 , vcc , or _s_sink ) instead of emitting out-of-b",
+      "url": "https://github.com/rpatty-dev/PercyScarlett/releases/tag/v0.3.8",
+      "externalId": "tag:github.com,2008:Repository/1466755883/v0.3.8",
+      "sourceRecordIds": [
+        "782e8815e58c51e869502b2f",
+        "central-release:tag:github.com,2008:Repository/1466755883/v0.3.8"
+      ],
+      "historical": true,
+      "notify": false
+    },
+    {
+      "id": "58db1b4a3bc8a38a6a4b837c",
+      "timestamp": "2026-11-28T02:11:48Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: rpatty-dev/PercyScarlett",
+      "message": "rpatty-dev/PercyScarlett — PercyScarlett v0.3.7 Highlights Transparent Centered Splash Screen ( src/gui.rs ) : Opens as a frameless, transparent, always-on-top centered mascot splash (0.7s smooth fade-in/out + Xbox green ring), then transitions seamlessly into the main Dashboard window.",
+      "url": "https://github.com/rpatty-dev/PercyScarlett/releases/tag/v0.3.7",
+      "externalId": "tag:github.com,2008:Repository/1466755883/v0.3.7",
+      "sourceRecordIds": [
+        "58db1b4a3bc8a38a6a4b837c",
+        "central-release:tag:github.com,2008:Repository/1466755883/v0.3.7"
+      ],
+      "historical": true,
+      "notify": false
+    },
+    {
+      "id": "640b70834271d56f79f7b7df",
+      "timestamp": "2026-11-28T02:11:48Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: rpatty-dev/PercyScarlett",
+      "message": "rpatty-dev/PercyScarlett — PercyScarlett v0.3.6 Highlights Apple FaceID-Style Animated Action Modals ( src/gui.rs ) : Every action button &amp; tile ( Verify Sidecars , Launch Overlay , Run In-Process , Inspect PE32+ , Plan Bring-Up , Benchmark Shaders , Probe XMem , Run Self-Test ) ope",
+      "url": "https://github.com/rpatty-dev/PercyScarlett/releases/tag/v0.3.6",
+      "externalId": "tag:github.com,2008:Repository/1466755883/v0.3.6",
+      "sourceRecordIds": [
+        "640b70834271d56f79f7b7df",
+        "central-release:tag:github.com,2008:Repository/1466755883/v0.3.6"
+      ],
+      "historical": true,
+      "notify": false
+    },
+    {
+      "id": "947f385841ac1bb8ce0fbd42",
+      "timestamp": "2026-11-28T02:11:48Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: rpatty-dev/PercyScarlett",
+      "message": "rpatty-dev/PercyScarlett — PercyScarlett v0.3.5 Highlights Discreet 15s Auto-Update Polling ( src/gui.rs ) : Checks releases/latest every 15s using a 0-byte HEAD redirect probe ( curl -fsSIL --max-time 6 ), avoiding GitHub API rate limits and body downloads. Silent until a newer version",
+      "url": "https://github.com/rpatty-dev/PercyScarlett/releases/tag/v0.3.5",
+      "externalId": "tag:github.com,2008:Repository/1466755883/v0.3.5",
+      "sourceRecordIds": [
+        "947f385841ac1bb8ce0fbd42",
+        "central-release:tag:github.com,2008:Repository/1466755883/v0.3.5"
+      ],
+      "historical": true,
+      "notify": false
+    },
+    {
+      "id": "4fa4a11b0412824fef2502fb",
+      "timestamp": "2026-11-28T02:11:48Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: sammwyy/xvalkyrie",
+      "message": "sammwyy/xvalkyrie — docs: the status map, the roadmap and the usage of xvboot show the co…",
+      "url": "https://github.com/sammwyy/xvalkyrie/releases/tag/0.0.9",
+      "externalId": "tag:github.com,2008:Repository/1464807522/0.0.9",
+      "sourceRecordIds": [
+        "4fa4a11b0412824fef2502fb",
+        "central-release:tag:github.com,2008:Repository/1464807522/0.0.9"
+      ],
+      "historical": true,
+      "notify": false
+    },
+    {
+      "id": "03161508cfcd009f32904e72",
+      "timestamp": "2026-11-28T02:11:48Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: sammwyy/xvalkyrie",
+      "message": "sammwyy/xvalkyrie — What's Changed fix(dstorage): factory and queue IIDs of a newer kit by @arugerdev in #6 New Contributors @arugerdev made their first contribution in #6 Full Changelog : 0.0.6...0.0.8",
+      "url": "https://github.com/sammwyy/xvalkyrie/releases/tag/0.0.8",
+      "externalId": "tag:github.com,2008:Repository/1464807522/0.0.8",
+      "sourceRecordIds": [
+        "03161508cfcd009f32904e72",
+        "central-release:tag:github.com,2008:Repository/1464807522/0.0.8"
+      ],
+      "historical": true,
+      "notify": false
+    },
+    {
+      "id": "9db33946d4f5a43b5e21c0f8",
+      "timestamp": "2026-11-28T02:11:48Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: sammwyy/xvalkyrie",
+      "message": "sammwyy/xvalkyrie — Full Changelog : 0.0.5...0.0.6",
+      "url": "https://github.com/sammwyy/xvalkyrie/releases/tag/0.0.6",
+      "externalId": "tag:github.com,2008:Repository/1464807522/0.0.6",
+      "sourceRecordIds": [
+        "9db33946d4f5a43b5e21c0f8",
+        "central-release:tag:github.com,2008:Repository/1464807522/0.0.6"
+      ],
+      "historical": true,
+      "notify": false
+    },
+    {
+      "id": "bab503324768908bdc2e7b2f",
+      "timestamp": "2026-11-28T02:11:48Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: sammwyy/xvalkyrie",
+      "message": "sammwyy/xvalkyrie — Full Changelog : 0.0.4...0.0.5",
+      "url": "https://github.com/sammwyy/xvalkyrie/releases/tag/0.0.5",
+      "externalId": "tag:github.com,2008:Repository/1464807522/0.0.5",
+      "sourceRecordIds": [
+        "bab503324768908bdc2e7b2f",
+        "central-release:tag:github.com,2008:Repository/1464807522/0.0.5"
+      ],
+      "historical": true,
+      "notify": false
+    },
+    {
+      "id": "a313b147a1a0ab84e3ced83e",
+      "timestamp": "2026-11-28T02:11:48Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: sammwyy/xvalkyrie",
+      "message": "sammwyy/xvalkyrie — Full Changelog : 0.0.3...0.0.4",
+      "url": "https://github.com/sammwyy/xvalkyrie/releases/tag/0.0.4",
+      "externalId": "tag:github.com,2008:Repository/1464807522/0.0.4",
+      "sourceRecordIds": [
+        "a313b147a1a0ab84e3ced83e",
+        "central-release:tag:github.com,2008:Repository/1464807522/0.0.4"
+      ],
+      "historical": true,
+      "notify": false
+    },
+    {
+      "id": "89411d12298cdfd4e69a07b1",
+      "timestamp": "2026-11-28T02:11:48Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: sammwyy/xvalkyrie",
+      "message": "sammwyy/xvalkyrie — Full Changelog : 0.0.2...0.0.3",
+      "url": "https://github.com/sammwyy/xvalkyrie/releases/tag/0.0.3",
+      "externalId": "tag:github.com,2008:Repository/1464807522/0.0.3",
+      "sourceRecordIds": [
+        "89411d12298cdfd4e69a07b1",
+        "central-release:tag:github.com,2008:Repository/1464807522/0.0.3"
+      ],
+      "historical": true,
+      "notify": false
+    },
+    {
+      "id": "ff3ea2561e7b7d4b8eb2e479",
+      "timestamp": "2026-11-28T02:11:48Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: sammwyy/xvalkyrie",
+      "message": "sammwyy/xvalkyrie — Full Changelog : 0.0.1...0.0.2",
+      "url": "https://github.com/sammwyy/xvalkyrie/releases/tag/0.0.2",
+      "externalId": "tag:github.com,2008:Repository/1464807522/0.0.2",
+      "sourceRecordIds": [
+        "central-release:tag:github.com,2008:Repository/1464807522/0.0.2",
+        "ff3ea2561e7b7d4b8eb2e479"
+      ],
+      "historical": true,
+      "notify": false
+    },
+    {
+      "id": "6ba4ab8e867172a78a710715",
+      "timestamp": "2026-11-28T02:11:48Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: sammwyy/xvalkyrie",
+      "message": "sammwyy/xvalkyrie — ci: a tag with or without a v before it is a release, the workflow ca… …n be started by hand, and the version is 0.0.1",
+      "url": "https://github.com/sammwyy/xvalkyrie/releases/tag/0.0.1",
+      "externalId": "tag:github.com,2008:Repository/1464807522/0.0.1",
+      "sourceRecordIds": [
+        "6ba4ab8e867172a78a710715",
+        "central-release:tag:github.com,2008:Repository/1464807522/0.0.1"
+      ],
+      "historical": true,
+      "notify": false
+    },
+    {
+      "id": "b1f5a2a65d0e95b4f5634693",
+      "timestamp": "2026-11-28T02:11:48Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: trustno1-coder/VIctory-NVIDIA",
+      "message": "trustno1-coder/VIctory-NVIDIA — Put victory.exe beside game_scarlett_master.exe and double-click it, as before. Save sharing (F1 menu) F1 &gt; EXPORT SAVE writes your save as one zip into a Saves folder in your game folder (for example C:\\Games\\GTA VI\\Saves ). Share that zip. F1 &gt; IMPORT ",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/releases/tag/v2026.11.27.9",
+      "externalId": "tag:github.com,2008:Repository/1472451283/v2026.11.27.9",
+      "sourceRecordIds": [
+        "b1f5a2a65d0e95b4f5634693",
+        "central-release:tag:github.com,2008:Repository/1472451283/v2026.11.27.9"
+      ],
+      "historical": true,
+      "notify": false
+    },
+    {
+      "id": "5ceaf5b96a6bca81950b1e2c",
+      "timestamp": "2026-11-28T02:11:48Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: trustno1-coder/VIctory-NVIDIA",
+      "message": "trustno1-coder/VIctory-NVIDIA — ⚠️ THIS VERSION IS SLOWER: LOWER FPS THAN BEFORE Texture rendering and lighting are fixed, and that costs performance. It will probably stay like this for a while. If you want to keep the higher fps you have now, stay on the previous version: v2026.11.27.7 . T",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/releases/tag/v2026.11.27.8",
+      "externalId": "tag:github.com,2008:Repository/1472451283/v2026.11.27.8",
+      "sourceRecordIds": [
+        "5ceaf5b96a6bca81950b1e2c",
+        "central-release:tag:github.com,2008:Repository/1472451283/v2026.11.27.8"
+      ],
+      "historical": true,
+      "notify": false
+    },
+    {
+      "id": "c2f7f9e003c3d61b47e0e2d4",
+      "timestamp": "2026-11-28T02:11:48Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: trustno1-coder/VIctory-NVIDIA",
+      "message": "trustno1-coder/VIctory-NVIDIA — Fixes for \"the newest version doesn't launch\". Put victory.exe beside game_scarlett_master.exe and double-click it, as before. VILauncher: \"Fix and verify\" said no Agility SDK package holds the project's files VILauncher reads the repository to learn which D3D",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/releases/tag/v2026.11.27.7",
+      "externalId": "tag:github.com,2008:Repository/1472451283/v2026.11.27.7",
+      "sourceRecordIds": [
+        "c2f7f9e003c3d61b47e0e2d4",
+        "central-release:tag:github.com,2008:Repository/1472451283/v2026.11.27.7"
+      ],
+      "historical": true,
+      "notify": false
+    },
+    {
+      "id": "8171cea7750ad4c5458d6c1d",
+      "timestamp": "2026-11-28T02:11:48Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "v2026.11.27.6: the D3D12 start-up fix (0x887E0003), working this time",
+      "message": "trustno1-coder/VIctory-NVIDIA — Fixes the 0x887E0003 start-up crash that v2026.11.27.4 and .5 were meant to fix and didn't (\"D3D12SerializeVersionedRootSignature ... The D3D12 SDK version configuration of the host exe is invalid\"). Put victory.exe beside game_scarlett_master.exe and double-c",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/releases/tag/v2026.11.27.6",
+      "externalId": "tag:github.com,2008:Repository/1472451283/v2026.11.27.6",
+      "sourceRecordIds": [
+        "8171cea7750ad4c5458d6c1d",
+        "central-release:tag:github.com,2008:Repository/1472451283/v2026.11.27.6"
+      ],
+      "historical": true,
+      "notify": false
+    },
+    {
+      "id": "0f8794d49a2695c5cf20d2f6",
+      "timestamp": "2026-11-28T02:11:48Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "v2026.11.27.5: D3D12 fix for Windows 10 and older Windows 11",
+      "message": "trustno1-coder/VIctory-NVIDIA — A fix for one crash at the start. Put victory.exe beside game_scarlett_master.exe and double-click it, as before. Crash fix 0x887E0003, \"The D3D12 SDK version configuration of the host exe is invalid\", with no D3D12 folder (Windows 10, and older Windows 11 suc",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/releases/tag/v2026.11.27.5",
+      "externalId": "tag:github.com,2008:Repository/1472451283/v2026.11.27.5",
+      "sourceRecordIds": [
+        "0f8794d49a2695c5cf20d2f6",
+        "central-release:tag:github.com,2008:Repository/1472451283/v2026.11.27.5"
+      ],
+      "historical": true,
+      "notify": false
+    },
+    {
+      "id": "46d7f47af0296e787b5569e3",
+      "timestamp": "2026-11-28T02:11:48Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: trustno1-coder/VIctory-NVIDIA",
+      "message": "trustno1-coder/VIctory-NVIDIA — Fixes for the crashes most of you reported today. Put victory.exe beside game_scarlett_master.exe and double-click it, as before. Crash fixes \"D3D12 XDXR Error: Failed to allocate upload buffer\" after the loading screen (most often with DLSS on; RTX 4090, 5080",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/releases/tag/v2026.11.27.4",
+      "externalId": "tag:github.com,2008:Repository/1472451283/v2026.11.27.4",
+      "sourceRecordIds": [
+        "46d7f47af0296e787b5569e3",
+        "central-release:tag:github.com,2008:Repository/1472451283/v2026.11.27.4"
+      ],
+      "historical": true,
+      "notify": false
+    },
+    {
+      "id": "ecb67ab8aa5601524a8afbdb",
+      "timestamp": "2026-11-28T02:11:48Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "VIctory on NVIDIA 2026-11-27 (3): MFG Unlocker option",
+      "message": "trustno1-coder/VIctory-NVIDIA — One file, nothing to build. New since the previous release (2026-11-27 (2)): MFG Unlocker is now an option in the F1 menu . That mod lets RTX 20 and 30 cards try DLSS frame generation. Turn it on and the game downloads and loads it by itself. Everything else i",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/releases/tag/v2026.11.27.3",
+      "externalId": "tag:github.com,2008:Repository/1472451283/v2026.11.27.3",
+      "sourceRecordIds": [
+        "central-release:tag:github.com,2008:Repository/1472451283/v2026.11.27.3",
+        "ecb67ab8aa5601524a8afbdb"
+      ],
+      "historical": true,
+      "notify": false
+    },
+    {
+      "id": "02fac864b6def44397451a20",
+      "timestamp": "2026-11-28T02:11:48Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "VIctory on NVIDIA 2026-11-27 (2): Windows 10, preload fix, one-time warm-up",
+      "message": "trustno1-coder/VIctory-NVIDIA — One file, nothing to build. New since the first 2026-11-27 release: Windows 10 works (it showed a black screen with only the FPS counter and closed), F1's PRELOAD SHADERS works, AMD's FSR 3 files download by themselves, and each new version warms up once so it",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/releases/tag/v2026.11.27.2",
+      "externalId": "tag:github.com,2008:Repository/1472451283/v2026.11.27.2",
+      "sourceRecordIds": [
+        "02fac864b6def44397451a20",
+        "central-release:tag:github.com,2008:Repository/1472451283/v2026.11.27.2"
+      ],
+      "historical": true,
+      "notify": false
+    },
+    {
+      "id": "9404a83a89761c438bd15489",
+      "timestamp": "2026-11-28T02:11:48Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "VIctory on NVIDIA 2026-11-27: FSR 3 frame generation for older cards",
+      "message": "trustno1-coder/VIctory-NVIDIA — One file, nothing to build. New since 2026-11-26: AMD FSR 3 frame generation for cards without DLSS frame generation, a start notice saying what your card supports, shader preloading from the F1 menu, PS5 controllers, and a set of picture and stability fixes. ",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/releases/tag/v2026.11.27",
+      "externalId": "tag:github.com,2008:Repository/1472451283/v2026.11.27",
+      "sourceRecordIds": [
+        "9404a83a89761c438bd15489",
+        "central-release:tag:github.com,2008:Repository/1472451283/v2026.11.27"
+      ],
+      "historical": true,
+      "notify": false
+    },
+    {
+      "id": "eac7f34a6615a05b9197572b",
+      "timestamp": "2026-11-28T02:11:48Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: trustno1-coder/VIctory-NVIDIA",
+      "message": "trustno1-coder/VIctory-NVIDIA — One file, nothing to build. How to use it Download victory.exe below. Put it into the folder of your own dump of the title's Xbox Series build v1.0.2.1, next to game_scarlett_master.exe . Double-click it. Windows may say the publisher is unknown (the file is n",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/releases/tag/v2026.11.26",
+      "externalId": "tag:github.com,2008:Repository/1472451283/v2026.11.26",
+      "sourceRecordIds": [
+        "central-release:tag:github.com,2008:Repository/1472451283/v2026.11.26",
+        "eac7f34a6615a05b9197572b"
+      ],
+      "historical": true,
+      "notify": false
+    },
     {
       "id": "f453760905d3a140262f57cc",
       "timestamp": "2026-11-27T21:08:34Z",
@@ -10,767 +1367,32 @@
       "title": "Atualização do ranking PortWatch VI",
       "message": "Novo líder: VIctory-NVIDIA (antes: Belobug)\nEntrou no ranking: VIctory-NVIDIA (90.0%)\nDexNom: posição 7 → 6\nsuri: posição 8 → 7\nKelvaroq: posição 9 → 8\nhyphennn: posição 10 → 9\nUilian: posição 11 → 10\nVIctory: posição 12 → 11\nXCL: posição 13 → 12\nSaiu do ranking: Belobug\nSaiu do ranking: AvatarManz",
       "url": "https://portwatch-vi.xyz/",
-      "externalId": "6590bb08d55f6adbcdcc9c19ba4d5b89bef9caea50fe01228cef470403b09e3a"
-    },
-    {
-      "id": "e0ba1a5116b246b978e6fb1f",
-      "timestamp": "2026-11-27T21:08:34Z",
-      "source": "portwatch",
-      "category": "portGeneral",
-      "title": "Novo progresso PortWatch VI",
-      "message": "Último registro (VIctory-NVIDIA): 91.3% → 90.0%",
-      "url": "https://portwatch-vi.xyz/",
-      "externalId": "latest-portwatch:91.3:90.0:VIctory-NVIDIA"
-    },
-    {
-      "id": "aed1b79d3df211be2f4da9b7",
-      "timestamp": "2026-11-28T02:11:48Z",
-      "source": "github",
-      "category": "githubRelease",
-      "title": "Novo Release: californiaAlmonds/OpenScarlett",
-      "message": "OpenScarlett v0.6.0-alpha (Early Portable Hardware Test Bundle) — californiaAlmonds/OpenScarlett",
-      "url": "https://github.com/californiaAlmonds/OpenScarlett/releases/tag/v0.6.0-alpha",
-      "externalId": "tag:github.com,2008:Repository/1466630994/v0.6.0-alpha"
-    },
-    {
-      "id": "5b208c00e6756c2faf728c66",
-      "timestamp": "2026-11-28T02:11:48Z",
-      "source": "github",
-      "category": "githubRelease",
-      "title": "Novo Release: californiaAlmonds/OpenScarlett",
-      "message": "OpenScarlett v0.5.0-alpha (Early Portable Hardware Test Bundle) — californiaAlmonds/OpenScarlett",
-      "url": "https://github.com/californiaAlmonds/OpenScarlett/releases/tag/v0.5.0-alpha",
-      "externalId": "tag:github.com,2008:Repository/1466630994/v0.5.0-alpha"
-    },
-    {
-      "id": "0cddb218cc060dfa040844f7",
-      "timestamp": "2026-11-28T02:11:48Z",
-      "source": "github",
-      "category": "githubRelease",
-      "title": "Novo Release: californiaAlmonds/OpenScarlett",
-      "message": "OpenScarlett v0.4.1-alpha (Early Portable Hardware Test Bundle) — californiaAlmonds/OpenScarlett",
-      "url": "https://github.com/californiaAlmonds/OpenScarlett/releases/tag/v0.4.1-alpha",
-      "externalId": "tag:github.com,2008:Repository/1466630994/v0.4.1-alpha"
-    },
-    {
-      "id": "53b080de31fdbb9f64a946f5",
-      "timestamp": "2026-11-28T02:11:48Z",
-      "source": "github",
-      "category": "githubRelease",
-      "title": "Novo Release: californiaAlmonds/OpenScarlett",
-      "message": "OpenScarlett v0.4.0-alpha (Early Portable Hardware Test Bundle) — californiaAlmonds/OpenScarlett",
-      "url": "https://github.com/californiaAlmonds/OpenScarlett/releases/tag/v0.4.0-alpha",
-      "externalId": "tag:github.com,2008:Repository/1466630994/v0.4.0-alpha"
-    },
-    {
-      "id": "0d9feeb9b3260ce79753ffbf",
-      "timestamp": "2026-11-28T02:11:48Z",
-      "source": "github",
-      "category": "githubRelease",
-      "title": "Novo Release: californiaAlmonds/OpenScarlett",
-      "message": "OpenScarlett v0.3.1-alpha (Early Portable Hardware Test Bundle) — californiaAlmonds/OpenScarlett",
-      "url": "https://github.com/californiaAlmonds/OpenScarlett/releases/tag/v0.3.1-alpha",
-      "externalId": "tag:github.com,2008:Repository/1466630994/v0.3.1-alpha"
-    },
-    {
-      "id": "4fd3295b258b4ab65804c24e",
-      "timestamp": "2026-11-28T02:11:48Z",
-      "source": "github",
-      "category": "githubRelease",
-      "title": "Novo Release: californiaAlmonds/OpenScarlett",
-      "message": "OpenScarlett v0.3.0-alpha (Early Portable Hardware Test Bundle) — californiaAlmonds/OpenScarlett",
-      "url": "https://github.com/californiaAlmonds/OpenScarlett/releases/tag/v0.3.0-alpha",
-      "externalId": "tag:github.com,2008:Repository/1466630994/v0.3.0-alpha"
-    },
-    {
-      "id": "8c42ee30e2deb40e7a424e0d",
-      "timestamp": "2026-11-28T02:11:48Z",
-      "source": "github",
-      "category": "githubRelease",
-      "title": "Novo Release: californiaAlmonds/OpenScarlett",
-      "message": "OpenScarlett v0.2.1-alpha (Early Portable Hardware Test Bundle) — californiaAlmonds/OpenScarlett",
-      "url": "https://github.com/californiaAlmonds/OpenScarlett/releases/tag/v0.2.1-alpha",
-      "externalId": "tag:github.com,2008:Repository/1466630994/v0.2.1-alpha"
-    },
-    {
-      "id": "dbd78eef386d66c11837ba4a",
-      "timestamp": "2026-11-28T02:11:48Z",
-      "source": "github",
-      "category": "githubRelease",
-      "title": "Novo Release: californiaAlmonds/OpenScarlett",
-      "message": "OpenScarlett v0.2.0-alpha (Early Portable Hardware Test Bundle) — californiaAlmonds/OpenScarlett",
-      "url": "https://github.com/californiaAlmonds/OpenScarlett/releases/tag/v0.2.0-alpha",
-      "externalId": "tag:github.com,2008:Repository/1466630994/v0.2.0-alpha"
-    },
-    {
-      "id": "ba753f294c9ff18907b1666d",
-      "timestamp": "2026-11-28T02:11:48Z",
-      "source": "github",
-      "category": "githubRelease",
-      "title": "Novo Release: edupode/anyxboxseries",
-      "message": "AnyXboxSeries v0.4.0-preview.4 — edupode/anyxboxseries",
-      "url": "https://github.com/edupode/anyxboxseries/releases/tag/v0.4.0-preview.4",
-      "externalId": "tag:github.com,2008:Repository/1465981395/v0.4.0-preview.4"
-    },
-    {
-      "id": "82fb8783f7490a0bca08e925",
-      "timestamp": "2026-11-28T02:11:48Z",
-      "source": "github",
-      "category": "githubRelease",
-      "title": "Novo Release: edupode/anyxboxseries",
-      "message": "AnyXboxSeries v0.4.0-preview.3 — edupode/anyxboxseries",
-      "url": "https://github.com/edupode/anyxboxseries/releases/tag/v0.4.0-preview.3",
-      "externalId": "tag:github.com,2008:Repository/1465981395/v0.4.0-preview.3"
-    },
-    {
-      "id": "48cf639d8646a4388064483b",
-      "timestamp": "2026-11-28T02:11:48Z",
-      "source": "github",
-      "category": "githubRelease",
-      "title": "Novo Release: edupode/anyxboxseries",
-      "message": "AnyXboxSeries Windows x64 preview 2 — edupode/anyxboxseries",
-      "url": "https://github.com/edupode/anyxboxseries/releases/tag/v0.4.0-preview.2",
-      "externalId": "tag:github.com,2008:Repository/1465981395/v0.4.0-preview.2"
-    },
-    {
-      "id": "c3ef69c3afa1bc038936745a",
-      "timestamp": "2026-11-28T02:11:48Z",
-      "source": "github",
-      "category": "githubRelease",
-      "title": "Novo Release: edupode/anyxboxseries",
-      "message": "AnyXboxSeries v0.4.0-preview.1 Windows x64 — edupode/anyxboxseries",
-      "url": "https://github.com/edupode/anyxboxseries/releases/tag/v0.4.0-preview.1",
-      "externalId": "tag:github.com,2008:Repository/1465981395/v0.4.0-preview.1"
-    },
-    {
-      "id": "12777bdcb0a182470f4adfd8",
-      "timestamp": "2026-11-28T02:11:48Z",
-      "source": "github",
-      "category": "githubRelease",
-      "title": "Novo Release: edupode/anyxboxseries",
-      "message": "AnyXboxSeries v0.3.1 — Windows x64 preview — edupode/anyxboxseries",
-      "url": "https://github.com/edupode/anyxboxseries/releases/tag/v0.3.1",
-      "externalId": "tag:github.com,2008:Repository/1465981395/v0.3.1"
-    },
-    {
-      "id": "b898d334e45e2be303577875",
-      "timestamp": "2026-11-28T02:11:48Z",
-      "source": "github",
-      "category": "githubRelease",
-      "title": "Novo Release: edupode/anyxboxseries",
-      "message": "AnyXboxSeries v0.3.0 — Windows x64 preview — edupode/anyxboxseries",
-      "url": "https://github.com/edupode/anyxboxseries/releases/tag/v0.3.0",
-      "externalId": "tag:github.com,2008:Repository/1465981395/v0.3.0"
-    },
-    {
-      "id": "d6856af96e8a8b6f8738944f",
-      "timestamp": "2026-11-28T02:11:48Z",
-      "source": "github",
-      "category": "githubRelease",
-      "title": "Novo Release: edupode/anyxboxseries",
-      "message": "AnyXboxSeries 0.2.0 Windows Preview — edupode/anyxboxseries",
-      "url": "https://github.com/edupode/anyxboxseries/releases/tag/v0.2.0",
-      "externalId": "tag:github.com,2008:Repository/1465981395/v0.2.0"
-    },
-    {
-      "id": "dd32e6f0ff96a07ebc9ea3b8",
-      "timestamp": "2026-11-28T02:11:48Z",
-      "source": "github",
-      "category": "githubRelease",
-      "title": "Novo Release: edupode/anyxboxseries",
-      "message": "v0.1.0 — edupode/anyxboxseries",
-      "url": "https://github.com/edupode/anyxboxseries/releases/tag/v0.1.0",
-      "externalId": "tag:github.com,2008:Repository/1465981395/v0.1.0"
-    },
-    {
-      "id": "1f9f3b5af40d9ac886659c0c",
-      "timestamp": "2026-11-28T02:11:48Z",
-      "source": "github",
-      "category": "githubRelease",
-      "title": "Novo Release: jadeowaowa/scarlett-layer",
-      "message": "v0.69.0-pre — jadeowaowa/scarlett-layer",
-      "url": "https://github.com/jadeowaowa/scarlett-layer/releases/tag/v0.69.0-pre",
-      "externalId": "tag:github.com,2008:Repository/1466014709/v0.69.0-pre"
-    },
-    {
-      "id": "a18c77be593149d74f979013",
-      "timestamp": "2026-11-28T02:11:48Z",
-      "source": "github",
-      "category": "githubRelease",
-      "title": "Novo Release: jadeowaowa/scarlett-layer",
-      "message": "sprint-70-baseline — jadeowaowa/scarlett-layer",
-      "url": "https://github.com/jadeowaowa/scarlett-layer/releases/tag/sprint-70-baseline",
-      "externalId": "tag:github.com,2008:Repository/1466014709/sprint-70-baseline"
-    },
-    {
-      "id": "cc6923cd90e7f35ca5373141",
-      "timestamp": "2026-11-28T02:11:48Z",
-      "source": "github",
-      "category": "githubRelease",
-      "title": "Novo Release: jadeowaowa/scarlett-layer",
-      "message": "sprint-66-baseline — jadeowaowa/scarlett-layer",
-      "url": "https://github.com/jadeowaowa/scarlett-layer/releases/tag/sprint-66-baseline",
-      "externalId": "tag:github.com,2008:Repository/1466014709/sprint-66-baseline"
-    },
-    {
-      "id": "a1542bf233e84e9fc1a3a056",
-      "timestamp": "2026-11-28T02:11:48Z",
-      "source": "github",
-      "category": "githubRelease",
-      "title": "Novo Release: jadeowaowa/scarlett-layer",
-      "message": "Scarlett Layer v1.0.0 — Golden Master — jadeowaowa/scarlett-layer",
-      "url": "https://github.com/jadeowaowa/scarlett-layer/releases/tag/v1.0.0-scarlett-layer",
-      "externalId": "tag:github.com,2008:Repository/1466014709/v1.0.0-scarlett-layer"
-    },
-    {
-      "id": "e3c2020576ef9d1573ef1c21",
-      "timestamp": "2026-11-28T02:11:48Z",
-      "source": "github",
-      "category": "githubRelease",
-      "title": "Novo Release: jadeowaowa/scarlett-layer",
-      "message": "sprint-65-baseline — jadeowaowa/scarlett-layer",
-      "url": "https://github.com/jadeowaowa/scarlett-layer/releases/tag/sprint-65-baseline",
-      "externalId": "tag:github.com,2008:Repository/1466014709/sprint-65-baseline"
-    },
-    {
-      "id": "2a0a0a6e0aeedcb0d75bfd3f",
-      "timestamp": "2026-11-28T02:11:48Z",
-      "source": "github",
-      "category": "githubRelease",
-      "title": "Novo Release: jadeowaowa/scarlett-layer",
-      "message": "sprint-64-baseline — jadeowaowa/scarlett-layer",
-      "url": "https://github.com/jadeowaowa/scarlett-layer/releases/tag/sprint-64-baseline",
-      "externalId": "tag:github.com,2008:Repository/1466014709/sprint-64-baseline"
-    },
-    {
-      "id": "c782a58a30124c1b1cf9f35a",
-      "timestamp": "2026-11-28T02:11:48Z",
-      "source": "github",
-      "category": "githubRelease",
-      "title": "Novo Release: jadeowaowa/scarlett-layer",
-      "message": "sprint-63-baseline — jadeowaowa/scarlett-layer",
-      "url": "https://github.com/jadeowaowa/scarlett-layer/releases/tag/sprint-63-baseline",
-      "externalId": "tag:github.com,2008:Repository/1466014709/sprint-63-baseline"
-    },
-    {
-      "id": "398ae92a84043b00eea9ada4",
-      "timestamp": "2026-11-28T02:11:48Z",
-      "source": "github",
-      "category": "githubRelease",
-      "title": "Novo Release: jadeowaowa/scarlett-layer",
-      "message": "sprint-62-baseline — jadeowaowa/scarlett-layer",
-      "url": "https://github.com/jadeowaowa/scarlett-layer/releases/tag/sprint-62-baseline",
-      "externalId": "tag:github.com,2008:Repository/1466014709/sprint-62-baseline"
-    },
-    {
-      "id": "5d51071ad9be60049d8ecc1c",
-      "timestamp": "2026-11-28T02:11:48Z",
-      "source": "github",
-      "category": "githubRelease",
-      "title": "Novo Release: jadeowaowa/scarlett-layer",
-      "message": "sprint-61-baseline — jadeowaowa/scarlett-layer",
-      "url": "https://github.com/jadeowaowa/scarlett-layer/releases/tag/sprint-61-baseline",
-      "externalId": "tag:github.com,2008:Repository/1466014709/sprint-61-baseline"
-    },
-    {
-      "id": "af28de336e7cc619d88b30a5",
-      "timestamp": "2026-11-28T02:11:48Z",
-      "source": "github",
-      "category": "githubRelease",
-      "title": "Novo Release: jadeowaowa/scarlett-layer",
-      "message": "sprint-60-baseline — jadeowaowa/scarlett-layer",
-      "url": "https://github.com/jadeowaowa/scarlett-layer/releases/tag/sprint-60-baseline",
-      "externalId": "tag:github.com,2008:Repository/1466014709/sprint-60-baseline"
-    },
-    {
-      "id": "d5c8c4716087c5ecad41ae50",
-      "timestamp": "2026-11-28T02:11:48Z",
-      "source": "github",
-      "category": "githubRelease",
-      "title": "Novo Release: LooperSalty/AnyXboxX",
-      "message": "AnyXboxX launcher 0.3.1 — LooperSalty/AnyXboxX",
-      "url": "https://github.com/LooperSalty/AnyXboxX/releases/tag/launcher-v0.3.1",
-      "externalId": "tag:github.com,2008:Repository/1466028817/launcher-v0.3.1"
-    },
-    {
-      "id": "a32b0e4d0ffaa9bd04d47714",
-      "timestamp": "2026-11-28T02:11:48Z",
-      "source": "github",
-      "category": "githubRelease",
-      "title": "Novo Release: LooperSalty/AnyXboxX",
-      "message": "AnyXboxX launcher 0.3.0 — LooperSalty/AnyXboxX",
-      "url": "https://github.com/LooperSalty/AnyXboxX/releases/tag/launcher-v0.3.0",
-      "externalId": "tag:github.com,2008:Repository/1466028817/launcher-v0.3.0"
-    },
-    {
-      "id": "52d9518e1db92cc69cd399e4",
-      "timestamp": "2026-11-28T02:11:48Z",
-      "source": "github",
-      "category": "githubRelease",
-      "title": "Novo Release: LooperSalty/AnyXboxX",
-      "message": "AnyXboxX launcher 0.2.1 — LooperSalty/AnyXboxX",
-      "url": "https://github.com/LooperSalty/AnyXboxX/releases/tag/launcher-v0.2.1",
-      "externalId": "tag:github.com,2008:Repository/1466028817/launcher-v0.2.1"
-    },
-    {
-      "id": "6532231ffaa84f8cc27f8de6",
-      "timestamp": "2026-11-28T02:11:48Z",
-      "source": "github",
-      "category": "githubRelease",
-      "title": "Novo Release: LooperSalty/AnyXboxX",
-      "message": "AnyXboxX launcher 0.2.0 — LooperSalty/AnyXboxX",
-      "url": "https://github.com/LooperSalty/AnyXboxX/releases/tag/launcher-v0.2.0",
-      "externalId": "tag:github.com,2008:Repository/1466028817/launcher-v0.2.0"
-    },
-    {
-      "id": "3a5fbbb1ef5b291e4add8b08",
-      "timestamp": "2026-11-28T02:11:48Z",
-      "source": "github",
-      "category": "githubRelease",
-      "title": "Novo Release: LooperSalty/AnyXboxX",
-      "message": "AnyXboxX launcher 0.1.0 — LooperSalty/AnyXboxX",
-      "url": "https://github.com/LooperSalty/AnyXboxX/releases/tag/launcher-v0.1.0",
-      "externalId": "tag:github.com,2008:Repository/1466028817/launcher-v0.1.0"
-    },
-    {
-      "id": "115537dfdb54f45d640ff426",
-      "timestamp": "2026-11-28T02:11:48Z",
-      "source": "github",
-      "category": "githubRelease",
-      "title": "Novo Release: OnlyMoisties/GTA6-BootTest",
-      "message": "v0.1.0: boots to the frame loop — OnlyMoisties/GTA6-BootTest",
-      "url": "https://github.com/OnlyMoisties/GTA6-BootTest/releases/tag/v0.1.0",
-      "externalId": "tag:github.com,2008:Repository/1469022902/v0.1.0"
-    },
-    {
-      "id": "d0bcb131844387f70529ad27",
-      "timestamp": "2026-11-28T02:11:48Z",
-      "source": "github",
-      "category": "githubRelease",
-      "title": "Novo Release: p-portela/SCARAB",
-      "message": "v0.3.0 — p-portela/SCARAB",
-      "url": "https://github.com/p-portela/SCARAB/releases/tag/v0.3.0",
-      "externalId": "tag:github.com,2008:Repository/1466572492/v0.3.0"
-    },
-    {
-      "id": "22eae2ffec3ba5c23e620720",
-      "timestamp": "2026-11-28T02:11:48Z",
-      "source": "github",
-      "category": "githubRelease",
-      "title": "Novo Release: p-portela/SCARAB",
-      "message": "v0.2.0 — p-portela/SCARAB",
-      "url": "https://github.com/p-portela/SCARAB/releases/tag/v0.2.0",
-      "externalId": "tag:github.com,2008:Repository/1466572492/v0.2.0"
-    },
-    {
-      "id": "bdb26dfff2505e77e3725165",
-      "timestamp": "2026-11-28T02:11:48Z",
-      "source": "github",
-      "category": "githubRelease",
-      "title": "Novo Release: p-portela/SCARAB",
-      "message": "v0.1.0 — p-portela/SCARAB",
-      "url": "https://github.com/p-portela/SCARAB/releases/tag/v0.1.0",
-      "externalId": "tag:github.com,2008:Repository/1466572492/v0.1.0"
-    },
-    {
-      "id": "e330e30588f006f0fcb079c2",
-      "timestamp": "2026-11-28T02:11:48Z",
-      "source": "github",
-      "category": "githubRelease",
-      "title": "Novo Release: R0Y00/Xbox2Windows",
-      "message": "Windows GPU Check v0.1.0 — native wave64 testers wanted — R0Y00/Xbox2Windows",
-      "url": "https://github.com/R0Y00/Xbox2Windows/releases/tag/gpu-check-v0.1.0",
-      "externalId": "tag:github.com,2008:Repository/1465728637/gpu-check-v0.1.0"
-    },
-    {
-      "id": "88de4241403b728c36211c22",
-      "timestamp": "2026-11-28T02:11:48Z",
-      "source": "github",
-      "category": "githubRelease",
-      "title": "Novo Release: rpatty-dev/PercyScarlett",
-      "message": "PercyScarlett v1.0.0 — rpatty-dev/PercyScarlett",
-      "url": "https://github.com/rpatty-dev/PercyScarlett/releases/tag/v1.0.0",
-      "externalId": "tag:github.com,2008:Repository/1466755883/v1.0.0"
-    },
-    {
-      "id": "27d05efdfb5d2c684dc68eb3",
-      "timestamp": "2026-11-28T02:11:48Z",
-      "source": "github",
-      "category": "githubRelease",
-      "title": "Novo Release: rpatty-dev/PercyScarlett",
-      "message": "PercyScarlett v0.9.0 — ready for TheBig6 😉 — rpatty-dev/PercyScarlett",
-      "url": "https://github.com/rpatty-dev/PercyScarlett/releases/tag/v0.9.0",
-      "externalId": "tag:github.com,2008:Repository/1466755883/v0.9.0"
-    },
-    {
-      "id": "b154d13303a374754d3523d9",
-      "timestamp": "2026-11-28T02:11:48Z",
-      "source": "github",
-      "category": "githubRelease",
-      "title": "Novo Release: rpatty-dev/PercyScarlett",
-      "message": "PercyScarlett v0.4.0 — rpatty-dev/PercyScarlett",
-      "url": "https://github.com/rpatty-dev/PercyScarlett/releases/tag/v0.4.0",
-      "externalId": "tag:github.com,2008:Repository/1466755883/v0.4.0"
-    },
-    {
-      "id": "a903cd7c02e21d5f74258c76",
-      "timestamp": "2026-11-28T02:11:48Z",
-      "source": "github",
-      "category": "githubRelease",
-      "title": "Novo Release: rpatty-dev/PercyScarlett",
-      "message": "PercyScarlett v0.3.11 — rpatty-dev/PercyScarlett",
-      "url": "https://github.com/rpatty-dev/PercyScarlett/releases/tag/v0.3.11",
-      "externalId": "tag:github.com,2008:Repository/1466755883/v0.3.11"
-    },
-    {
-      "id": "586b9cc36044964cdf045892",
-      "timestamp": "2026-11-28T02:11:48Z",
-      "source": "github",
-      "category": "githubRelease",
-      "title": "Novo Release: rpatty-dev/PercyScarlett",
-      "message": "PercyScarlett v0.3.10 — rpatty-dev/PercyScarlett",
-      "url": "https://github.com/rpatty-dev/PercyScarlett/releases/tag/v0.3.10",
-      "externalId": "tag:github.com,2008:Repository/1466755883/v0.3.10"
-    },
-    {
-      "id": "08ef3fe672462e41c6aa2427",
-      "timestamp": "2026-11-28T02:11:48Z",
-      "source": "github",
-      "category": "githubRelease",
-      "title": "Novo Release: rpatty-dev/PercyScarlett",
-      "message": "PercyScarlett v0.3.9 — rpatty-dev/PercyScarlett",
-      "url": "https://github.com/rpatty-dev/PercyScarlett/releases/tag/v0.3.9",
-      "externalId": "tag:github.com,2008:Repository/1466755883/v0.3.9"
-    },
-    {
-      "id": "782e8815e58c51e869502b2f",
-      "timestamp": "2026-11-28T02:11:48Z",
-      "source": "github",
-      "category": "githubRelease",
-      "title": "Novo Release: rpatty-dev/PercyScarlett",
-      "message": "PercyScarlett v0.3.8 — rpatty-dev/PercyScarlett",
-      "url": "https://github.com/rpatty-dev/PercyScarlett/releases/tag/v0.3.8",
-      "externalId": "tag:github.com,2008:Repository/1466755883/v0.3.8"
-    },
-    {
-      "id": "58db1b4a3bc8a38a6a4b837c",
-      "timestamp": "2026-11-28T02:11:48Z",
-      "source": "github",
-      "category": "githubRelease",
-      "title": "Novo Release: rpatty-dev/PercyScarlett",
-      "message": "PercyScarlett v0.3.7 — rpatty-dev/PercyScarlett",
-      "url": "https://github.com/rpatty-dev/PercyScarlett/releases/tag/v0.3.7",
-      "externalId": "tag:github.com,2008:Repository/1466755883/v0.3.7"
-    },
-    {
-      "id": "640b70834271d56f79f7b7df",
-      "timestamp": "2026-11-28T02:11:48Z",
-      "source": "github",
-      "category": "githubRelease",
-      "title": "Novo Release: rpatty-dev/PercyScarlett",
-      "message": "PercyScarlett v0.3.6 — rpatty-dev/PercyScarlett",
-      "url": "https://github.com/rpatty-dev/PercyScarlett/releases/tag/v0.3.6",
-      "externalId": "tag:github.com,2008:Repository/1466755883/v0.3.6"
-    },
-    {
-      "id": "947f385841ac1bb8ce0fbd42",
-      "timestamp": "2026-11-28T02:11:48Z",
-      "source": "github",
-      "category": "githubRelease",
-      "title": "Novo Release: rpatty-dev/PercyScarlett",
-      "message": "PercyScarlett v0.3.5 — rpatty-dev/PercyScarlett",
-      "url": "https://github.com/rpatty-dev/PercyScarlett/releases/tag/v0.3.5",
-      "externalId": "tag:github.com,2008:Repository/1466755883/v0.3.5"
-    },
-    {
-      "id": "4fa4a11b0412824fef2502fb",
-      "timestamp": "2026-11-28T02:11:48Z",
-      "source": "github",
-      "category": "githubRelease",
-      "title": "Novo Release: sammwyy/xvalkyrie",
-      "message": "0.0.9 — sammwyy/xvalkyrie",
-      "url": "https://github.com/sammwyy/xvalkyrie/releases/tag/0.0.9",
-      "externalId": "tag:github.com,2008:Repository/1464807522/0.0.9"
-    },
-    {
-      "id": "03161508cfcd009f32904e72",
-      "timestamp": "2026-11-28T02:11:48Z",
-      "source": "github",
-      "category": "githubRelease",
-      "title": "Novo Release: sammwyy/xvalkyrie",
-      "message": "XValkyrie v0.0.8 — sammwyy/xvalkyrie",
-      "url": "https://github.com/sammwyy/xvalkyrie/releases/tag/0.0.8",
-      "externalId": "tag:github.com,2008:Repository/1464807522/0.0.8"
-    },
-    {
-      "id": "9db33946d4f5a43b5e21c0f8",
-      "timestamp": "2026-11-28T02:11:48Z",
-      "source": "github",
-      "category": "githubRelease",
-      "title": "Novo Release: sammwyy/xvalkyrie",
-      "message": "XValkyrie v0.0.6 — sammwyy/xvalkyrie",
-      "url": "https://github.com/sammwyy/xvalkyrie/releases/tag/0.0.6",
-      "externalId": "tag:github.com,2008:Repository/1464807522/0.0.6"
-    },
-    {
-      "id": "bab503324768908bdc2e7b2f",
-      "timestamp": "2026-11-28T02:11:48Z",
-      "source": "github",
-      "category": "githubRelease",
-      "title": "Novo Release: sammwyy/xvalkyrie",
-      "message": "XValkyrie v0.0.5 — sammwyy/xvalkyrie",
-      "url": "https://github.com/sammwyy/xvalkyrie/releases/tag/0.0.5",
-      "externalId": "tag:github.com,2008:Repository/1464807522/0.0.5"
-    },
-    {
-      "id": "a313b147a1a0ab84e3ced83e",
-      "timestamp": "2026-11-28T02:11:48Z",
-      "source": "github",
-      "category": "githubRelease",
-      "title": "Novo Release: sammwyy/xvalkyrie",
-      "message": "XValkyrie v0.0.4 — sammwyy/xvalkyrie",
-      "url": "https://github.com/sammwyy/xvalkyrie/releases/tag/0.0.4",
-      "externalId": "tag:github.com,2008:Repository/1464807522/0.0.4"
-    },
-    {
-      "id": "89411d12298cdfd4e69a07b1",
-      "timestamp": "2026-11-28T02:11:48Z",
-      "source": "github",
-      "category": "githubRelease",
-      "title": "Novo Release: sammwyy/xvalkyrie",
-      "message": "XValkyrie v0.0.3 — sammwyy/xvalkyrie",
-      "url": "https://github.com/sammwyy/xvalkyrie/releases/tag/0.0.3",
-      "externalId": "tag:github.com,2008:Repository/1464807522/0.0.3"
-    },
-    {
-      "id": "ff3ea2561e7b7d4b8eb2e479",
-      "timestamp": "2026-11-28T02:11:48Z",
-      "source": "github",
-      "category": "githubRelease",
-      "title": "Novo Release: sammwyy/xvalkyrie",
-      "message": "XValkyrie v0.0.2 — sammwyy/xvalkyrie",
-      "url": "https://github.com/sammwyy/xvalkyrie/releases/tag/0.0.2",
-      "externalId": "tag:github.com,2008:Repository/1464807522/0.0.2"
-    },
-    {
-      "id": "6ba4ab8e867172a78a710715",
-      "timestamp": "2026-11-28T02:11:48Z",
-      "source": "github",
-      "category": "githubRelease",
-      "title": "Novo Release: sammwyy/xvalkyrie",
-      "message": "v0.0.1 — sammwyy/xvalkyrie",
-      "url": "https://github.com/sammwyy/xvalkyrie/releases/tag/0.0.1",
-      "externalId": "tag:github.com,2008:Repository/1464807522/0.0.1"
-    },
-    {
-      "id": "b1f5a2a65d0e95b4f5634693",
-      "timestamp": "2026-11-28T02:11:48Z",
-      "source": "github",
-      "category": "githubRelease",
-      "title": "Novo Release: trustno1-coder/VIctory-NVIDIA",
-      "message": "v2026.11.27.9 — trustno1-coder/VIctory-NVIDIA",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/releases/tag/v2026.11.27.9",
-      "externalId": "tag:github.com,2008:Repository/1472451283/v2026.11.27.9"
-    },
-    {
-      "id": "5ceaf5b96a6bca81950b1e2c",
-      "timestamp": "2026-11-28T02:11:48Z",
-      "source": "github",
-      "category": "githubRelease",
-      "title": "Novo Release: trustno1-coder/VIctory-NVIDIA",
-      "message": "v2026.11.27.8 — trustno1-coder/VIctory-NVIDIA",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/releases/tag/v2026.11.27.8",
-      "externalId": "tag:github.com,2008:Repository/1472451283/v2026.11.27.8"
-    },
-    {
-      "id": "c2f7f9e003c3d61b47e0e2d4",
-      "timestamp": "2026-11-28T02:11:48Z",
-      "source": "github",
-      "category": "githubRelease",
-      "title": "Novo Release: trustno1-coder/VIctory-NVIDIA",
-      "message": "v2026.11.27.7 — trustno1-coder/VIctory-NVIDIA",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/releases/tag/v2026.11.27.7",
-      "externalId": "tag:github.com,2008:Repository/1472451283/v2026.11.27.7"
-    },
-    {
-      "id": "8171cea7750ad4c5458d6c1d",
-      "timestamp": "2026-11-28T02:11:48Z",
-      "source": "github",
-      "category": "githubRelease",
-      "title": "Novo Release: trustno1-coder/VIctory-NVIDIA",
-      "message": "v2026.11.27.6: the D3D12 start-up fix (0x887E0003), working this time — trustno1-coder/VIctory-NVIDIA",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/releases/tag/v2026.11.27.6",
-      "externalId": "tag:github.com,2008:Repository/1472451283/v2026.11.27.6"
-    },
-    {
-      "id": "0f8794d49a2695c5cf20d2f6",
-      "timestamp": "2026-11-28T02:11:48Z",
-      "source": "github",
-      "category": "githubRelease",
-      "title": "Novo Release: trustno1-coder/VIctory-NVIDIA",
-      "message": "v2026.11.27.5: D3D12 fix for Windows 10 and older Windows 11 — trustno1-coder/VIctory-NVIDIA",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/releases/tag/v2026.11.27.5",
-      "externalId": "tag:github.com,2008:Repository/1472451283/v2026.11.27.5"
-    },
-    {
-      "id": "46d7f47af0296e787b5569e3",
-      "timestamp": "2026-11-28T02:11:48Z",
-      "source": "github",
-      "category": "githubRelease",
-      "title": "Novo Release: trustno1-coder/VIctory-NVIDIA",
-      "message": "v2026.11.27.4: crash fixes — trustno1-coder/VIctory-NVIDIA",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/releases/tag/v2026.11.27.4",
-      "externalId": "tag:github.com,2008:Repository/1472451283/v2026.11.27.4"
-    },
-    {
-      "id": "ecb67ab8aa5601524a8afbdb",
-      "timestamp": "2026-11-28T02:11:48Z",
-      "source": "github",
-      "category": "githubRelease",
-      "title": "Novo Release: trustno1-coder/VIctory-NVIDIA",
-      "message": "VIctory on NVIDIA 2026-11-27 (3): MFG Unlocker option — trustno1-coder/VIctory-NVIDIA",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/releases/tag/v2026.11.27.3",
-      "externalId": "tag:github.com,2008:Repository/1472451283/v2026.11.27.3"
-    },
-    {
-      "id": "02fac864b6def44397451a20",
-      "timestamp": "2026-11-28T02:11:48Z",
-      "source": "github",
-      "category": "githubRelease",
-      "title": "Novo Release: trustno1-coder/VIctory-NVIDIA",
-      "message": "VIctory on NVIDIA 2026-11-27 (2): Windows 10, preload fix, one-time warm-up — trustno1-coder/VIctory-NVIDIA",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/releases/tag/v2026.11.27.2",
-      "externalId": "tag:github.com,2008:Repository/1472451283/v2026.11.27.2"
-    },
-    {
-      "id": "9404a83a89761c438bd15489",
-      "timestamp": "2026-11-28T02:11:48Z",
-      "source": "github",
-      "category": "githubRelease",
-      "title": "Novo Release: trustno1-coder/VIctory-NVIDIA",
-      "message": "VIctory on NVIDIA 2026-11-27: FSR 3 frame generation for older cards — trustno1-coder/VIctory-NVIDIA",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/releases/tag/v2026.11.27",
-      "externalId": "tag:github.com,2008:Repository/1472451283/v2026.11.27"
-    },
-    {
-      "id": "eac7f34a6615a05b9197572b",
-      "timestamp": "2026-11-28T02:11:48Z",
-      "source": "github",
-      "category": "githubRelease",
-      "title": "Novo Release: trustno1-coder/VIctory-NVIDIA",
-      "message": "VIctory on NVIDIA 2026-11-26: one exe — trustno1-coder/VIctory-NVIDIA",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/releases/tag/v2026.11.26",
-      "externalId": "tag:github.com,2008:Repository/1472451283/v2026.11.26"
-    },
-    {
-      "id": "1954ecdb52389b7cb19cffc1",
-      "timestamp": "2026-11-28T03:22:38Z",
-      "source": "github",
-      "category": "githubRelease",
-      "title": "Novo Release: trustno1-coder/VIctory-NVIDIA",
-      "message": "v2026.11.27.10 — trustno1-coder/VIctory-NVIDIA",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/releases/tag/v2026.11.27.10",
-      "externalId": "tag:github.com,2008:Repository/1472451283/v2026.11.27.10"
-    },
-    {
-      "id": "98420c525b363e99c293df67",
-      "timestamp": "2026-11-28T12:16:39Z",
-      "source": "github",
-      "category": "githubRelease",
-      "title": "Novo Release: trustno1-coder/VIctory-NVIDIA",
-      "message": "v2026.11.28.01 — trustno1-coder/VIctory-NVIDIA",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/releases/tag/v2026.11.28.01",
-      "externalId": "tag:github.com,2008:Repository/1472451283/v2026.11.28.01"
-    },
-    {
-      "id": "1b015cf411080468c1043ae4",
-      "timestamp": "2026-11-28T20:21:07Z",
-      "source": "github",
-      "category": "githubRelease",
-      "title": "Novo Release: p-portela/SCARAB",
-      "message": "v0.5.0 -- every import binds, and the TLS fixup is proven — p-portela/SCARAB",
-      "url": "https://github.com/p-portela/SCARAB/releases/tag/v0.5.0",
-      "externalId": "tag:github.com,2008:Repository/1466572492/v0.5.0"
-    },
-    {
-      "id": "9effb1ff29c800b0b18064a3",
-      "timestamp": "2026-11-28T20:21:07Z",
-      "source": "github",
-      "category": "githubRelease",
-      "title": "Novo Release: p-portela/SCARAB",
-      "message": "v0.4.0 -- the title executes and every import binds — p-portela/SCARAB",
-      "url": "https://github.com/p-portela/SCARAB/releases/tag/v0.4.0",
-      "externalId": "tag:github.com,2008:Repository/1466572492/v0.4.0"
-    },
-    {
-      "id": "7ff462e9e19656f661b4edf8",
-      "timestamp": "2026-11-28T20:21:07Z",
-      "source": "github",
-      "category": "githubRelease",
-      "title": "Novo Release: trustno1-coder/VIctory-NVIDIA",
-      "message": "v2026.11.28.03 — trustno1-coder/VIctory-NVIDIA",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/releases/tag/v2026.11.28.03",
-      "externalId": "tag:github.com,2008:Repository/1472451283/v2026.11.28.03"
-    },
-    {
-      "id": "280d96668c506044c07dadac",
-      "timestamp": "2026-11-28T20:21:07Z",
-      "source": "github",
-      "category": "githubRelease",
-      "title": "Novo Release: trustno1-coder/VIctory-NVIDIA",
-      "message": "v2026.11.28.02 — trustno1-coder/VIctory-NVIDIA",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/releases/tag/v2026.11.28.02",
-      "externalId": "tag:github.com,2008:Repository/1472451283/v2026.11.28.02"
-    },
-    {
-      "id": "7c2e23c5a652c56498d4dae7",
-      "timestamp": "2026-11-29T01:27:26Z",
-      "source": "github",
-      "category": "githubRelease",
-      "title": "Novo Release: sammwyy/xvalkyrie",
-      "message": "XValkyrie v0.0.11 — sammwyy/xvalkyrie",
-      "url": "https://github.com/sammwyy/xvalkyrie/releases/tag/0.0.11",
-      "externalId": "tag:github.com,2008:Repository/1464807522/0.0.11"
-    },
-    {
-      "id": "ad8fa82c7746542cdbf321e6",
-      "timestamp": "2026-11-29T01:27:26Z",
-      "source": "github",
-      "category": "githubRelease",
-      "title": "Novo Release: sammwyy/xvalkyrie",
-      "message": "0.0.10 — sammwyy/xvalkyrie",
-      "url": "https://github.com/sammwyy/xvalkyrie/releases/tag/0.0.10",
-      "externalId": "tag:github.com,2008:Repository/1464807522/0.0.10"
-    },
-    {
-      "id": "bf182adb052f4dc859c97bda",
-      "timestamp": "2026-11-29T09:22:47Z",
-      "source": "github",
-      "category": "githubRelease",
-      "title": "Novo Release: sammwyy/xvalkyrie",
-      "message": "XValkyrie v0.1.0 — sammwyy/xvalkyrie",
-      "url": "https://github.com/sammwyy/xvalkyrie/releases/tag/0.1.0",
-      "externalId": "tag:github.com,2008:Repository/1464807522/0.1.0"
-    },
-    {
-      "id": "a10d154831d25582635a00d5",
-      "timestamp": "2026-11-29T09:22:47Z",
-      "source": "github",
-      "category": "githubRelease",
-      "title": "Novo Release: sammwyy/xvalkyrie",
-      "message": "0.0.12 — sammwyy/xvalkyrie",
-      "url": "https://github.com/sammwyy/xvalkyrie/releases/tag/0.0.12",
-      "externalId": "tag:github.com,2008:Repository/1464807522/0.0.12"
-    },
-    {
-      "id": "a70343505c58f7c940c0f81f",
-      "timestamp": "2026-11-29T09:22:47Z",
-      "source": "github",
-      "category": "githubRelease",
-      "title": "Novo Release: trustno1-coder/VIctory-NVIDIA",
-      "message": "v2026.11.29.01 — trustno1-coder/VIctory-NVIDIA",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/releases/tag/v2026.11.29.01",
-      "externalId": "tag:github.com,2008:Repository/1472451283/v2026.11.29.01"
+      "externalId": "6590bb08d55f6adbcdcc9c19ba4d5b89bef9caea50fe01228cef470403b09e3a",
+      "sourceRecordIds": [
+        "e0ba1a5116b246b978e6fb1f",
+        "f453760905d3a140262f57cc"
+      ],
+      "historical": true,
+      "notify": false
+    },
+    {
+      "id": "central-release:tag:github.com,2008:Repository/1470960216/v0.2.0",
+      "title": "Kelvaroq v0.2.0",
+      "message": "stellarr-studio/kelvaroq — This first public launcher release opens directly to the Kelvaroq workspace. Extract the entire Windows x64 ZIP, open Kelvaroq.exe , and select the executable declared in your installation’s MicrosoftGame.Config. You can also drop the installation folder onto ",
+      "url": "https://github.com/stellarr-studio/kelvaroq/releases/tag/v0.2.0",
+      "source": "github",
+      "category": "githubRelease",
+      "timestamp": "2026-11-26T03:26:25Z",
+      "historical": true,
+      "notify": false
     }
-  ]
+  ],
+  "historicalImportComplete": true,
+  "historicalImport": {
+    "importedAt": "2026-11-30T02:17:22.963Z",
+    "rawRecordCount": 170,
+    "canonicalUrlCount": 91,
+    "rawBackup": "history-import-raw-170.json",
+    "notificationsSuppressed": true
+  }
 }

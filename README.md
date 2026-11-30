@@ -1,3 +1,7 @@
+## Versão 3.0.0 — preservação do histórico local e correção da saúde GitHub
+
+A versão 3.0.0 combina os dados centrais com o histórico local já coletado pela extensão 2.0.2. Consulte `ATUALIZACAO-3.0.0.md` para exportar o armazenamento do navegador e migrar os dados históricos para o servidor.
+
 <div align="center">
 
 <img src="assets/GN-logo.png" alt="GTA 6 Notifier Logo" width="150">
