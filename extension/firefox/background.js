@@ -8,6 +8,7 @@ const netFetch = (url, options={}) => { if(typeof globalThis.fetch==='function')
 const t = globalThis.GTA6I18N?.t || ((key, vars={}) => key.replace(/\{(\w+)\}/g, (_, k) => vars[k] ?? `{${k}}`));
 const REPOS = [
   {owner:'dazacode',repo:'vilauncher',name:'VILauncher',developer:'dazacode'},
+  {owner:'readmet3xt-lab',repo:'foxhound',name:'Foxhound',developer:'readmet3xt-lab'},
   {owner:'xcl-dev',repo:'xcl',name:'XCL',developer:'xcl-dev'},
   {owner:'Marvisak',repo:'VIctory',name:'Project Victory',developer:'Marvisak'},
   {owner:'uiliannn',repo:'VItoriaBr',name:'VItoriaBr',developer:'uiliannn'},
@@ -23,6 +24,7 @@ const PORTWATCH = {
   home:'https://portwatch-vi.xyz/'
 };
 const ALARM='gta6-notifier-monitor';
+const CENTRAL_ALARM='gta6-notifier-central-sync';
 const DEFAULT_INTERVAL=1;
 const K=(owner,repo)=>`${owner}/${repo}`;
 const safeJson=async r=>{try{return await r.json()}catch{return null}};
@@ -54,20 +56,44 @@ async function saveHistory(item){
  history.unshift({...item,id:`${Date.now()}-${Math.random().toString(36).slice(2,8)}`,timestamp:Date.now()});
  await api.storage.local.set({eventHistory:history.slice(0,300)});
 }
+const WEBHOOK_GPU_CATEGORIES=['nvidia','amd','both','xbox_emulator','other'];
+function getEventGpuCategory(url,source,category,stored){
+ if(source!=='github'||category!=='githubRelease')return 'other';
+ const match=String(url||'').match(/^https?:\/\/github\.com\/([^/]+\/[^/]+)\/releases/i);
+ const repo=match?.[1];if(!repo)return 'other';
+ const meta=(stored?.[repo]||stored?.[repo.toLowerCase()]||Object.entries(stored||{}).find(([key])=>String(key).toLowerCase()===repo.toLowerCase())?.[1]||{});
+ const value=String(meta.category||'unclassified').toLowerCase();
+ return ['nvidia','amd','both','xbox_emulator'].includes(value)?value:'other';
+}
+function webhookAllowsCategory(hook,category){
+ const selected=Array.isArray(hook?.categories)?hook.categories:null;
+ return !selected||selected.includes('all')||selected.includes(category);
+}
+function webhookEmbed(title,message,url,gpuCategory){
+ const styles={nvidia:{label:'NVIDIA',color:0x57d163},amd:{label:'AMD',color:0xe53935},both:{label:'AMBAS',color:0x9b59b6},xbox_emulator:{label:'XBOX GERAL',color:0x107c10},other:{label:'OUTROS',color:0x3498db}};
+ const style=styles[gpuCategory]||styles.other;
+ return {title:`[${style.label}] ${String(title||'GTA 6 Notifier').slice(0,240)}`,description:String(message||'').slice(0,3500),url:/^https?:\/\//i.test(String(url||''))?String(url):undefined,color:style.color,footer:{text:'GTA 6 Notifier'}};
+}
 async function notify(title,message,url,source='github',category='githubRelease'){
- const s=await api.storage.local.get(['webhookUrl','discordEnabled','systemNotificationsEnabled','alertPreferences','systemAlertPreferences','discordAlertPreferences']);
+ const s=await api.storage.local.get(['webhookUrl','discordWebhooks','discordEnabled','discordAlertPreferences','fluxerWebhooks','fluxerEnabled','fluxerAlertPreferences','systemNotificationsEnabled','alertPreferences','systemAlertPreferences','repositoryCategories','centralSnapshot']);
  const defaults={githubRelease:true,portRanking:true,portGeneral:true};
  const systemPrefs={...defaults,...(s.systemAlertPreferences||s.alertPreferences||{})};
  const discordPrefs={...defaults,...(s.discordAlertPreferences||s.alertPreferences||{})};
- const systemAllowed=systemPrefs[category]!==false;
- const discordAllowed=discordPrefs[category]!==false;
- await saveHistory({title,message:String(message),url:url||'',source,category});
- if(systemAllowed&&s.systemNotificationsEnabled!==false){
-  try{await api.notifications.create('',{type:'basic',iconUrl:api.runtime.getURL('icon.png'),title,message:String(message).slice(0,240),priority:2});}catch(e){console.warn('System notification:',e);}
+ const systemAllowed=systemPrefs[category]!==false,discordAllowed=discordPrefs[category]!==false;
+ let repoNotificationAllowed=true;
+ if(source==='github'&&category==='githubRelease'&&url){const match=String(url).match(/^https?:\/\/github\.com\/([^/]+\/[^/]+)\/releases/i);const repo=match?.[1];if(repo){const prefs=await api.storage.local.get('notificationRepositories');if(Array.isArray(prefs.notificationRepositories))repoNotificationAllowed=prefs.notificationRepositories.includes(repo);}}
+ const categoryMap=s.repositoryCategories||s.centralSnapshot?.['repository-categories.json']?.repositories||{};const gpuCategory=getEventGpuCategory(url,source,category,categoryMap);
+ await saveHistory({title,message:String(message),url:url||'',source,category,gpuCategory});
+ if(repoNotificationAllowed&&systemAllowed&&s.systemNotificationsEnabled!==false){try{await api.notifications.create('',{type:'basic',iconUrl:api.runtime.getURL('icon.png'),title:`[${gpuCategory.toUpperCase()}] ${title}`,message:String(message).slice(0,240),priority:2});}catch(e){console.warn('System notification:',e);}}
+ const embed=webhookEmbed(title,message,url,gpuCategory),body=`**[${gpuCategory.toUpperCase()}] ${title}**\n${message}\n${url||''}`;
+ if(repoNotificationAllowed&&discordAllowed&&s.discordEnabled!==false){
+  const hooks=(Array.isArray(s.discordWebhooks)&&s.discordWebhooks.length?s.discordWebhooks:(s.webhookUrl?[{url:s.webhookUrl,enabled:true,name:'Canal principal'}]:[])).filter(w=>w&&w.enabled!==false&&validDiscordWebhook(w.url)&&webhookAllowsCategory(w,gpuCategory));
+  for(const hook of hooks){try{const r=await netFetch(hook.url,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({content:body.slice(0,1900),embeds:[embed],allowed_mentions:{parse:[]}})});if(!r.ok)console.warn(`Discord HTTP (${hook.name||'canal'}):`,r.status);}catch(e){console.warn(`Discord (${hook.name||'canal'}):`,e);}}
  }
- if(discordAllowed&&s.discordEnabled!==false&&s.webhookUrl&&/^https:\/\/discord\.com\/api\/webhooks\/\d+\//.test(s.webhookUrl)){
-  const body=`**${title}**\n${message}\n${url||''}`;
-  try{const r=await netFetch(s.webhookUrl,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({content:body.slice(0,1900),allowed_mentions:{parse:[]}})});if(!r.ok)console.warn('Discord HTTP',r.status);}catch(e){console.warn('Discord:',e);}
+ const fluxerPrefs={...defaults,...(s.fluxerAlertPreferences||{})};
+ if(repoNotificationAllowed&&fluxerPrefs[category]!==false&&s.fluxerEnabled===true){
+  const hooks=(Array.isArray(s.fluxerWebhooks)?s.fluxerWebhooks:[]).filter(w=>w&&w.enabled!==false&&validFluxerWebhook(w.url)&&webhookAllowsCategory(w,gpuCategory));
+  for(const hook of hooks){try{const r=await netFetch(hook.url,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({content:body.slice(0,3900),embeds:[embed],allowed_mentions:{parse:[]}})});if(!r.ok)console.warn(`Fluxer HTTP (${hook.name||'canal'}):`,r.status);}catch(e){console.warn(`Fluxer (${hook.name||'canal'}):`,e);}}
  }
 }
 async function recordProgress(value,name){
@@ -271,6 +297,17 @@ async function monitorPortwatch(s){
  }catch(e){out.errors.push(`PortWatch ranking: ${e.message}`);}
  return out;
 }
+const CENTRAL_DATA_BASE='https://raw.githubusercontent.com/Nicknrss/GTA-6-Notifier/main/data';
+const CENTRAL_SNAPSHOT_FILES=['status.json','history.json','github-releases.json','portwatch-leaderboard.json','portwatch-progress.json','repository-categories.json'];
+async function syncCentralSnapshot(){
+ const started=Date.now(),snapshot={},errors=[];
+ await Promise.all(CENTRAL_SNAPSHOT_FILES.map(async file=>{try{const response=await fetch(`${CENTRAL_DATA_BASE}/${file}?v=${Date.now()}`,{method:'GET',cache:'no-store',headers:{'Accept':'application/json'}});if(!response.ok)throw new Error(`HTTP ${response.status}`);const data=await response.json();if(!data||typeof data!=='object'||Array.isArray(data))throw new Error('JSON central inválido');snapshot[file]=data;}catch(error){errors.push(`${file}: ${error?.message||String(error)}`);}}));
+ const complete=CENTRAL_SNAPSHOT_FILES.every(file=>snapshot[file]);
+ const status=snapshot['status.json']||{};
+ const meta={connected:complete,dataVersion:status.dataVersion||null,serverUpdatedAt:status.monitorCompletedAt||status.historyLastUpdated||null,lastSyncAt:new Date().toISOString(),durationMs:Date.now()-started,errors};
+ await api.storage.local.set({centralSnapshot:snapshot,centralSync:meta,centralSnapshotLastSync:Date.now(),centralSnapshotError:errors.length?errors.join(' | '):null});
+ return meta;
+}
 const CENTRAL_HISTORY_URL='https://raw.githubusercontent.com/Nicknrss/GTA-6-Notifier/main/data/history.json';
 async function syncCentralReleaseEvents(storage){
  try{
@@ -321,8 +358,10 @@ async function poll(force=false,bootstrap=false){
   let gh={events:0,errors:[],successes:0,repoHealth:{}},pw={events:0,errors:[],success:false};
   try{gh=await monitorGithub(s,bootstrap);}catch(e){gh.errors.push(`GitHub: ${e.message||String(e)}`);}
   try{const fresh=await api.storage.local.get(null);pw=await monitorPortwatch(fresh);}catch(e){pw.errors.push(`PortWatch: ${e.message||String(e)}`);}
+  const centralSnapshot=await syncCentralSnapshot();
   const central=await syncCentralReleaseEvents(await api.storage.local.get(null));
   if(central.error)pw.errors.push(`Central history: ${central.error}`);
+  if(!centralSnapshot.connected)pw.errors.push(`Central snapshot: ${centralSnapshot.errors.join(" | ")}`);
   const errors=[...gh.errors,...pw.errors];
   const oldHealth=(await api.storage.local.get('sourceHealth')).sourceHealth||{};
   const mergedRepos={...(oldHealth.repos||{}),...gh.repoHealth};
@@ -337,28 +376,27 @@ async function schedule(){
  await api.alarms.clear(ALARM);
  // Chromium 120+ supports 0.5-minute alarms; use 1 minute for broad compatibility.
  api.alarms.create(ALARM,{periodInMinutes:Math.max(1,Math.min(60,Number(interval)||1)),delayInMinutes:0.1});
+ await api.alarms.clear(CENTRAL_ALARM);
+ api.alarms.create(CENTRAL_ALARM,{periodInMinutes:1,delayInMinutes:0.2});
 }
-async function resendEventToDiscord(event){
- const saved=await api.storage.local.get(['webhookUrl','discordManualSent']);
- const webhookUrl=String(saved.webhookUrl||'').trim();
- let parsed;try{parsed=new URL(webhookUrl);}catch{throw new Error(t('configureWebhook'));}
- if(parsed.protocol!=='https:'||!['discord.com','discordapp.com'].includes(parsed.hostname)||!/^\/api\/webhooks\/\d+\//.test(parsed.pathname))throw new Error(t('configureWebhook'));
+async function resendEventToDiscord(event,platformOnly=null){
+ const saved=await api.storage.local.get(['webhookUrl','discordWebhooks','discordEnabled','discordManualSent','fluxerWebhooks','fluxerEnabled','fluxerManualSent','repositoryCategories','centralSnapshot']);
  if(!event||typeof event!=='object'||!String(event.title||'').trim())throw new Error('Evento inválido.');
  const key=String(event.id||event.url||`${event.timestamp||''}-${event.title||event.message||''}`).slice(0,500);
- const sent=saved.discordManualSent&&typeof saved.discordManualSent==='object'?saved.discordManualSent:{};
- if(sent[key])return {ok:true,duplicate:true,sentAt:sent[key]};
- const body=`**${String(event.title).slice(0,300)}**\n${String(event.message||'').slice(0,1200)}\n${String(event.url||'').slice(0,500)}`;
- const response=await netFetch(webhookUrl,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({content:body.slice(0,1900),allowed_mentions:{parse:[]}})});
- if(!response.ok)throw new Error(`Discord HTTP ${response.status}`);
- await api.storage.local.set({discordManualSent:{...sent,[key]:Date.now()}});return {ok:true,duplicate:false};
+ const gpuCategory=event.gpuCategory||getEventGpuCategory(event.url,event.source||'github',event.category||'githubRelease',saved.repositoryCategories||saved.centralSnapshot?.['repository-categories.json']?.repositories||{});const embed=webhookEmbed(event.title,event.message,event.url,gpuCategory);const body=`**[${gpuCategory.toUpperCase()}] ${String(event.title).slice(0,300)}**\n${String(event.message||'').slice(0,1200)}\n${String(event.url||'').slice(0,500)}`;
+ const platforms=[
+  {name:'Discord',hooks:(saved.discordEnabled===false?[]:(Array.isArray(saved.discordWebhooks)&&saved.discordWebhooks.length?saved.discordWebhooks:(saved.webhookUrl?[{id:'legacy',url:saved.webhookUrl,name:'Canal principal',enabled:true}]:[]))).filter(w=>w&&w.enabled!==false&&validDiscordWebhook(w.url)&&webhookAllowsCategory(w,gpuCategory)),valid:validDiscordWebhook,store:'discordManualSent',sent:saved.discordManualSent||{}},
+  {name:'Fluxer',hooks:(saved.fluxerEnabled===true?(Array.isArray(saved.fluxerWebhooks)?saved.fluxerWebhooks:[]):[]).filter(w=>w&&w.enabled!==false&&validFluxerWebhook(w.url)&&webhookAllowsCategory(w,gpuCategory)),valid:validFluxerWebhook,store:'fluxerManualSent',sent:saved.fluxerManualSent||{}}
+ ].filter(p=>!platformOnly||p.name.toLowerCase()===platformOnly);
+ if(!platforms.some(p=>p.hooks.length))throw new Error(`Nenhum webhook ativo configurado para ${platformOnly==='fluxer'?'Fluxer':'Discord'}.`);
+ let delivered=0,failed=0,duplicates=0;const writes={};
+ for(const platform of platforms){const updated={...platform.sent};for(const hook of platform.hooks){const hookKey=`${key}:${hook.id||hook.url.slice(-8)}`;if(updated[hookKey]){duplicates++;continue;}try{const response=await netFetch(hook.url,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({content:body.slice(0,platform.name==='Discord'?1900:3900),embeds:[embed],allowed_mentions:{parse:[]}})});if(!response.ok)throw new Error(`${platform.name} HTTP ${response.status}`);updated[hookKey]=Date.now();delivered++;}catch(e){failed++;console.warn(`${platform.name} resend:`,e);}}writes[platform.store]=updated;}
+ await api.storage.local.set(writes);return {ok:delivered>0||failed===0,duplicate:delivered===0&&failed===0,delivered,failed,duplicates};
 }
-async function testDiscord(){
- await applySavedLanguage();
- const {webhookUrl}=await api.storage.local.get('webhookUrl');
- if(!/^https:\/\/discord\.com\/api\/webhooks\/\d+\//.test(webhookUrl||''))throw new Error(t('configureWebhook'));
- const r=await netFetch(webhookUrl,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({content:`**${t('discordTestTitle')}**\n${t('discordTestMessage')}`,allowed_mentions:{parse:[]}})});
- if(!r.ok)throw new Error(`Discord HTTP ${r.status}`);return {ok:true};
-}
+function validDiscordWebhook(value){try{const u=new URL(String(value||''));return u.protocol==='https:'&&['discord.com','discordapp.com'].includes(u.hostname)&&/^\/api\/webhooks\/\d+\//.test(u.pathname);}catch{return false;}}
+function validFluxerWebhook(value){try{const u=new URL(String(value||''));return u.protocol==='https:'&&(['api.fluxer.app','fluxer.com','fluxer.app'].includes(u.hostname)||u.hostname.endsWith('.fluxer.com')||u.hostname.endsWith('.fluxer.app'))&&/^\/(?:api\/)?v1\/webhooks\/\d+\/[^/]+\/?$/.test(u.pathname)&&!u.username&&!u.password;}catch{return false;}}
+async function testFluxer(providedUrl){const saved=await api.storage.local.get('fluxerWebhooks');const url=String(providedUrl||(saved.fluxerWebhooks||[]).find(w=>w.enabled!==false&&w.url)?.url||'').trim();if(!validFluxerWebhook(url))throw new Error('Informe uma URL válida de webhook do Fluxer.');const r=await netFetch(url,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({content:'**GTA 6 Notifier — teste de integração**\nA conexão com este canal do Fluxer está funcionando.',allowed_mentions:{parse:[]}})});if(!r.ok)throw new Error(`Fluxer HTTP ${r.status}`);return {ok:true};}
+async function testDiscord(providedUrl){await applySavedLanguage();const saved=await api.storage.local.get(['webhookUrl','discordWebhooks']);const webhookUrl=String(providedUrl||(saved.discordWebhooks||[]).find(w=>w.enabled!==false&&w.url)?.url||saved.webhookUrl||'').trim();if(!validDiscordWebhook(webhookUrl))throw new Error(t('configureWebhook'));const r=await netFetch(webhookUrl,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({content:`**${t('discordTestTitle')}**\n${t('discordTestMessage')}`,allowed_mentions:{parse:[]}})});if(!r.ok)throw new Error(`Discord HTTP ${r.status}`);return {ok:true};}
 async function testSystemNotification(){
  await applySavedLanguage();
  if(!api.notifications?.create)throw new Error('Notifications API unavailable in this browser.');
@@ -366,20 +404,22 @@ async function testSystemNotification(){
  return {ok:true};
 }
 api.runtime.onInstalled.addListener(async(details)=>{
- const existing=await api.storage.local.get(null);
- const defaults={enabled:true,interval:1,discordEnabled:true,systemNotificationsEnabled:true,alertPreferences:{githubRelease:true,portRanking:true,portGeneral:true},systemAlertPreferences:{githubRelease:true,portRanking:true,portGeneral:true},discordAlertPreferences:{githubRelease:true,portRanking:true,portGeneral:true},eventHistory:[],progressHistory:[]};
+ const existing=await api.storage.local.get(null);if(!Array.isArray(existing.discordWebhooks)&&existing.webhookUrl){existing.discordWebhooks=[{id:'legacy-'+String(existing.webhookUrl).slice(-8),name:'Canal principal',url:existing.webhookUrl,enabled:true}];await api.storage.local.set({discordWebhooks:existing.discordWebhooks});}
+ const defaults={enabled:true,interval:1,discordEnabled:true,systemNotificationsEnabled:true,alertPreferences:{githubRelease:true,portRanking:true,portGeneral:true},systemAlertPreferences:{githubRelease:true,portRanking:true,portGeneral:true},discordAlertPreferences:{githubRelease:true,portRanking:true,portGeneral:true},fluxerEnabled:false,fluxerWebhooks:[],fluxerAlertPreferences:{githubRelease:true,portRanking:true,portGeneral:true},eventHistory:[],progressHistory:[]};
  if(details.reason==='install')await api.storage.local.set({...defaults,...existing});
  else {const missing={};for(const [k,v] of Object.entries(defaults))if(existing[k]===undefined)missing[k]=v;if(Object.keys(missing).length)await api.storage.local.set(missing);}
  await schedule();await poll(false,true);
 });
 api.runtime.onStartup.addListener(async()=>{await schedule();await poll(false,true);});
-api.alarms.onAlarm.addListener(a=>{if(a.name===ALARM)poll();});
+api.alarms.onAlarm.addListener(a=>{if(a.name===ALARM)poll();else if(a.name===CENTRAL_ALARM){(async()=>{await syncCentralSnapshot();await syncCentralReleaseEvents(await api.storage.local.get(null));})().catch(e=>console.warn('Central sync:',e));}});
 api.storage.onChanged.addListener((c,area)=>{if(area==='local'&&c.interval)schedule();});
 api.runtime.onMessage.addListener((m,s,reply)=>{
  if(m?.type==='DOWNLOAD_UPDATE'){(async()=>{try{if(!m.url||!/^https:\/\//i.test(m.url))throw new Error('Invalid download URL');const result=await api.downloads.download({url:m.url,filename:String(m.filename||'GTA-6-Notifier-Extension-update.zip').replace(/[\\/:*?\"<>|]/g,'_'),saveAs:true,conflictAction:'uniquify'});reply({ok:true,downloadId:result});}catch(e){reply({ok:false,error:e.message||String(e)});}})();return true;}
  if(m?.type==='CHECK_NOW'){poll(true).then(()=>api.storage.local.get(['lastCheck','lastError','lastEventCount','lastCheckedCount','lastGithubEvents','lastPortwatchEvents'])).then(reply).catch(e=>reply({lastError:String(e)}));return true;}
- if(m?.type==='RESEND_EVENT_DISCORD'){resendEventToDiscord(m.event).then(reply).catch(e=>reply({ok:false,error:e.message||String(e)}));return true;}
- if(m?.type==='TEST_DISCORD'){testDiscord().then(reply).catch(e=>reply({ok:false,error:e.message||String(e)}));return true;}
+ if(m?.type==='RESEND_EVENT_DISCORD'){resendEventToDiscord(m.event,'discord').then(reply).catch(e=>reply({ok:false,error:e.message||String(e)}));return true;}
+ if(m?.type==='RESEND_EVENT_PLATFORM'){resendEventToDiscord(m.event,['discord','fluxer'].includes(m.platform)?m.platform:null).then(reply).catch(e=>reply({ok:false,error:e.message||String(e)}));return true;}
+ if(m?.type==='TEST_DISCORD'){testDiscord(m.webhookUrl).then(reply).catch(e=>reply({ok:false,error:e.message||String(e)}));return true;}
+ if(m?.type==='TEST_FLUXER'){testFluxer(m.webhookUrl).then(reply).catch(e=>reply({ok:false,error:e.message||String(e)}));return true;}
  if(m?.type==='TEST_NOTIFICATION'||m?.type==='TEST_WINDOWS'){testSystemNotification().then(reply).catch(e=>reply({ok:false,error:e.message||String(e)}));return true;}
  if(m?.type==='GET_DASHBOARD'){api.storage.local.get(null).then(reply).catch(e=>reply({error:String(e)}));return true;}
  if(m?.type==='SAVE_DASHBOARD_SETTINGS'){api.storage.local.set(m.settings||{}).then(()=>schedule()).then(()=>reply({ok:true})).catch(e=>reply({ok:false,error:String(e)}));return true;}

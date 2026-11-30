@@ -1,13 +1,20 @@
 {
   "manifest_version": 3,
   "name": "GTA 6 Notifier",
-  "version": "3.0.0",
-  "description": "GTA 6 Notifier 3.0.0 — monitoramento GitHub, PortWatch, histórico central e VILauncher.",
+  "version": "5.0.0-preview.8",
+  "description": "GTA 6 Notifier 5.0.0 preview — community repository monitoring.",
   "permissions": [
     "storage",
     "alarms",
     "notifications",
-    "downloads"
+    "downloads",
+    "https://fluxer.com/*",
+    "https://*.fluxer.com/*",
+    "https://fluxer.gg/*",
+    "https://*.fluxer.gg/*",
+    "https://api.fluxer.app/*",
+    "https://*.fluxer.app/*",
+    "https://fluxer.app/*"
   ],
   "host_permissions": [
     "https://github.com/*",
@@ -16,7 +23,15 @@
     "https://*.github.com/*",
     "https://www.github.com/*",
     "https://raw.githubusercontent.com/*",
-    "https://api.github.com/*"
+    "https://api.github.com/*",
+    "https://discordapp.com/api/webhooks/*",
+    "https://fluxer.com/*",
+    "https://*.fluxer.com/*",
+    "https://fluxer.gg/*",
+    "https://*.fluxer.gg/*",
+    "https://api.fluxer.app/*",
+    "https://*.fluxer.app/*",
+    "https://fluxer.app/*"
   ],
   "background": {
     "scripts": [
