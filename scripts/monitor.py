@@ -59,6 +59,8 @@ REPOS_DEFAULT = [
     'zohaiblazuli/GrandTheftXbox',
 ]
 TRACKER_URL = "https://portwatch-vi.xyz/data/tracker.json"
+COMMUNITY_URL = "https://portwatch-vi.xyz/data/community.json"
+PORTWATCH_LAB_MIN_TESTERS = 25
 VIPORTLIVE_URL = "https://viportlive.com/api/launcher"
 MANUAL_REPOS = ["readmet3xt-lab/foxhound"]
 PORTWATCH_HOME = "https://portwatch-vi.xyz/"
@@ -294,6 +296,45 @@ def get_ranking(tracker: dict) -> list[dict]:
     return [{"id": x["id"], "name": x["name"], "score": x["score"], "position": i + 1} for i, x in enumerate(rows)]
 
 
+def get_lab_ranking(community: dict) -> tuple[list[dict], list[dict]]:
+    """Mirror PortWatch VI's public race selection from data/community.json."""
+    builds = community.get("builds") if isinstance(community.get("builds"), dict) else None
+    if builds is None:
+        raise ValueError("PortWatch community.json has no valid builds object")
+    ranked, waiting = [], []
+    for key, build in builds.items():
+        if not isinstance(build, dict) or build.get("status", "testing") != "testing":
+            continue
+        modes = build.get("modes") if isinstance(build.get("modes"), dict) else {}
+        views = []
+        for mode in ("on", "off"):
+            value = modes.get(mode) if isinstance(modes.get(mode), dict) else None
+            if build.get("rt") == mode:
+                testers = int((value or {}).get("testers") if (value or {}).get("testers") is not None else (build.get("testers") or 0))
+                lab = build.get("lab") if isinstance(build.get("lab"), dict) else {}
+                score = lab.get("score")
+            else:
+                if not value or not (float(value.get("testers") or 0) > 0):
+                    continue
+                testers = int(value.get("testers") or 0)
+                lab = value.get("lab") if isinstance(value.get("lab"), dict) else {}
+                score = lab.get("score", value.get("score"))
+            if isinstance(score, (int, float)):
+                views.append({"mode": mode, "testers": testers, "score": round(float(score), 1)})
+        if not views:
+            continue
+        eligible = sorted((v for v in views if v["testers"] >= PORTWATCH_LAB_MIN_TESTERS),
+                          key=lambda v: (-v["score"], -v["testers"]))
+        selected = eligible[0] if eligible else max(views, key=lambda v: (v["testers"], v["score"]))
+        row = {"id": str(key), "name": str(build.get("name") or key), "score": selected["score"],
+               "testers": selected["testers"], "mode": selected["mode"], "repo": build.get("repo")}
+        (ranked if eligible else waiting).append(row)
+    ranked.sort(key=lambda x: (-x["score"], -x["testers"], x["name"].casefold()))
+    waiting.sort(key=lambda x: (-x["testers"], x["name"].casefold()))
+    for i, row in enumerate(ranked, 1):
+        row["position"] = i
+    return ranked, waiting
+
 def latest_progress(ranking: list[dict]) -> tuple[float | None, str | None]:
     """Use the latest PortWatch checkpoint: the current top tracked score."""
     if not ranking:
@@ -367,11 +408,19 @@ def main() -> None:
     tracker = None
     vilibrary = None
     tracker_error = None
+    community = None
+    community_error = None
     try:
         tracker = json.loads(fetch(TRACKER_URL, "application/json", 20).decode("utf-8"))
     except Exception as exc:
         tracker_error = f"{type(exc).__name__}: {exc}"
         print(f"PortWatch tracker fetch error: {tracker_error}")
+
+    try:
+        community = json.loads(fetch(COMMUNITY_URL, "application/json", 20).decode("utf-8"))
+    except Exception as exc:
+        community_error = f"{type(exc).__name__}: {exc}"
+        print(f"PortWatch community fetch error: {community_error}")
 
     vilibrary_error = None
     try:
@@ -382,10 +431,18 @@ def main() -> None:
 
     # Discover from both community sources; nuked and repo-less entries are excluded.
     portwatch_repos = discover_repositories(tracker or {}, gh["repositories"])
+    lab_repos = set()
+    for build in ((community or {}).get("builds", {}) or {}).values():
+        if isinstance(build, dict):
+            repo = repo_from_value(build.get("repo"))
+            if repo:
+                lab_repos.add(repo)
+    portwatch_repos = sorted(set(portwatch_repos) | lab_repos, key=str.casefold)
     vilauncher_repos = discover_repositories(vilibrary or {}, gh["repositories"])
     search_repos, search_errors = discover_github_search_repositories(os.environ.get("GITHUB_TOKEN"))
     gh["repositories"] = sorted(set(portwatch_repos) | set(vilauncher_repos) | set(search_repos) | set(MANUAL_REPOS), key=str.casefold)
     gh["discovery"] = {"lastUpdated": now, "portwatchRepositories": len(portwatch_repos),
+                       "portwatchLabRepositories": len(lab_repos),
                        "vilauncherLibraryRepositories": len(vilauncher_repos),
                        "vilauncherLibraryError": vilibrary_error,
                        "githubSearchRepositories": len(search_repos), "githubSearchErrors": search_errors}
@@ -442,13 +499,17 @@ def main() -> None:
     gh["baselineComplete"] = True
     gh["lastUpdated"] = now
 
-    # PortWatch: only tracked, non-nuked efforts. First read silently establishes baseline.
+    # PortWatch Lab is now the public race leaderboard (community.json).
+    # tracker.json remains for repository discovery; never publish an empty race
+    # when the Lab endpoint is unavailable or its schema changes.
     try:
-        if tracker is None:
-            raise RuntimeError(tracker_error or "PortWatch tracker unavailable")
-        current = get_ranking(tracker)
+        if community is None:
+            raise RuntimeError(community_error or "PortWatch community data unavailable")
+        current, waiting = get_lab_ranking(community)
+        if not current:
+            raise RuntimeError("PortWatch Lab returned no ranked builds; previous snapshot preserved")
         previous = leaderboard["entries"]
-        pw_baseline = bool(leaderboard.get("baselineComplete"))
+        pw_baseline = bool(leaderboard.get("baselineComplete")) and leaderboard.get("source") == "PortWatch Lab community.json"
         if pw_baseline:
             old_by_id = {str(x.get("id")): x for x in previous}
             new_by_id = {str(x.get("id")): x for x in current}
@@ -467,48 +528,42 @@ def main() -> None:
                     changes.append(f"Saiu do ranking: {old.get('name', 'Projeto')}")
             old_leader = previous[0] if previous else None
             new_leader = current[0] if current else None
-            if old_leader and new_leader and old_leader.get("id") != new_leader.get("id"):
+            if old_leader and new_leader and str(old_leader.get("id")) != str(new_leader.get("id")):
                 changes.insert(0, f"Novo líder: {new_leader['name']} (antes: {old_leader.get('name', '—')})")
             if changes:
                 external = hashlib.sha256(json.dumps(current, sort_keys=True).encode()).hexdigest()
-                new_events.append(make_event(
-                    "portwatch", "portRanking", "Atualização do ranking PortWatch VI",
-                    "\n".join(changes[:30]), PORTWATCH_HOME, external, now
-                ))
-        # Keep a useful historical series: record a snapshot only when the
-        # ranking or one of its scores/positions actually changes.
+                new_events.append(make_event("portwatch", "portRanking", "Atualização do ranking PortWatch VI",
+                    "\n".join(changes[:30]), PORTWATCH_HOME, external, now))
         if current != previous:
             leaderboard["history"].append({"timestamp": now, "entries": current})
         leaderboard["entries"] = current
-        leaderboard["baselineComplete"] = True
+        leaderboard["waiting"] = waiting
+        leaderboard["source"] = "PortWatch Lab community.json"
+        leaderboard["sourceUpdatedAt"] = community.get("updated")
         leaderboard["lastUpdated"] = now
-
-        # The current value follows the latest PortWatch ranking checkpoint,
-        # not an arithmetic mean. Historical user-supplied milestones are seeded once.
+        leaderboard["baselineComplete"] = True
         seed_progress_history(progress)
         new_value, latest_label = latest_progress(current)
         old_value = progress.get("currentProgress")
         if new_value is not None:
             if old_value is None or float(old_value) != new_value:
-                progress["history"].append({
-                    "timestamp": now, "label": latest_label, "value": new_value,
-                    "method": "latest-portwatch-ranking-checkpoint"
-                })
+                progress["history"].append({"timestamp": now, "label": latest_label, "value": new_value,
+                    "method": "portwatch-lab-community-ranking"})
                 if pw_baseline and old_value is not None:
-                    external = f"latest-portwatch:{float(old_value):.1f}:{new_value:.1f}:{latest_label}"
-                    new_events.append(make_event(
-                        "portwatch", "portGeneral", "Novo progresso PortWatch VI",
-                        f"Último registro ({latest_label}): {float(old_value):.1f}% → {new_value:.1f}%",
-                        PORTWATCH_HOME, external, now
-                    ))
+                    external = f"latest-portwatch-lab:{float(old_value):.1f}:{new_value:.1f}:{latest_label}"
+                    new_events.append(make_event("portwatch", "portGeneral", "Novo progresso PortWatch VI",
+                        f"Último registro ({latest_label}): {float(old_value):.1f}% → {new_value:.1f}%", PORTWATCH_HOME, external, now))
             progress["currentProgress"] = new_value
             progress["latestCheckpoint"] = latest_label
             prior_high = progress.get("highestRecorded")
-            progress["highestRecorded"] = new_value if prior_high is None else max(float(prior_high), new_value)
-            progress["calculation"] = "Última pontuação registrada no ranking PortWatch; não é média."
+            # A new scoring methodology starts a new comparable scale. Keep the
+            # historical rows, but reset the current-scale high-water mark.
+            progress["highestRecorded"] = (new_value if not pw_baseline or prior_high is None
+                                           else max(float(prior_high), new_value))
+            progress["calculation"] = "Pontuação do líder no PortWatch Lab; não é média."
         progress["lastUpdated"] = now
     except Exception as exc:
-        print(f"PortWatch tracker error: {exc}")
+        print(f"PortWatch Lab leaderboard error: {exc}")
 
     # Merge by stable event ID so retries and overlapping runs never duplicate history.
     existing_ids = {e.get("id") for e in history["events"] if isinstance(e, dict)}
@@ -538,9 +593,10 @@ def main() -> None:
         "githubLastUpdated": gh.get("lastUpdated"),
         "historyLastUpdated": history.get("lastUpdated"),
         "portwatchLastUpdated": leaderboard.get("lastUpdated"),
+        "portwatchSourceUpdatedAt": leaderboard.get("sourceUpdatedAt"),
         "sources": {
             "github": {"ok": any(x.get("ok") for x in repo_status.values() if isinstance(x, dict)), "checked": len(repo_status)},
-            "portwatch": {"ok": tracker is not None, "error": tracker_error},
+            "portwatch": {"ok": community is not None and bool(leaderboard.get("entries")), "error": community_error, "trackerError": tracker_error, "communityUpdatedAt": (community or {}).get("updated") or (community or {}).get("lastUpdated")},
             "vilauncherLibrary": {"ok": vilibrary is not None, "error": vilibrary_error}
         }
     }

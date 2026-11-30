@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "2026-11-30T22:45:01Z",
-  "monitorStartedAt": "2026-11-30T22:44:36Z",
-  "monitorCompletedAt": "2026-11-30T22:45:01Z",
-  "repositories": 432,
-  "releases": 556,
-  "historyEvents": 145,
-  "githubLastUpdated": "2026-11-30T22:44:36Z",
-  "historyLastUpdated": "2026-11-30T22:44:36Z",
-  "portwatchLastUpdated": "2026-11-30T22:44:36Z",
+  "dataVersion": "2026-11-30T11:11:36Z",
+  "monitorStartedAt": "2026-11-30T11:11:17Z",
+  "monitorCompletedAt": "2026-11-30T11:11:36Z",
+  "repositories": 390,
+  "releases": 468,
+  "historyEvents": 94,
+  "githubLastUpdated": "2026-11-30T11:11:17Z",
+  "historyLastUpdated": "2026-11-30T11:11:17Z",
+  "portwatchLastUpdated": "2026-11-30T11:11:17Z",
   "sources": {
     "github": {
       "ok": true,
-      "checked": 432
+      "checked": 390
     },
     "portwatch": {
       "ok": true,
