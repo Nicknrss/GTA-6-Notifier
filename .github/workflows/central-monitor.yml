@@ -36,6 +36,8 @@ jobs:
           python-version: "3.12"
 
       - name: Run central monitor
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python scripts/monitor.py
 
       - name: Commit updated central data
