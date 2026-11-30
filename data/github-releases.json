@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "lastUpdated": "2026-11-30T02:39:23Z",
+  "lastUpdated": "2026-11-30T08:56:57Z",
   "repositories": [
     "3cvil/M1LK",
     "4lwayz/portwatch-vi",
@@ -90,6 +90,7 @@
     "eazyleaks-cyber/Gta6-Xbox-Pc-Port",
     "EdisonTKPcom/Awesome-Craft-GTA6",
     "edupode/anyxboxseries",
+    "eldavier888/gta6-port-check",
     "electrondonoradapter/gta-6-install",
     "ethan00013/keylime",
     "f0rgent/gta6-pc-dlss5",
@@ -143,6 +144,7 @@
     "ItsNotRexed/Leonida",
     "jadeowaowa/scarlett-layer",
     "JamesCicada/GTAVI-Recomp",
+    "Jamesn20202/GTA6-stable-pc-port",
     "jeason1997/Leonida3D",
     "jhannesreimann/dux-portwatch",
     "Jitheswar/VIspot",
@@ -233,6 +235,7 @@
     "permanasyidikf-sys/gta-6-vice-city-ps5-remote-play-60fps-letalan",
     "petisposor1/Vasperty",
     "pixl27/ProjectReCity",
+    "Planetaalternator/PS5-GTAVI-Emulation",
     "portrace-vi/portrace-vi.github.io",
     "pragyaangaur/VIctory-macOS",
     "PrimeVexx/PS5-GTA6-EMULATOR-FALSO-PARA-TROLEAR-AMIGOS",
@@ -289,6 +292,7 @@
     "stellarr-studio/kelvaroq",
     "subastian1998/gta6-trophy-guide",
     "Suirobot/vice-harbor-makefun",
+    "SZZH/gta6-safe-codes-checklist",
     "Tempestkurumi/gta6-pc-release-checker",
     "Test3690/gta6-pc-status-tracker",
     "thaqifT/Frutiger2",
@@ -330,6 +334,110 @@
     "zohaiblazuli/GrandTheftXbox"
   ],
   "releases": [
+    {
+      "id": "tag:github.com,2008:Repository/1469549145/build-807",
+      "repository": "ProjectLeonidaL/leonida",
+      "title": "Build 807 (0680d46e)",
+      "published": "2026-11-30T08:34:18Z",
+      "url": "https://github.com/ProjectLeonidaL/leonida/releases/tag/build-807",
+      "summary": "<p>Built from <a class=\"commit-link\" data-hovercard-type=\"commit\" data-hovercard-url=\"https://github.com/ProjectLeonidaL/leonida/commit/0680d46ead4fab86ea2d98656c8ee13049bdd233/hovercard\" href=\"https://github.com/ProjectLeonidaL/leonida/commit/0680d46ead4fab86ea2d98656c8ee13049bdd233\"><tt>0680d46</tt></a> on main by the Release workflow.</p>\n<ol>\n<li>Download leonida-windows-x64.zip below and unpack it.</li>\n<li>Double-click leonida.exe in the leonida folder.</li>\n</ol>\n<p>Windows 10/11 x64, a CPU with AVX2 and a Direct3D 12 card with shader model 6.6<br>\nand mesh shaders. You need your own copy of the game. Windows may warn that the<br>\nfile is not signed: More info, then Run anyway. With Smart App Control on<br>\n(Windows 11), Windows blocks it outright, with no Run anyway.</p>"
+    },
+    {
+      "id": "tag:github.com,2008:Repository/1469549145/build-802",
+      "repository": "ProjectLeonidaL/leonida",
+      "title": "Build 802 (bf7185f2)",
+      "published": "2026-11-30T08:23:27Z",
+      "url": "https://github.com/ProjectLeonidaL/leonida/releases/tag/build-802",
+      "summary": "<p>Built from <a class=\"commit-link\" data-hovercard-type=\"commit\" data-hovercard-url=\"https://github.com/ProjectLeonidaL/leonida/commit/bf7185f23d612ccc02e1afd77fe8a6c54353c268/hovercard\" href=\"https://github.com/ProjectLeonidaL/leonida/commit/bf7185f23d612ccc02e1afd77fe8a6c54353c268\"><tt>bf7185f</tt></a> on main by the Release workflow.</p>\n<ol>\n<li>Download leonida-windows-x64.zip below and unpack it.</li>\n<li>Double-click leonida.exe in the leonida folder.</li>\n</ol>\n<p>Windows 10/11 x64, a CPU with AVX2 and a Direct3D 12 card with shader model 6.6<br>\nand mesh shaders. You need your own copy of the game. Windows may warn that the<br>\nfile is not signed: More info, then Run anyway. With Smart App Control on<br>\n(Windows 11), Windows blocks it outright, with no Run anyway.</p>"
+    },
+    {
+      "id": "tag:github.com,2008:Repository/1473835621/v2.0.2",
+      "repository": "dazacode/vilauncher",
+      "title": "VILauncher v2.0.2",
+      "published": "2026-11-30T08:00:44Z",
+      "url": "https://github.com/dazacode/vilauncher/releases/tag/v2.0.2",
+      "summary": "<h3>Fixed</h3>\n<ul>\n<li><strong>Projects from the list on Codeberg and other sites:</strong> a project the list keeps outside GitHub (such as Whiplash, on Codeberg) was downloaded from a GitHub address that does not exist, and its install failed with <code>repository ... not found</code>. It now downloads from its own site, and Whiplash builds the NVIDIA or AMD version for this PC's card.</li>\n</ul>\n<p><strong>Full Changelog</strong>: <a class=\"commit-link\" href=\"https://github.com/dazacode/vilauncher/compare/v2.0.1...v2.0.2\"><tt>v2.0.1...v2.0.2</tt></a></p>"
+    },
+    {
+      "id": "tag:github.com,2008:Repository/1473835621/v2.0.1",
+      "repository": "dazacode/vilauncher",
+      "title": "VILauncher v2.0.1",
+      "published": "2026-11-30T07:45:11Z",
+      "url": "https://github.com/dazacode/vilauncher/releases/tag/v2.0.1",
+      "summary": "<h3>Fixed</h3>\n<ul>\n<li><strong>Repo links from any Git site:</strong> <em>Add a build</em> now takes a page of a repo's website, not only its clone link: Codeberg, Gitea and Forgejo (<code>/src/branch/&lt;branch&gt;/...</code>), GitLab (<code>/-/tree/...</code>), GitHub and GitHub Enterprise (<code>/tree/...</code>), Bitbucket and SourceHut. The branch in the link is used, and a link to one folder of a repo builds that folder alone. A repo with one version per graphics card maker (such as <code>Whiplash-NVIDIA</code> and <code>Whiplash-AMD</code> side by side) builds the one for this PC's card.</li>\n</ul>\n<h2>What's Changed</h2>\n<ul>\n<li>README for VILauncher 2.0 with new screenshots by <a class=\"user-mention notranslate\" data-hovercard-type=\"user\" data-hovercard-url=\"/users/dazacode/hovercard\" data-octo-click=\"hovercard-link-click\" data-octo-dimensions=\"link_type:self\" href=\"https://github.com/dazacode\">@dazacode</a> in <a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6689300010\" data-permission-text=\"Title is private\" data-url=\"https://github.com/dazacode/vilauncher/issues/127\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/dazacode/vilauncher/pull/127/hovercard\" href=\"https://github.com/dazacode/vilauncher/pull/127\">#127</a></li>\n</ul>\n<p><strong>Full Changelog</strong>: <a class=\"commit-link\" href=\"https://github.com/dazacode/vilauncher/compare/v2.0.0...v2.0.1\"><tt>v2.0.0...v2.0.1</tt></a></p>"
+    },
+    {
+      "id": "tag:github.com,2008:Repository/1456187989/v3.1.3",
+      "repository": "deuxdoom/FrameDoubler",
+      "title": "FrameDoubler v3.1.3",
+      "published": "2026-11-30T07:41:37Z",
+      "url": "https://github.com/deuxdoom/FrameDoubler/releases/tag/v3.1.3",
+      "summary": "<h2>🚀 What's New in 3.1.3</h2>\n<p>캡처 신호에 맞는 설정 제안, 같은 프레임의 원본 비교 스크린샷, 녹화 구간 저장, 파일 변환 대기열 복원과 플레이 우선을 더하고, 녹화·업데이트 확인·캡처 재연결을 더 안정적으로 만들었습니다.</p>\n<h3>✨ 새 기능</h3>\n<ul>\n<li><strong>입력 신호 카드.</strong> 빠른 설정과 내 설정 점검 맨 위에 캡처 해상도·주사율, 측정한 게임 프레임률, 프레임 생성 결과, 모니터 주사율을 함께 보여 줍니다. 신호에 맞는 중복 제거·프레임 생성 설정을 한 번에 적용하고 되돌릴 수 있습니다.</li>\n<li><strong>원본과 비교 이미지 저장.</strong> 설정 → 재생에서 켜면 F7로 같은 입력 프레임의 보정 결과, 원본, 둘을 나란히 놓은 비교 이미지를 함께 저장합니다.</li>\n<li><strong>스크린샷 형식 선택.</strong> PNG·JPG·WebP 중에서 고를 수 있고, HDR 화면은 저장할 때 SDR로 변환합니다.</li>\n<li><strong>녹화 구간 저장.</strong> 보관함에서 녹화·리플레이의 원하는 구간만 다시 인코딩하지 않고 바로 새 파일로 저장합니다. 파일 이름에 게임 프리셋 이름을 넣고, 보관함에서 게임 이름으로 찾을 수 있습니다.</li>\n<li><strong>파일 변환 대기열 복원.</strong> 앱을 끄거나 업데이트해도 끝내지 못한 변환 대기열을 기억했다가 다음 실행 때 복원할 수 있습니다.</li>\n<li><strong>플레이 우선 변환.</strong> 파일 변환의 <code>캡처 중 변환</code>에서 <code>플레이 우선</code>을 고르면 캡처 중에는 변환을 멈추고, 캡처가 끝나면 이어서 완성합니다.</li>\n<li><strong>녹화 남은 시간.</strong> 녹화 중 저장 공간으로 남은 시간을 보여 주고, 공간이 부족해지면 캡처를 유지하면서 녹화 파일을 마무리합니다.</li>\n<li><strong>게임 커버.</strong> 전체 화면 제어바에 현재 프리셋 이름과 일치하는 게임 커버를 표시합니다.</li>\n</ul>\n<h3>🔄 변경</h3>\n<ul>\n<li><strong>창 크기 프리셋.</strong> 캡처 화면에 맞춰 창 크기를 조정했고, 설정의 크기 버튼을 누르면 열린 창에 바로 적용됩니다.</li>\n</ul>\n<h3>🛠️ 수정</h3>\n<ul>\n<li><strong>VFG 시작 실패.</strong> NVIDIA VFG가 시작 준비 중 실패해도 캡처 원본을 계속 보여 주고, 사용 가능한 화질 개선을 적용합니다.</li>\n<li><strong>업데이트 확인 제한.</strong> GitHub 요청이 제한되면 다시 확인할 수 있는 시각과 공식 릴리스 링크를 표시합니다.</li>\n<li><strong>캡처 재연결.</strong> 영상이 잠깐 돌아왔다가 다시 끊길 때 재연결 횟수가 계속 초기화되던 문제를 고쳤습니다.</li>\n</ul>\n<h3><g-emoji class=\"g-emoji\" alias=\"warning\">⚠️</g-emoji> 알아 둘 점</h3>\n<ul>\n<li>Windows 10·11 64비트와 DirectX 12를 지원하는 NVIDIA GeForce RTX GPU가 기준 환경입니다.</li>\n<li>3.1.0~3.1.2에서는 앱의 업데이트 알림으로 설치할 수 있습니다. 기존 사용자 설정과 NVIDIA 런타임은 유지됩니다.</li>\n</ul>\n<hr>\n<h3>📦 설치 방법</h3>\n<ol>\n<li><code>FrameDoubler_v313.zip</code>을 내려받아 새 폴더에 풉니다.</li>\n<li>압축을 푼 <code>FrameDoubler</code> 폴더에서 <code>FrameDoubler.exe</code>를 실행합니다.</li>\n<li>NVIDIA 런타임이 없으면 앱에서 설치합니다. 홈에서 캡처 카드를 연결합니다.</li>\n</ol>\n<h3>🔐 파일 검증</h3>\n<table>\n<thead>\n<tr>\n<th>파일</th>\n<th align=\"right\">크기</th>\n<th>🔐 SHA256</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><code>FrameDoubler_v313.zip</code></td>\n<td align=\"right\">65,336,169바이트</td>\n<td><code>D2D7D9208A742BCF7F7F96A1360C643F1DD83912935732DD9449FB354F82B72E</code></td>\n</tr>\n</tbody>\n</table>\n<div class=\"highlight highlight-source-powershell notranslate position-relative overflow-auto\" data-snippet-clipboard-copy-content=\"Get-FileHash FrameDoubler_v313.zip -Algorithm SHA256\"><pre><span class=\"pl-c1\">Get-FileHash</span> FrameDoubler_v313.zip <span class=\"pl-k\">-</span>Algorithm SHA256</pre></div>\n<hr>\n<p><strong>🔍 전체 변경 기록</strong> <a href=\"https://github.com/deuxdoom/FrameDoubler/blob/v3.1.3/CHANGELOG.md\">CHANGELOG.md</a></p>"
+    },
+    {
+      "id": "tag:github.com,2008:Repository/1475902752/v0.5.18",
+      "repository": "NeonTideVI/neon-tide",
+      "title": "Neon Tide 0.5.18",
+      "published": "2026-11-30T05:14:17Z",
+      "url": "https://github.com/NeonTideVI/neon-tide/releases/tag/v0.5.18",
+      "summary": "<h3>Download</h3>\n<ol>\n<li>Under <strong>Assets</strong> below, click <strong>NeonTide-0.5.18.zip</strong>.</li>\n<li>Unzip it and run <strong>NeonTide.exe</strong>. Nothing to install.</li>\n</ol>\n<p>Windows 10 or 11, 64-bit. The step-by-step guide for getting your save off the PS5 is on <a href=\"https://neontidevi.netlify.app\" rel=\"nofollow\">https://neontidevi.netlify.app</a>. <code>latest.txt</code> and <code>NeonTide.exe.sha256</code> are for the built-in update check and for checking the file.</p>\n<hr>\n<h2>New in 0.5.18</h2>\n<ul>\n<li>Garage: the Pegassi Tempesta is offered as the standard car and as \"Police look, normal car\".</li>\n<li>Garage: added Tempestas can be tuned.</li>\n<li>Garage: vehicle builds updated.</li>\n</ul>\n<p><strong>SHA-256 of NeonTide.exe:</strong> <code>B0DC92047069B0279FD03FEF098888819081141AE3C8CAC3458941366B2E9DC8</code></p>"
+    },
+    {
+      "id": "tag:github.com,2008:Repository/1473835621/v2.0.0",
+      "repository": "dazacode/vilauncher",
+      "title": "VILauncher v2.0.0",
+      "published": "2026-11-30T05:05:50Z",
+      "url": "https://github.com/dazacode/vilauncher/releases/tag/v2.0.0",
+      "summary": "<p>VILauncher 2 puts the library over GTA VI's art, with themes of your own and a foldable library. It adds the community benchmark (session reports, <em>Share this session…</em> and <em>Players with a card like yours</em>), a trust notice before a project's first install, the <em>Changes</em> tab and <em>What's new?</em> for updates, save protection, an HTTP proxy, favourites and watched projects, actions on several projects at once, PS4 and PS5 controllers as Xbox pads, and Polish, Hungarian and Brazilian Portuguese. Problem reports and saved logs now keep your folders and names private, and a preset name you typed stays out of session records.</p>\n<h3>New</h3>\n<ul>\n<li><strong>A new look:</strong> the library shows the selected build over official GTA VI artwork and screenshots from Rockstar Games, with its one main button, its status and its details right under it. <em>Settings → Appearance</em> picks the library background (or shuffles one at each launch) and makes up to three looks of your own (base, accent, background, glass and roundness), shared with a code. The library panel folds to its icons, <em>Mods</em> has a page of its own, and <em>Disk space</em> lists what each project takes, largest first, with what can be freed. The README is also in Traditional and Simplified Chinese.</li>\n<li><strong>Polish:</strong> the window now speaks Polski, chosen from the system language or under <em>Settings → Appearance → Language</em>. Any <code>pl</code> system language uses it (<a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6680038476\" data-permission-text=\"Title is private\" data-url=\"https://github.com/dazacode/vilauncher/issues/81\" data-hovercard-type=\"issue\" data-hovercard-url=\"/dazacode/vilauncher/issues/81/hovercard\" href=\"https://github.com/dazacode/vilauncher/issues/81\">#81</a>, requested by <a class=\"user-mention notranslate\" data-hovercard-type=\"user\" data-hovercard-url=\"/users/Matartos/hovercard\" data-octo-click=\"hovercard-link-click\" data-octo-dimensions=\"link_type:self\" href=\"https://github.com/Matartos\">@Matartos</a>).</li>\n<li><strong>Build telemetry for the community benchmark:</strong> while a game plays, the launcher reads the build's own output for a few numbers: seconds to the first frame, pipelines made and loaded from the cache, pipeline-library rejections, pipelines refused for memory (<code>0x8007000E</code>), memory-guard put-offs, device losses and frame-rate dips, plus the time spent preparing shaders before Play, the known problems the output named, the fixes applied before it, the Agility SDK version beside the program and how many switches the launcher set. Only counts and fixed ids are kept, never a line, path or name, and nothing is sent anywhere by this.</li>\n<li><strong>Measured sessions kept:</strong> each Play now leaves a structured record (frame rate after the warm-up with its lows, bands and measured reading interval, length, how it ended, the build, the PC and the launch configuration). The last 20 per project are kept with the launcher's settings, never with the saves. One Play counts as one session across the F1 menu's restarts. The session summary in the log reads as before. A ZIP imported from now on is identified by its SHA-256.</li>\n<li><strong>Peak memory of a session:</strong> the game's peak RAM is now measured (Windows: its peak working set; Linux: its peak resident set), and on Windows its video memory is sampled about every 2 seconds from the GPU process memory counters (approximate), with whether it reached about the card's limit. Not measured on a Mac, where the game runs inside a runner.</li>\n<li><strong>Session reports</strong> (<em>Activity</em> tab): each recent Play has its own report on this PC: frame rate with its lows and bands, length and how it ended, peak memory, what the build reported (time to first frame, shader prep, pipeline cache hit rate, refused pipelines, memory-guard warnings, driver resets, dips) and the known problems and fixes. When the build changed, <em>This build vs your last one</em> puts the two side by side. Nothing leaves the PC.</li>\n<li><strong>Share this session…</strong> (community benchmark): a report can be shared as a public GitHub issue in <a href=\"https://github.com/dazacode/vilauncher-bench\">dazacode/vilauncher-bench</a>. The dialog shows the exact payload and what is in it, says the issue is public and tied to your GitHub account, and can save your last job log (names, folders, addresses and serial-like values removed) to drag into the issue. The launcher only opens GitHub's form; you press Submit. When a session ends it can ask once; <em>Settings → Privacy → Never ask to share sessions</em> turns that off.</li>\n<li><strong>Players with a card like yours</strong> (<em>Overview</em>, next to <em>Your PC</em>): what players with the same graphics card class (or, while there are too few, its speed tier) measured on this project with the settings you last played: median frame rate and its middle half, 1 % low of readings, crashes per hour, memory, time to first frame, pipeline cache hit rate, and the commits it covers, with <em>Enough data</em>, <em>Early data</em> or <em>Not enough data yet</em>. Other cards are one click away, and builds are compared side by side once two have data. Imported builds match by commit or ZIP fingerprint. The tracker's numbers stay as they are, and nothing is sorted by these. Read from the benchmark's public page at most every 6 hours.</li>\n<li><strong>PS4 and PS5 controllers as Xbox pads</strong> (<em>Settings → Mods &amp; controls</em>, Windows, off by default): DualShock 4, DualSense and DualSense Edge, over USB or Bluetooth, play as Xbox pads in every project, with analog sticks and triggers and rumble, and no Steam Input or DS4Windows. At each Play the launcher puts its own <code>xinput1_4.dll</code> beside a 64-bit program it installed; a project's own <code>xinput1_4.dll</code> is never replaced, and turning the setting off or removing a project takes the launcher's copy away (<a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6686226007\" data-permission-text=\"Title is private\" data-url=\"https://github.com/dazacode/vilauncher/issues/105\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/dazacode/vilauncher/pull/105/hovercard\" href=\"https://github.com/dazacode/vilauncher/pull/105\">#105</a>, thanks <a class=\"user-mention notranslate\" data-hovercard-type=\"user\" data-hovercard-url=\"/users/donpolloasd/hovercard\" data-octo-click=\"hovercard-link-click\" data-octo-dimensions=\"link_type:self\" href=\"https://github.com/donpolloasd\">@donpolloasd</a>).</li>\n<li><strong>HTTP proxy</strong> (<em>Settings → Network</em>): for places where GitHub is hard to reach, a local HTTP proxy such as <code>http://127.0.0.1:7890</code> is used for the project list, Git downloads, Rust packages, release notes and the launcher's own updates, from the next start. It takes no user name or password, and a proxy is left out of problem reports and saved logs (<a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6676481380\" data-permission-text=\"Title is private\" data-url=\"https://github.com/dazacode/vilauncher/issues/77\" data-hovercard-type=\"issue\" data-hovercard-url=\"/dazacode/vilauncher/issues/77/hovercard\" href=\"https://github.com/dazacode/vilauncher/issues/77\">#77</a>, thanks <a class=\"user-mention notranslate\" data-hovercard-type=\"user\" data-hovercard-url=\"/users/ySKELLETONX/hovercard\" data-octo-click=\"hovercard-link-click\" data-octo-dimensions=\"link_type:self\" href=\"https://github.com/ySKELLETONX\">@ySKELLETONX</a>).</li>\n<li><strong>Several projects at once:</strong> Ctrl+click (Cmd+click on a Mac) projects in the sidebar, or <em>Select</em> in their right-click menu, and the bar under the list installs, updates, warms up or uninstalls them; a right click on one of them offers the same, plus favourites and watched for all. <em>Update all</em> shows over the list when more than one installed project has an update. Each action first lists the projects, with Back and Confirm, and any can be taken off the list; installing projects never installed asks whether you trust their authors. They run one after another; one that fails or cannot be done is noted, its log kept, and the others go on (<a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6681955064\" data-permission-text=\"Title is private\" data-url=\"https://github.com/dazacode/vilauncher/issues/89\" data-hovercard-type=\"issue\" data-hovercard-url=\"/dazacode/vilauncher/issues/89/hovercard\" href=\"https://github.com/dazacode/vilauncher/issues/89\">#89</a>, thanks <a class=\"user-mention notranslate\" data-hovercard-type=\"user\" data-hovercard-url=\"/users/ySKELLETONX/hovercard\" data-octo-click=\"hovercard-link-click\" data-octo-dimensions=\"link_type:self\" href=\"https://github.com/ySKELLETONX\">@ySKELLETONX</a>).</li>\n<li><strong>Favourites and watched projects:</strong> right-click a project in the sidebar for its menu (the same as <em>...</em> on its page, plus Update), with <em>Add to favourites</em> and <em>Watch</em>. Favourites and watched projects get their own groups at the top of the list, and are kept with the launcher's settings (<a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6682008979\" data-permission-text=\"Title is private\" data-url=\"https://github.com/dazacode/vilauncher/issues/90\" data-hovercard-type=\"issue\" data-hovercard-url=\"/dazacode/vilauncher/issues/90/hovercard\" href=\"https://github.com/dazacode/vilauncher/issues/90\">#90</a>, thanks <a class=\"user-mention notranslate\" data-hovercard-type=\"user\" data-hovercard-url=\"/users/ySKELLETONX/hovercard\" data-octo-click=\"hovercard-link-click\" data-octo-dimensions=\"link_type:self\" href=\"https://github.com/ySKELLETONX\">@ySKELLETONX</a>).</li>\n<li><strong>Brazilian Portuguese and Hungarian:</strong> the window now speaks Português (Brasil) and Magyar, chosen from the system language or under <em>Settings → Appearance → Language</em>. Any <code>pt</code> system language uses Brazilian Portuguese (<a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6682406412\" data-permission-text=\"Title is private\" data-url=\"https://github.com/dazacode/vilauncher/issues/91\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/dazacode/vilauncher/pull/91/hovercard\" href=\"https://github.com/dazacode/vilauncher/pull/91\">#91</a>, thanks <a class=\"user-mention notranslate\" data-hovercard-type=\"user\" data-hovercard-url=\"/users/ySKELLETONX/hovercard\" data-octo-click=\"hovercard-link-click\" data-octo-dimensions=\"link_type:self\" href=\"https://github.com/ySKELLETONX\">@ySKELLETONX</a>; <a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6682916731\" data-permission-text=\"Title is private\" data-url=\"https://github.com/dazacode/vilauncher/issues/93\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/dazacode/vilauncher/pull/93/hovercard\" href=\"https://github.com/dazacode/vilauncher/pull/93\">#93</a>, thanks <a class=\"user-mention notranslate\" data-hovercard-type=\"user\" data-hovercard-url=\"/users/akosd127/hovercard\" data-octo-click=\"hovercard-link-click\" data-octo-dimensions=\"link_type:self\" href=\"https://github.com/akosd127\">@akosd127</a>).</li>\n<li><strong>Mods for VIctory-NVIDIA</strong> (<em>Settings → Mods &amp; controls</em>, Windows): VIctory-NVIDIA v2026.11.29.01 loads every DLL in <code>%LOCALAPPDATA%�ictorymods</code> at each start (its PR #1892). The launcher lists them, adds a DLL, turns one off (renamed to <code>.dll.off</code>, which the game skips) or on again, removes one, and opens the folder. It never downloads or runs a mod itself, and never overwrites one. Screenshot mode hides the folder's path.</li>\n<li><strong>Memory saver on VIctory-NVIDIA:</strong> most of its switches are KLBF Lab's, which this build does not read. On a <code>victory play</code> start it now also sends the ones the build does read for the same need, from its docs/windows-memory.md: two pipeline workers (Light and up), and a smaller VRAM reserve for later render targets, given back once they settle (Very light). A value of your own always wins.</li>\n<li><strong>Short of Windows memory, told apart:</strong> when the game's memory guard reports the commit limit (RAM and page file) and the driver refuses pipelines with <code>0x8007000E</code>, Fix and verify says the PC is short, not the card, and how to let Windows manage the page file. Its fix turns on Series S and the memory saver, and leaves the render scale and output alone. For VIctory-NVIDIA on 16 GB of RAM, two pipeline workers is offered as a possible setting when a start does not already send it.</li>\n<li><strong>Start-up reservation crash of VIctory-NVIDIA v2026.11.29.01 named:</strong> <code>XMemVirtualAlloc refused … (os error 8)</code> followed by a stop is a problem of that release on some PCs, not of RAM or switches. The launcher says so and points to <em>Restore previous build</em>.</li>\n<li><strong>Changes tab:</strong> each project has a <em>Changes</em> tab with the installed commit, the available update and the previous build, links to compare them and to the releases on GitHub, and <em>Restore previous build</em> (<a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6680530343\" data-permission-text=\"Title is private\" data-url=\"https://github.com/dazacode/vilauncher/issues/86\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/dazacode/vilauncher/pull/86/hovercard\" href=\"https://github.com/dazacode/vilauncher/pull/86\">#86</a>, thanks <a class=\"user-mention notranslate\" data-hovercard-type=\"user\" data-hovercard-url=\"/users/Matartos/hovercard\" data-octo-click=\"hovercard-link-click\" data-octo-dimensions=\"link_type:self\" href=\"https://github.com/Matartos\">@Matartos</a>).</li>\n<li><strong>Save protection</strong> (<em>Settings → Storage</em>, off by default): when on, the launcher makes a verified checkpoint of the active save before an update or a rollback, and stops before changing the build if the backup fails (<a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6680507646\" data-permission-text=\"Title is private\" data-url=\"https://github.com/dazacode/vilauncher/issues/85\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/dazacode/vilauncher/pull/85/hovercard\" href=\"https://github.com/dazacode/vilauncher/pull/85\">#85</a>, thanks <a class=\"user-mention notranslate\" data-hovercard-type=\"user\" data-hovercard-url=\"/users/Matartos/hovercard\" data-octo-click=\"hovercard-link-click\" data-octo-dimensions=\"link_type:self\" href=\"https://github.com/Matartos\">@Matartos</a>).</li>\n<li><strong>What's new in an update:</strong> under a project's update notice, an expandable <em>What's new?</em> lists the commits between your build and the update, tells repository maintenance apart from other changes, hides merge commits unless you ask, and links to the exact comparison on GitHub. Read only from GitHub's public API, and hidden in screenshot mode (<a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6686012302\" data-permission-text=\"Title is private\" data-url=\"https://github.com/dazacode/vilauncher/issues/102\" data-hovercard-type=\"issue\" data-hovercard-url=\"/dazacode/vilauncher/issues/102/hovercard\" href=\"https://github.com/dazacode/vilauncher/issues/102\">#102</a>, <a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6686108821\" data-permission-text=\"Title is private\" data-url=\"https://github.com/dazacode/vilauncher/issues/103\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/dazacode/vilauncher/pull/103/hovercard\" href=\"https://github.com/dazacode/vilauncher/pull/103\">#103</a>, thanks <a class=\"user-mention notranslate\" data-hovercard-type=\"user\" data-hovercard-url=\"/users/neocromicon/hovercard\" data-octo-click=\"hovercard-link-click\" data-octo-dimensions=\"link_type:self\" href=\"https://github.com/neocromicon\">@neocromicon</a>).</li>\n<li><strong>Do you trust this project?</strong> Before a project's first install, the launcher says where its code comes from (with a link to read it), that VILauncher does not review or vouch for any project, that an author can change the code with any update, and never to run a \"fix\" program or ZIP posted in comments. Install starts once you tick that you trust the project's author; it is asked once per project. Suggested by <a href=\"https://x.com/GTA6Whisper\" rel=\"nofollow\">GTA SIX Whispers</a>.</li>\n<li><strong>Screens that are not 16:9:</strong> VIctory-NVIDIA v2026.11.29.01 sizes its picture after the screen's shape, and players on 21:9, 32:9 and 16:10 screens report it stopping at the start. On such a screen the launcher asks for 2560x1440, the size before, unless you set <code>VICTORY_NATIVE_SIZE</code> yourself or in the F1 menu.</li>\n</ul>\n<h3>Changed</h3>\n<ul>\n<li><strong>One rule for the main graphics card:</strong> the launcher, the fit check and session records now all take the same card: a card before graphics built into the processor, then the most video memory, then NVIDIA, AMD, Intel. On Linux the card's model name is read from the PCI id list when the system has one (no more \"NVIDIA graphics card 0x2786\"), and NVIDIA's driver version and the kernel release are recorded; on Windows the driver version and OS version are.</li>\n<li><strong>Keyboard keys for the controller skip builds with their own mouse and keyboard:</strong> VIctory-NVIDIA from v2026.11.29.01 has mouse and keyboard controls of its own (F1, MOUSE AND KEYBOARD; keys in <code>bindings.ini</code>), so the launcher's keys leave it alone and are never remapped twice. Every other fork still reads the fixed keyboard table, and keeps the launcher's keys. The launcher tells the builds apart from the program itself.</li>\n</ul>\n<h3>Fixed</h3>\n<ul>\n<li><strong>Saved job logs keep your folders private:</strong> <code>logs\\&lt;slug&gt;.log</code> left out your name and home folder but not the game folder, the shader cache and saves folders, a custom install folder or a local program's folder, which problem reports already hid. Logs, problem reports and the diagnostic summary now share one list, match folders and names in any letter case, and also hide MAC addresses and Steam IDs.</li>\n<li><strong>Launcher update:</strong> pressing Update no longer makes the update card disappear with nothing happening. The card now stays through the download and shows <strong>Restart now</strong> when the new version is ready; before, the window lost the version's name once the download started, so that button never appeared. A failed download says why and offers Try again and the download page.</li>\n<li><strong>F1 menu on VIctory-NVIDIA:</strong> the launcher no longer closes the game whenever the F1 menu saves a choice. That build applies its choices and restarts itself for those that need it; the launcher's own watcher closed it even for choices applied at once.</li>\n<li><strong>Fewer <code>--help</code> runs:</strong> the launcher asks a build what it offers once per program file, not before every check and start (seconds each through Wine or CrossOver).</li>\n<li><strong>Agent tool:</strong> <code>status</code> said a VIctory-NVIDIA build was not installed. The project has a <code>diag</code> profile, and the tool looked for the program there; the launcher builds <code>release</code>, as the tool now does too.</li>\n<li><strong>VIctory builds whose program has another name:</strong> a fork whose <code>victory</code> package builds a program under its own name (SlaktarnVI's <code>valhalla</code>) is now built, recorded and played as a VIctory build. Before, Play said it was not installed and Fix and verify blamed antivirus (<a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6672632346\" data-permission-text=\"Title is private\" data-url=\"https://github.com/dazacode/vilauncher/issues/69\" data-hovercard-type=\"issue\" data-hovercard-url=\"/dazacode/vilauncher/issues/69/hovercard\" href=\"https://github.com/dazacode/vilauncher/issues/69\">#69</a>, <a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6681283837\" data-permission-text=\"Title is private\" data-url=\"https://github.com/dazacode/vilauncher/issues/88\" data-hovercard-type=\"issue\" data-hovercard-url=\"/dazacode/vilauncher/issues/88/hovercard\" href=\"https://github.com/dazacode/vilauncher/issues/88\">#88</a>; <a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6682442236\" data-permission-text=\"Title is private\" data-url=\"https://github.com/dazacode/vilauncher/issues/92\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/dazacode/vilauncher/pull/92/hovercard\" href=\"https://github.com/dazacode/vilauncher/pull/92\">#92</a>, thanks <a class=\"user-mention notranslate\" data-hovercard-type=\"user\" data-hovercard-url=\"/users/ySKELLETONX/hovercard\" data-octo-click=\"hovercard-link-click\" data-octo-dimensions=\"link_type:self\" href=\"https://github.com/ySKELLETONX\">@ySKELLETONX</a>).</li>\n</ul>\n<h3>Thanks</h3>\n<ul>\n<li><strong><a class=\"user-mention notranslate\" data-hovercard-type=\"user\" data-hovercard-url=\"/users/ySKELLETONX/hovercard\" data-octo-click=\"hovercard-link-click\" data-octo-dimensions=\"link_type:self\" href=\"https://github.com/ySKELLETONX\">@ySKELLETONX</a></strong>: the Brazilian Portuguese translation (<a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6682406412\" data-permission-text=\"Title is private\" data-url=\"https://github.com/dazacode/vilauncher/issues/91\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/dazacode/vilauncher/pull/91/hovercard\" href=\"https://github.com/dazacode/vilauncher/pull/91\">#91</a>), playing VIctory builds whose program has another name (<a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6682442236\" data-permission-text=\"Title is private\" data-url=\"https://github.com/dazacode/vilauncher/issues/92\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/dazacode/vilauncher/pull/92/hovercard\" href=\"https://github.com/dazacode/vilauncher/pull/92\">#92</a>), the HTTP proxy setting (<a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6676481380\" data-permission-text=\"Title is private\" data-url=\"https://github.com/dazacode/vilauncher/issues/77\" data-hovercard-type=\"issue\" data-hovercard-url=\"/dazacode/vilauncher/issues/77/hovercard\" href=\"https://github.com/dazacode/vilauncher/issues/77\">#77</a>), favourites and watched projects (<a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6682008979\" data-permission-text=\"Title is private\" data-url=\"https://github.com/dazacode/vilauncher/issues/90\" data-hovercard-type=\"issue\" data-hovercard-url=\"/dazacode/vilauncher/issues/90/hovercard\" href=\"https://github.com/dazacode/vilauncher/issues/90\">#90</a>), and bulk actions (<a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6681955064\" data-permission-text=\"Title is private\" data-url=\"https://github.com/dazacode/vilauncher/issues/89\" data-hovercard-type=\"issue\" data-hovercard-url=\"/dazacode/vilauncher/issues/89/hovercard\" href=\"https://github.com/dazacode/vilauncher/issues/89\">#89</a>).</li>\n<li><strong><a class=\"user-mention notranslate\" data-hovercard-type=\"user\" data-hovercard-url=\"/users/akosd127/hovercard\" data-octo-click=\"hovercard-link-click\" data-octo-dimensions=\"link_type:self\" href=\"https://github.com/akosd127\">@akosd127</a></strong>: the Hungarian translation (<a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6682916731\" data-permission-text=\"Title is private\" data-url=\"https://github.com/dazacode/vilauncher/issues/93\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/dazacode/vilauncher/pull/93/hovercard\" href=\"https://github.com/dazacode/vilauncher/pull/93\">#93</a>).</li>\n<li><strong><a class=\"user-mention notranslate\" data-hovercard-type=\"user\" data-hovercard-url=\"/users/Matartos/hovercard\" data-octo-click=\"hovercard-link-click\" data-octo-dimensions=\"link_type:self\" href=\"https://github.com/Matartos\">@Matartos</a></strong>: the Changes tab (<a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6680530343\" data-permission-text=\"Title is private\" data-url=\"https://github.com/dazacode/vilauncher/issues/86\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/dazacode/vilauncher/pull/86/hovercard\" href=\"https://github.com/dazacode/vilauncher/pull/86\">#86</a>), save protection (<a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6680507646\" data-permission-text=\"Title is private\" data-url=\"https://github.com/dazacode/vilauncher/issues/85\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/dazacode/vilauncher/pull/85/hovercard\" href=\"https://github.com/dazacode/vilauncher/pull/85\">#85</a>), and asking for Polish (<a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6680038476\" data-permission-text=\"Title is private\" data-url=\"https://github.com/dazacode/vilauncher/issues/81\" data-hovercard-type=\"issue\" data-hovercard-url=\"/dazacode/vilauncher/issues/81/hovercard\" href=\"https://github.com/dazacode/vilauncher/issues/81\">#81</a>).</li>\n<li><strong><a class=\"user-mention notranslate\" data-hovercard-type=\"user\" data-hovercard-url=\"/users/neocromicon/hovercard\" data-octo-click=\"hovercard-link-click\" data-octo-dimensions=\"link_type:self\" href=\"https://github.com/neocromicon\">@neocromicon</a></strong>: <em>What's new?</em> for project updates (<a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6686108821\" data-permission-text=\"Title is private\" data-url=\"https://github.com/dazacode/vilauncher/issues/103\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/dazacode/vilauncher/pull/103/hovercard\" href=\"https://github.com/dazacode/vilauncher/pull/103\">#103</a>).</li>\n<li><strong><a class=\"user-mention notranslate\" data-hovercard-type=\"user\" data-hovercard-url=\"/users/donpolloasd/hovercard\" data-octo-click=\"hovercard-link-click\" data-octo-dimensions=\"link_type:self\" href=\"https://github.com/donpolloasd\">@donpolloasd</a></strong>: PS4 and PS5 controllers as Xbox pads (<a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6686226007\" data-permission-text=\"Title is private\" data-url=\"https://github.com/dazacode/vilauncher/issues/105\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/dazacode/vilauncher/pull/105/hovercard\" href=\"https://github.com/dazacode/vilauncher/pull/105\">#105</a>).</li>\n<li><strong><a href=\"https://x.com/GTA6Whisper\" rel=\"nofollow\">GTA SIX Whispers</a></strong>: safety feedback, and the trust notice before a project's first install.</li>\n</ul>\n<h2>What's Changed</h2>\n<ul>\n<li>Support VIctory-NVIDIA v2026.11.29.01: mods, its own controls, memory by <a class=\"user-mention notranslate\" data-hovercard-type=\"user\" data-hovercard-url=\"/users/dazacode/hovercard\" data-octo-click=\"hovercard-link-click\" data-octo-dimensions=\"link_type:self\" href=\"https://github.com/dazacode\">@dazacode</a> in <a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6677471879\" data-permission-text=\"Title is private\" data-url=\"https://github.com/dazacode/vilauncher/issues/78\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/dazacode/vilauncher/pull/78/hovercard\" href=\"https://github.com/dazacode/vilauncher/pull/78\">#78</a></li>\n<li>Keep the launcher update card through download and failure by <a class=\"user-mention notranslate\" data-hovercard-type=\"user\" data-hovercard-url=\"/users/dazacode/hovercard\" data-octo-click=\"hovercard-link-click\" data-octo-dimensions=\"link_type:self\" href=\"https://github.com/dazacode\">@dazacode</a> in <a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6674871420\" data-permission-text=\"Title is private\" data-url=\"https://github.com/dazacode/vilauncher/issues/74\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/dazacode/vilauncher/pull/74/hovercard\" href=\"https://github.com/dazacode/vilauncher/pull/74\">#74</a></li>\n<li>Find and play a VIctory build whose program has another name (<a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6672632346\" data-permission-text=\"Title is private\" data-url=\"https://github.com/dazacode/vilauncher/issues/69\" data-hovercard-type=\"issue\" data-hovercard-url=\"/dazacode/vilauncher/issues/69/hovercard\" href=\"https://github.com/dazacode/vilauncher/issues/69\">#69</a>, <a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6681283837\" data-permission-text=\"Title is private\" data-url=\"https://github.com/dazacode/vilauncher/issues/88\" data-hovercard-type=\"issue\" data-hovercard-url=\"/dazacode/vilauncher/issues/88/hovercard\" href=\"https://github.com/dazacode/vilauncher/issues/88\">#88</a>) by <a class=\"user-mention notranslate\" data-hovercard-type=\"user\" data-hovercard-url=\"/users/ySKELLETONX/hovercard\" data-octo-click=\"hovercard-link-click\" data-octo-dimensions=\"link_type:self\" href=\"https://github.com/ySKELLETONX\">@ySKELLETONX</a> in <a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6682442236\" data-permission-text=\"Title is private\" data-url=\"https://github.com/dazacode/vilauncher/issues/92\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/dazacode/vilauncher/pull/92/hovercard\" href=\"https://github.com/dazacode/vilauncher/pull/92\">#92</a></li>\n<li>Add Brazilian Portuguese translation by <a class=\"user-mention notranslate\" data-hovercard-type=\"user\" data-hovercard-url=\"/users/ySKELLETONX/hovercard\" data-octo-click=\"hovercard-link-click\" data-octo-dimensions=\"link_type:self\" href=\"https://github.com/ySKELLETONX\">@ySKELLETONX</a> in <a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6682406412\" data-permission-text=\"Title is private\" data-url=\"https://github.com/dazacode/vilauncher/issues/91\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/dazacode/vilauncher/pull/91/hovercard\" href=\"https://github.com/dazacode/vilauncher/pull/91\">#91</a></li>\n<li>Add Hungarian localization by <a class=\"user-mention notranslate\" data-hovercard-type=\"user\" data-hovercard-url=\"/users/akosd127/hovercard\" data-octo-click=\"hovercard-link-click\" data-octo-dimensions=\"link_type:self\" href=\"https://github.com/akosd127\">@akosd127</a> in <a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6682916731\" data-permission-text=\"Title is private\" data-url=\"https://github.com/dazacode/vilauncher/issues/93\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/dazacode/vilauncher/pull/93/hovercard\" href=\"https://github.com/dazacode/vilauncher/pull/93\">#93</a></li>\n<li>Credit the pt-BR, Hungarian and renamed-VIctory contributors by <a class=\"user-mention notranslate\" data-hovercard-type=\"user\" data-hovercard-url=\"/users/dazacode/hovercard\" data-octo-click=\"hovercard-link-click\" data-octo-dimensions=\"link_type:self\" href=\"https://github.com/dazacode\">@dazacode</a> in <a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6685716655\" data-permission-text=\"Title is private\" data-url=\"https://github.com/dazacode/vilauncher/issues/98\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/dazacode/vilauncher/pull/98/hovercard\" href=\"https://github.com/dazacode/vilauncher/pull/98\">#98</a></li>\n<li>Treat a missing Windows SDK as missing C++ build tools (<a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6681107370\" data-permission-text=\"Title is private\" data-url=\"https://github.com/dazacode/vilauncher/issues/87\" data-hovercard-type=\"issue\" data-hovercard-url=\"/dazacode/vilauncher/issues/87/hovercard\" href=\"https://github.com/dazacode/vilauncher/issues/87\">#87</a>) by <a class=\"user-mention notranslate\" data-hovercard-type=\"user\" data-hovercard-url=\"/users/dazacode/hovercard\" data-octo-click=\"hovercard-link-click\" data-octo-dimensions=\"link_type:self\" href=\"https://github.com/dazacode\">@dazacode</a> in <a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6685645580\" data-permission-text=\"Title is private\" data-url=\"https://github.com/dazacode/vilauncher/issues/96\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/dazacode/vilauncher/pull/96/hovercard\" href=\"https://github.com/dazacode/vilauncher/pull/96\">#96</a></li>\n<li>Install Rust from Install missing tools on Linux (<a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6678166853\" data-permission-text=\"Title is private\" data-url=\"https://github.com/dazacode/vilauncher/issues/79\" data-hovercard-type=\"issue\" data-hovercard-url=\"/dazacode/vilauncher/issues/79/hovercard\" href=\"https://github.com/dazacode/vilauncher/issues/79\">#79</a>) by <a class=\"user-mention notranslate\" data-hovercard-type=\"user\" data-hovercard-url=\"/users/dazacode/hovercard\" data-octo-click=\"hovercard-link-click\" data-octo-dimensions=\"link_type:self\" href=\"https://github.com/dazacode\">@dazacode</a> in <a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6685672281\" data-permission-text=\"Title is private\" data-url=\"https://github.com/dazacode/vilauncher/issues/97\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/dazacode/vilauncher/pull/97/hovercard\" href=\"https://github.com/dazacode/vilauncher/pull/97\">#97</a></li>\n<li>Ask whether the player trusts a project before its first install by <a class=\"user-mention notranslate\" data-hovercard-type=\"user\" data-hovercard-url=\"/users/dazacode/hovercard\" data-octo-click=\"hovercard-link-click\" data-octo-dimensions=\"link_type:self\" href=\"https://github.com/dazacode\">@dazacode</a> in <a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6685943787\" data-permission-text=\"Title is private\" data-url=\"https://github.com/dazacode/vilauncher/issues/100\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/dazacode/vilauncher/pull/100/hovercard\" href=\"https://github.com/dazacode/vilauncher/pull/100\">#100</a></li>\n<li>Add an expandable What's new to project update notices by <a class=\"user-mention notranslate\" data-hovercard-type=\"user\" data-hovercard-url=\"/users/dazacode/hovercard\" data-octo-click=\"hovercard-link-click\" data-octo-dimensions=\"link_type:self\" href=\"https://github.com/dazacode\">@dazacode</a> in <a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6686108821\" data-permission-text=\"Title is private\" data-url=\"https://github.com/dazacode/vilauncher/issues/103\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/dazacode/vilauncher/pull/103/hovercard\" href=\"https://github.com/dazacode/vilauncher/pull/103\">#103</a></li>\n<li>Save protection: verified checkpoints before updates and rollbacks by <a class=\"user-mention notranslate\" data-hovercard-type=\"user\" data-hovercard-url=\"/users/Matartos/hovercard\" data-octo-click=\"hovercard-link-click\" data-octo-dimensions=\"link_type:self\" href=\"https://github.com/Matartos\">@Matartos</a> in <a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6680507646\" data-permission-text=\"Title is private\" data-url=\"https://github.com/dazacode/vilauncher/issues/85\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/dazacode/vilauncher/pull/85/hovercard\" href=\"https://github.com/dazacode/vilauncher/pull/85\">#85</a></li>\n<li>Add per-project Changes tab with version comparison and rollback by <a class=\"user-mention notranslate\" data-hovercard-type=\"user\" data-hovercard-url=\"/users/Matartos/hovercard\" data-octo-click=\"hovercard-link-click\" data-octo-dimensions=\"link_type:self\" href=\"https://github.com/Matartos\">@Matartos</a> in <a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6680530343\" data-permission-text=\"Title is private\" data-url=\"https://github.com/dazacode/vilauncher/issues/86\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/dazacode/vilauncher/pull/86/hovercard\" href=\"https://github.com/dazacode/vilauncher/pull/86\">#86</a></li>\n<li>Credit Matartos for the Changes tab and save protection by <a class=\"user-mention notranslate\" data-hovercard-type=\"user\" data-hovercard-url=\"/users/dazacode/hovercard\" data-octo-click=\"hovercard-link-click\" data-octo-dimensions=\"link_type:self\" href=\"https://github.com/dazacode\">@dazacode</a> in <a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6686254174\" data-permission-text=\"Title is private\" data-url=\"https://github.com/dazacode/vilauncher/issues/106\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/dazacode/vilauncher/pull/106/hovercard\" href=\"https://github.com/dazacode/vilauncher/pull/106\">#106</a></li>\n<li>Add an HTTP proxy setting by <a class=\"user-mention notranslate\" data-hovercard-type=\"user\" data-hovercard-url=\"/users/dazacode/hovercard\" data-octo-click=\"hovercard-link-click\" data-octo-dimensions=\"link_type:self\" href=\"https://github.com/dazacode\">@dazacode</a> in <a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6686366992\" data-permission-text=\"Title is private\" data-url=\"https://github.com/dazacode/vilauncher/issues/108\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/dazacode/vilauncher/pull/108/hovercard\" href=\"https://github.com/dazacode/vilauncher/pull/108\">#108</a></li>\n<li>Open problem reports reliably: short issue links, full report on the clipboard by <a class=\"user-mention notranslate\" data-hovercard-type=\"user\" data-hovercard-url=\"/users/dazacode/hovercard\" data-octo-click=\"hovercard-link-click\" data-octo-dimensions=\"link_type:self\" href=\"https://github.com/dazacode\">@dazacode</a> in <a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6686368111\" data-permission-text=\"Title is private\" data-url=\"https://github.com/dazacode/vilauncher/issues/109\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/dazacode/vilauncher/pull/109/hovercard\" href=\"https://github.com/dazacode/vilauncher/pull/109\">#109</a></li>\n<li>Proposal: community benchmark shared through GitHub issues by <a class=\"user-mention notranslate\" data-hovercard-type=\"user\" data-hovercard-url=\"/users/dazacode/hovercard\" data-octo-click=\"hovercard-link-click\" data-octo-dimensions=\"link_type:self\" href=\"https://github.com/dazacode\">@dazacode</a> in <a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6686564923\" data-permission-text=\"Title is private\" data-url=\"https://github.com/dazacode/vilauncher/issues/111\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/dazacode/vilauncher/pull/111/hovercard\" href=\"https://github.com/dazacode/vilauncher/pull/111\">#111</a></li>\n<li>Favourite and watched projects, and a right-click menu in the sidebar by <a class=\"user-mention notranslate\" data-hovercard-type=\"user\" data-hovercard-url=\"/users/dazacode/hovercard\" data-octo-click=\"hovercard-link-click\" data-octo-dimensions=\"link_type:self\" href=\"https://github.com/dazacode\">@dazacode</a> in <a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6686457706\" data-permission-text=\"Title is private\" data-url=\"https://github.com/dazacode/vilauncher/issues/110\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/dazacode/vilauncher/pull/110/hovercard\" href=\"https://github.com/dazacode/vilauncher/pull/110\">#110</a></li>\n<li>Keep the game, cache, saves and install folders out of saved job logs by <a class=\"user-mention notranslate\" data-hovercard-type=\"user\" data-hovercard-url=\"/users/dazacode/hovercard\" data-octo-click=\"hovercard-link-click\" data-octo-dimensions=\"link_type:self\" href=\"https://github.com/dazacode\">@dazacode</a> in <a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6687209292\" data-permission-text=\"Title is private\" data-url=\"https://github.com/dazacode/vilauncher/issues/113\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/dazacode/vilauncher/pull/113/hovercard\" href=\"https://github.com/dazacode/vilauncher/pull/113\">#113</a></li>\n<li>Community benchmark doc: corrections from the research, status approved by <a class=\"user-mention notranslate\" data-hovercard-type=\"user\" data-hovercard-url=\"/users/dazacode/hovercard\" data-octo-click=\"hovercard-link-click\" data-octo-dimensions=\"link_type:self\" href=\"https://github.com/dazacode\">@dazacode</a> in <a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6687228907\" data-permission-text=\"Title is private\" data-url=\"https://github.com/dazacode/vilauncher/issues/114\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/dazacode/vilauncher/pull/114/hovercard\" href=\"https://github.com/dazacode/vilauncher/pull/114\">#114</a></li>\n<li>Keep a structured record of each Play (benchmark phase 1, part A) by <a class=\"user-mention notranslate\" data-hovercard-type=\"user\" data-hovercard-url=\"/users/dazacode/hovercard\" data-octo-click=\"hovercard-link-click\" data-octo-dimensions=\"link_type:self\" href=\"https://github.com/dazacode\">@dazacode</a> in <a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6687318056\" data-permission-text=\"Title is private\" data-url=\"https://github.com/dazacode/vilauncher/issues/115\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/dazacode/vilauncher/pull/115/hovercard\" href=\"https://github.com/dazacode/vilauncher/pull/115\">#115</a></li>\n<li>Measure a session's peak memory, one main-GPU rule (benchmark phase 1, part B) by <a class=\"user-mention notranslate\" data-hovercard-type=\"user\" data-hovercard-url=\"/users/dazacode/hovercard\" data-octo-click=\"hovercard-link-click\" data-octo-dimensions=\"link_type:self\" href=\"https://github.com/dazacode\">@dazacode</a> in <a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6687548061\" data-permission-text=\"Title is private\" data-url=\"https://github.com/dazacode/vilauncher/issues/116\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/dazacode/vilauncher/pull/116/hovercard\" href=\"https://github.com/dazacode/vilauncher/pull/116\">#116</a></li>\n<li>Build telemetry: tel and diag for each session record (benchmark phase 2) by <a class=\"user-mention notranslate\" data-hovercard-type=\"user\" data-hovercard-url=\"/users/dazacode/hovercard\" data-octo-click=\"hovercard-link-click\" data-octo-dimensions=\"link_type:self\" href=\"https://github.com/dazacode\">@dazacode</a> in <a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6687604981\" data-permission-text=\"Title is private\" data-url=\"https://github.com/dazacode/vilauncher/issues/118\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/dazacode/vilauncher/pull/118/hovercard\" href=\"https://github.com/dazacode/vilauncher/pull/118\">#118</a></li>\n<li>Session reports and Share this session (benchmark phases 3 and 5) by <a class=\"user-mention notranslate\" data-hovercard-type=\"user\" data-hovercard-url=\"/users/dazacode/hovercard\" data-octo-click=\"hovercard-link-click\" data-octo-dimensions=\"link_type:self\" href=\"https://github.com/dazacode\">@dazacode</a> in <a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6687592771\" data-permission-text=\"Title is private\" data-url=\"https://github.com/dazacode/vilauncher/issues/117\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/dazacode/vilauncher/pull/117/hovercard\" href=\"https://github.com/dazacode/vilauncher/pull/117\">#117</a></li>\n<li>Players with a card like yours (benchmark phase 6) by <a class=\"user-mention notranslate\" data-hovercard-type=\"user\" data-hovercard-url=\"/users/dazacode/hovercard\" data-octo-click=\"hovercard-link-click\" data-octo-dimensions=\"link_type:self\" href=\"https://github.com/dazacode\">@dazacode</a> in <a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6687918795\" data-permission-text=\"Title is private\" data-url=\"https://github.com/dazacode/vilauncher/issues/119\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/dazacode/vilauncher/pull/119/hovercard\" href=\"https://github.com/dazacode/vilauncher/pull/119\">#119</a></li>\n<li>Install, update, warm up or uninstall several projects by <a class=\"user-mention notranslate\" data-hovercard-type=\"user\" data-hovercard-url=\"/users/dazacode/hovercard\" data-octo-click=\"hovercard-link-click\" data-octo-dimensions=\"link_type:self\" href=\"https://github.com/dazacode\">@dazacode</a> in <a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6686679546\" data-permission-text=\"Title is private\" data-url=\"https://github.com/dazacode/vilauncher/issues/112\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/dazacode/vilauncher/pull/112/hovercard\" href=\"https://github.com/dazacode/vilauncher/pull/112\">#112</a></li>\n<li>Keep every bench payload within the schema and match the bench repo's checks by <a class=\"user-mention notranslate\" data-hovercard-type=\"user\" data-hovercard-url=\"/users/dazacode/hovercard\" data-octo-click=\"hovercard-link-click\" data-octo-dimensions=\"link_type:self\" href=\"https://github.com/dazacode\">@dazacode</a> in <a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6688237805\" data-permission-text=\"Title is private\" data-url=\"https://github.com/dazacode/vilauncher/issues/120\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/dazacode/vilauncher/pull/120/hovercard\" href=\"https://github.com/dazacode/vilauncher/pull/120\">#120</a></li>\n<li>Keep a preset name the player typed out of bench payloads by <a class=\"user-mention notranslate\" data-hovercard-type=\"user\" data-hovercard-url=\"/users/dazacode/hovercard\" data-octo-click=\"hovercard-link-click\" data-octo-dimensions=\"link_type:self\" href=\"https://github.com/dazacode\">@dazacode</a> in <a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6688258313\" data-permission-text=\"Title is private\" data-url=\"https://github.com/dazacode/vilauncher/issues/121\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/dazacode/vilauncher/pull/121/hovercard\" href=\"https://github.com/dazacode/vilauncher/pull/121\">#121</a></li>\n<li>Clear the F1 watcher's stale mark before the next start by <a class=\"user-mention notranslate\" data-hovercard-type=\"user\" data-hovercard-url=\"/users/dazacode/hovercard\" data-octo-click=\"hovercard-link-click\" data-octo-dimensions=\"link_type:self\" href=\"https://github.com/dazacode\">@dazacode</a> in <a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6688270001\" data-permission-text=\"Title is private\" data-url=\"https://github.com/dazacode/vilauncher/issues/122\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/dazacode/vilauncher/pull/122/hovercard\" href=\"https://github.com/dazacode/vilauncher/pull/122\">#122</a></li>\n<li>Ask for the bench aggregate again 30 minutes after a failed request by <a class=\"user-mention notranslate\" data-hovercard-type=\"user\" data-hovercard-url=\"/users/dazacode/hovercard\" data-octo-click=\"hovercard-link-click\" data-octo-dimensions=\"link_type:self\" href=\"https://github.com/dazacode\">@dazacode</a> in <a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6688283175\" data-permission-text=\"Title is private\" data-url=\"https://github.com/dazacode/vilauncher/issues/123\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/dazacode/vilauncher/pull/123/hovercard\" href=\"https://github.com/dazacode/vilauncher/pull/123\">#123</a></li>\n<li>Add Polish localization (<a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6680038476\" data-permission-text=\"Title is private\" data-url=\"https://github.com/dazacode/vilauncher/issues/81\" data-hovercard-type=\"issue\" data-hovercard-url=\"/dazacode/vilauncher/issues/81/hovercard\" href=\"https://github.com/dazacode/vilauncher/issues/81\">#81</a>) by <a class=\"user-mention notranslate\" data-hovercard-type=\"user\" data-hovercard-url=\"/users/dazacode/hovercard\" data-octo-click=\"hovercard-link-click\" data-octo-dimensions=\"link_type:self\" href=\"https://github.com/dazacode\">@dazacode</a> in <a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6686366381\" data-permission-text=\"Title is private\" data-url=\"https://github.com/dazacode/vilauncher/issues/107\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/dazacode/vilauncher/pull/107/hovercard\" href=\"https://github.com/dazacode/vilauncher/pull/107\">#107</a></li>\n<li>Scrub OneDrive and other home folders from shared logs; attach only a session's own log by <a class=\"user-mention notranslate\" data-hovercard-type=\"user\" data-hovercard-url=\"/users/dazacode/hovercard\" data-octo-click=\"hovercard-link-click\" data-octo-dimensions=\"link_type:self\" href=\"https://github.com/dazacode\">@dazacode</a> in <a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6688512633\" data-permission-text=\"Title is private\" data-url=\"https://github.com/dazacode/vilauncher/issues/125\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/dazacode/vilauncher/pull/125/hovercard\" href=\"https://github.com/dazacode/vilauncher/pull/125\">#125</a></li>\n<li>PS4/PS5 controllers as Xbox pads for every project (opt-in) by <a class=\"user-mention notranslate\" data-hovercard-type=\"user\" data-hovercard-url=\"/users/donpolloasd/hovercard\" data-octo-click=\"hovercard-link-click\" data-octo-dimensions=\"link_type:self\" href=\"https://github.com/donpolloasd\">@donpolloasd</a> in <a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6686226007\" data-permission-text=\"Title is private\" data-url=\"https://github.com/dazacode/vilauncher/issues/105\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/dazacode/vilauncher/pull/105/hovercard\" href=\"https://github.com/dazacode/vilauncher/pull/105\">#105</a></li>\n<li>VILauncher 2: GTA VI redesign on top of today's changes by <a class=\"user-mention notranslate\" data-hovercard-type=\"user\" data-hovercard-url=\"/users/dazacode/hovercard\" data-octo-click=\"hovercard-link-click\" data-octo-dimensions=\"link_type:self\" href=\"https://github.com/dazacode\">@dazacode</a> in <a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6688990216\" data-permission-text=\"Title is private\" data-url=\"https://github.com/dazacode/vilauncher/issues/126\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/dazacode/vilauncher/pull/126/hovercard\" href=\"https://github.com/dazacode/vilauncher/pull/126\">#126</a></li>\n</ul>\n<h2>New Contributors</h2>\n<ul>\n<li><a class=\"user-mention notranslate\" data-hovercard-type=\"user\" data-hovercard-url=\"/users/ySKELLETONX/hovercard\" data-octo-click=\"hovercard-link-click\" data-octo-dimensions=\"link_type:self\" href=\"https://github.com/ySKELLETONX\">@ySKELLETONX</a> made their first contribution in <a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6682442236\" data-permission-text=\"Title is private\" data-url=\"https://github.com/dazacode/vilauncher/issues/92\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/dazacode/vilauncher/pull/92/hovercard\" href=\"https://github.com/dazacode/vilauncher/pull/92\">#92</a></li>\n<li><a class=\"user-mention notranslate\" data-hovercard-type=\"user\" data-hovercard-url=\"/users/akosd127/hovercard\" data-octo-click=\"hovercard-link-click\" data-octo-dimensions=\"link_type:self\" href=\"https://github.com/akosd127\">@akosd127</a> made their first contribution in <a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6682916731\" data-permission-text=\"Title is private\" data-url=\"https://github.com/dazacode/vilauncher/issues/93\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/dazacode/vilauncher/pull/93/hovercard\" href=\"https://github.com/dazacode/vilauncher/pull/93\">#93</a></li>\n<li><a class=\"user-mention notranslate\" data-hovercard-type=\"user\" data-hovercard-url=\"/users/Matartos/hovercard\" data-octo-click=\"hovercard-link-click\" data-octo-dimensions=\"link_type:self\" href=\"https://github.com/Matartos\">@Matartos</a> made their first contribution in <a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6680507646\" data-permission-text=\"Title is private\" data-url=\"https://github.com/dazacode/vilauncher/issues/85\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/dazacode/vilauncher/pull/85/hovercard\" href=\"https://github.com/dazacode/vilauncher/pull/85\">#85</a></li>\n<li><a class=\"user-mention notranslate\" data-hovercard-type=\"user\" data-hovercard-url=\"/users/donpolloasd/hovercard\" data-octo-click=\"hovercard-link-click\" data-octo-dimensions=\"link_type:self\" href=\"https://github.com/donpolloasd\">@donpolloasd</a> made their first contribution in <a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6686226007\" data-permission-text=\"Title is private\" data-url=\"https://github.com/dazacode/vilauncher/issues/105\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/dazacode/vilauncher/pull/105/hovercard\" href=\"https://github.com/dazacode/vilauncher/pull/105\">#105</a></li>\n</ul>\n<p><strong>Full Changelog</strong>: <a class=\"commit-link\" href=\"https://github.com/dazacode/vilauncher/compare/v1.2.2...v2.0.0\"><tt>v1.2.2...v2.0.0</tt></a></p>"
+    },
+    {
+      "id": "tag:github.com,2008:Repository/1469440034/v0.5.6",
+      "repository": "DesignWithTommy/i95-GTA6-PC-Launcher",
+      "title": "i95 0.5.6",
+      "published": "2026-11-30T04:46:56Z",
+      "url": "https://github.com/DesignWithTommy/i95-GTA6-PC-Launcher/releases/tag/v0.5.6",
+      "summary": "<h2>i95 0.5.6</h2>\n<p><strong>Runtimes</strong></p>\n<ul>\n<li>46 runtimes, all at their authors' newest commits. Victory Grimkaaah is gone because its repository was taken down.</li>\n</ul>\n<p><strong>Fixes</strong></p>\n<ul>\n<li>A malformed answer from GitHub's release check can no longer crash i95 at start.</li>\n<li>New fuzz tests throw thousands of random and malformed inputs at every text parser (catalog, runtime settings, crash logs, fps lines) to keep crashes out.</li>\n</ul>\n<p>Download <code>i95-0.5.6.zip</code>, unzip it and run <code>i95.exe</code>. Copies already installed update themselves.</p>"
+    },
+    {
+      "id": "tag:github.com,2008:Repository/1469440034/v0.5.5",
+      "repository": "DesignWithTommy/i95-GTA6-PC-Launcher",
+      "title": "i95 0.5.5",
+      "published": "2026-11-30T04:20:02Z",
+      "url": "https://github.com/DesignWithTommy/i95-GTA6-PC-Launcher/releases/tag/v0.5.5",
+      "summary": "<h2>i95 0.5.5</h2>\n<p><strong>Fixes</strong></p>\n<ul>\n<li><strong>Storage:</strong> a folder holding saves behind a linked folder (a junction or symlink), or a <code>save</code> folder, is now caught before deleting, so those saves are never removed.</li>\n</ul>\n<p>Download <code>i95-0.5.5.zip</code>, unzip it and run <code>i95.exe</code>. Copies already installed update themselves.</p>"
+    },
+    {
+      "id": "tag:github.com,2008:Repository/1469440034/v0.5.4",
+      "repository": "DesignWithTommy/i95-GTA6-PC-Launcher",
+      "title": "i95 0.5.4",
+      "published": "2026-11-30T04:17:39Z",
+      "url": "https://github.com/DesignWithTommy/i95-GTA6-PC-Launcher/releases/tag/v0.5.4",
+      "summary": "<h2>i95 0.5.4</h2>\n<p><strong>New</strong></p>\n<ul>\n<li><strong>Each release carries its own runtime list</strong> in a <code>release-0.5.4</code> folder beside <code>i95.exe</code> (thanks <a class=\"user-mention notranslate\" data-hovercard-type=\"user\" data-hovercard-url=\"/users/krasnovmv/hovercard\" data-octo-click=\"hovercard-link-click\" data-octo-dimensions=\"link_type:self\" href=\"https://github.com/krasnovmv\">@krasnovmv</a>, <a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6681751294\" data-permission-text=\"Title is private\" data-url=\"https://github.com/DesignWithTommy/i95-GTA6-PC-Launcher/issues/3\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/DesignWithTommy/i95-GTA6-PC-Launcher/pull/3/hovercard\" href=\"https://github.com/DesignWithTommy/i95-GTA6-PC-Launcher/pull/3\">#3</a>). Unzipping over an older install no longer leaves runtimes that were removed.</li>\n<li><strong>Safer self-update:</strong> the new files are copied and checked first, and the new <code>i95.exe</code> only goes live after that. An update stopped halfway puts the previous <code>i95.exe</code> back.</li>\n</ul>\n<p><strong>Kept safe</strong></p>\n<ul>\n<li>An older <code>vendor</code> folder beside <code>i95.exe</code> is moved to <code>vendor-local</code>, never deleted, so your own edits stay.</li>\n<li>If the runtime folder fails its check, i95 still starts and says so.</li>\n</ul>\n<p>Download <code>i95-0.5.4.zip</code>, unzip it and run <code>i95.exe</code>. Copies already installed update themselves.</p>"
+    },
+    {
+      "id": "tag:github.com,2008:Repository/1469440034/v0.5.3",
+      "repository": "DesignWithTommy/i95-GTA6-PC-Launcher",
+      "title": "i95 0.5.3",
+      "published": "2026-11-30T04:10:52Z",
+      "url": "https://github.com/DesignWithTommy/i95-GTA6-PC-Launcher/releases/tag/v0.5.3",
+      "summary": "<h2>i95 0.5.3</h2>\n<p><strong>Fixes</strong></p>\n<ul>\n<li><strong>Storage:</strong> with an output folder i95 never used before (like <code>D:\\Games</code>), the Storage window only lists and deletes i95's own folders, never the other folders beside them.</li>\n<li><strong>Storage:</strong> source folders are named by their runtime, so the current source is no longer marked as an old commit.</li>\n<li><strong>Updating a runtime's source</strong> keeps the old tree until the new one is in place. A failed swap no longer leaves you with no source.</li>\n<li><strong>GDK download:</strong> the same safe swap. A failed rename no longer deletes the GDK.</li>\n<li><strong>Restoring the game's files</strong> finds the newest backup even when an earlier numbered backup is missing.</li>\n</ul>\n<p>Download <code>i95-0.5.3.zip</code>, unzip it and run <code>i95.exe</code>. Copies already installed update themselves.</p>"
+    },
+    {
+      "id": "tag:github.com,2008:Repository/1476771385/v2.11.0",
+      "repository": "yonsko-xuma/GTA6-XUMA",
+      "title": "GTA6-XUMA v2.11.0 — Live F1 Smart Mip Cap & Lock-Free Sift",
+      "published": "2026-11-30T04:04:29Z",
+      "url": "https://github.com/yonsko-xuma/GTA6-XUMA/releases/tag/v2.11.0",
+      "summary": "<h2>GTA6-XUMA v2.11.0 — Live F1 Smart Mip Cap, Lock-Free Refresh Sift &amp; 2048 Shadows</h2>\n<p>Mantendo <strong>100% da fidelidade visual limpa</strong> (<code>0 shaders do not translate</code> e <code>0 host pipelines failed</code> validados em teste real), a <strong><code>v2.11.0</code></strong> traz controle ao vivo do <strong>Smart Mip Ceiling</strong> no F1, elimina contenção de mutex no sift de refreshes e corrige o empacotamento do <code>victory-xuma.exe</code> na release:</p>\n<h3>Novidades</h3>\n<ul>\n<li><strong>Live F1 <code>SMART MIP CAP (VRAM)</code> (<code>VICTORY_MAX_TEX_DIM</code>)</strong> (<code>resource.rs</code> + <code>host/menu.rs</code>): controle <strong>ao vivo</strong> direto em <strong>F1 → GRAPHICS</strong> com 5 modos (<code>AUTO (SMART)</code> / <code>2048 (HIGH)</code> / <code>1024 (8GB BAL)</code> / <code>512 (MAX FPS)</code> / <code>OFF (4K NATIVE)</code>). Reduz apenas o <code>mip 0</code> de texturas gigantes <code>2K/4K</code> do mundo para aliviar o vazamento de VRAM → Shared RAM (PCIe) em placas de 8–12 GB, preservando 100% de UI, rostos, render targets e sombras. <em>(Pressione <code>F8</code> após trocar para forçar limpeza imediata de texturas ociosas.)</em></li>\n<li><strong>Sift paralelo 100% <em>lock-free</em> (<code>nothing_new_with</code> + <code>wide_each_scoped</code>)</strong> (<code>host.rs</code>): corrige o bug onde <code>flush_all</code>, <code>refresh_front</code>, <code>sift_front</code> e <code>sift_refreshes</code> travavam o mutex global do <code>watch</code> ~9.600× por frame, reduzindo para <code>0</code> travas e baixando o limiar paralelo <code>FEW</code> para <code>128</code>.</li>\n<li><strong>Sombras <code>2048</code> nos presets de 8 GB VRAM</strong> (<code>Gta6XumaLauncher.cs</code>): mantém sombras nítidas (sem <code>1024</code>, sem VRS, sem serrilhado em cabelo/varanda) usando 4× menos VRAM de shadow maps que <code>4096</code>.</li>\n<li><strong>Correção do pacote <code>.zip</code> da Release:</strong> agora inclui o binário <strong><code>victory-xuma.exe</code></strong> (o executável exato chamado pelo <code>GTA6-XUMA.exe</code>), garantindo que todas as otimizações da <code>v2.9.0</code>–<code>v2.11.0</code> rodem imediatamente após extrair.</li>\n</ul>\n<h3>Checksum</h3>\n<ul>\n<li><code>GTA6-XUMA-v2.11.0-win64.zip</code> — SHA256: <code>E30427BC21533771FC4D700B469F1F1463A2D4BE19249F726141AF16053AC117</code></li>\n</ul>"
+    },
+    {
+      "id": "tag:github.com,2008:Repository/1476771385/v2.10.0",
+      "repository": "yonsko-xuma/GTA6-XUMA",
+      "title": "GTA6-XUMA v2.10.0 — 32 MiB Texture Slabs, Scoped UAV Barriers & Parallel Sift",
+      "published": "2026-11-30T03:10:10Z",
+      "url": "https://github.com/yonsko-xuma/GTA6-XUMA/releases/tag/v2.10.0",
+      "summary": "<h2>GTA6-XUMA v2.10.0 — VRAM Slab Optimization, Parallel Refresh Sift &amp; Scoped GPU Barriers</h2>\n<p>Mantendo <strong>100% da fidelidade visual FULL</strong> (<code>0 shaders do not translate</code> e <code>0 host pipelines failed</code> validados em teste real), a <strong><code>v2.10.0</code></strong> ataca os gargalos medidos de GPU, CPU e memória:</p>\n<h3>Melhorias</h3>\n<ul>\n<li><strong>Pool de texturas em blocos de <code>32 MiB</code> + <code>VICTORY_SPARE_SCALE</code> ativo por padrão</strong> (<code>pool.rs</code>): reduz pela metade a fragmentação interna de blocos de textura e escala o estoque de blocos vazios pelo orçamento DXGI da placa (~1 GB menos RAM em uso).</li>\n<li><strong>Sift paralelo de refreshes (<code>VICTORY_FRONT_SIFT</code> + <code>VICTORY_FLUSH_SIFT</code> ativos por padrão)</strong> (<code>host.rs</code>): distribui a filtragem de refreshes <em>no-op</em> entre os núcleos de trabalho.</li>\n<li><strong>Deduplicação de rehash na GPU (<code>VICTORY_CARD_REHASH_RUNS</code> ativo por padrão)</strong> (<code>host.rs</code>) + <strong>coalescência de <code>card_steps</code> (<code>VICTORY_CARD_STEPS_JOIN=4096</code>)</strong> (<code>card_steps.rs</code>): reduz em ~65% o número de cópias de constantes e corta tempo de GPU nas listas de sincronização.</li>\n<li><strong>Barreiras UAV escopadas por buffer</strong> (<code>host.rs</code>): substitui a barreira UAV global (<code>pResource: None</code>) nos <em>compare lists</em> por barreiras apenas nos buffers efetivamente comparados (<code>-3,5 a -4,9 ms</code> de GPU no <code>cardmeter</code>!).</li>\n<li><strong>Reciclagem de <code>host copies</code> em 32 GB sob pressão</strong> (<code>host.rs</code>): recicla cópias ociosas em <code>2 s</code> quando <code>live_copies &gt;= 3 GiB</code> e folga de RAM/Commit <code>&lt; 6 GiB</code>.</li>\n<li><strong>Launcher — Botão fixo <code>⚙ MEMÓRIA VIRTUAL</code></strong> na aba Configurações (<code>Gta6XumaLauncher.cs</code>): acesso em 1 clique ao <code>SystemPropertiesPerformance.exe</code> mesmo quando o Pagefile já está acima de 16 GB.</li>\n</ul>\n<h3>Checksum</h3>\n<ul>\n<li><code>GTA6-XUMA-v2.10.0-win64.zip</code> — SHA256: <code>8C00D6432E37A6376D8B52A507955376C65F387807E8173B564FF2B152EA1392</code></li>\n</ul>"
+    },
     {
       "id": "tag:github.com,2008:Repository/1476771385/v2.9.0",
       "repository": "yonsko-xuma/GTA6-XUMA",
@@ -3778,9 +3886,9 @@
     "notificationsSuppressed": true
   },
   "discovery": {
-    "lastUpdated": "2026-11-30T02:39:23Z",
-    "portwatchRepositories": 69,
-    "githubSearchRepositories": 263,
+    "lastUpdated": "2026-11-30T08:56:57Z",
+    "portwatchRepositories": 326,
+    "githubSearchRepositories": 261,
     "githubSearchErrors": []
   },
   "baselineRepositories": [
@@ -3869,6 +3977,7 @@
     "eazyleaks-cyber/Gta6-Xbox-Pc-Port",
     "EdisonTKPcom/Awesome-Craft-GTA6",
     "edupode/anyxboxseries",
+    "eldavier888/gta6-port-check",
     "electrondonoradapter/gta-6-install",
     "ethan00013/keylime",
     "f0rgent/gta6-pc-dlss5",
@@ -3921,6 +4030,7 @@
     "INSTALL-GTA-6-PC/.github",
     "jadeowaowa/scarlett-layer",
     "JamesCicada/GTAVI-Recomp",
+    "Jamesn20202/GTA6-stable-pc-port",
     "jeason1997/Leonida3D",
     "jhannesreimann/dux-portwatch",
     "Jitheswar/VIspot",
@@ -4009,6 +4119,7 @@
     "permanasyidikf-sys/gta-6-vice-city-ps5-remote-play-60fps-letalan",
     "petisposor1/Vasperty",
     "pixl27/ProjectReCity",
+    "Planetaalternator/PS5-GTAVI-Emulation",
     "portrace-vi/portrace-vi.github.io",
     "pragyaangaur/VIctory-macOS",
     "PrimeVexx/PS5-GTA6-EMULATOR-FALSO-PARA-TROLEAR-AMIGOS",
@@ -4063,6 +4174,7 @@
     "stellarr-studio/kelvaroq",
     "subastian1998/gta6-trophy-guide",
     "Suirobot/vice-harbor-makefun",
+    "SZZH/gta6-safe-codes-checklist",
     "Tempestkurumi/gta6-pc-release-checker",
     "Test3690/gta6-pc-status-tracker",
     "thaqifT/Frutiger2",
@@ -4105,56 +4217,56 @@
     "4lwayz/portwatch-vi": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "aashiqkhan9568-ctrl/project-leonida-gta-vi-port": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "3cvil/M1LK": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "Ahmet-Dedeler/bcpack-rs": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "AdityaBahl/gtavi_portfolio": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "Ahmet-Dedeler/awesome-gta6-reverse-engineering": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "afiqirsa0-beep/gta6-trophy-guide-01": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "aHenry480/GTA-PC-STABLE-PORT": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 1,
       "lastRelease": {
         "title": "GTA6-PC",
@@ -4165,7 +4277,7 @@
     "AadityaCrazzy/GTA6-Free-clipping-setup": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 1,
       "lastRelease": {
         "title": "v1.0.0 — Initial GTA 6 Clipping Setup Guide",
@@ -4176,63 +4288,63 @@
     "airnod/gta6-pc-veille": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "alexec0de/GTA6OptimizationPort": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "alan-r-henry/gta6-pc-tracker": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "allenzhang710901/gta6-pc-radar": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "allukadev/OnionPort": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "Amdavea/belobug-repost": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "aliangAI-Lab/gta6-pc-check": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "aloneff7878-wq/gta6-pc-tracker": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "ahump20/gta6-mcp": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 4,
       "lastRelease": {
         "title": "v0.1.3",
@@ -4243,21 +4355,21 @@
     "amedevteam/AME": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "amirshaker000/PAG6Port": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "akane64243/GTA-6-port": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 1,
       "lastRelease": {
         "title": "Stable realise 1.0.3",
@@ -4268,141 +4380,141 @@
     "anrq0/SeriesX-Emulator": {
       "ok": false,
       "error": "HTTPError: HTTP Error 404: Not Found",
-      "lastError": "2026-11-30T02:39:23Z"
+      "lastError": "2026-11-30T08:56:57Z"
     },
     "Androtim/MiniVI": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "Ansh-dev11/portfolio-website": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "Aoody743/MetalVI": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "arbbagiyo/gta6-trophy-guide": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "antocorvo3000/SixPort": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "arafanh1/VIctory-Radeon-Lab": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "asd3670576/gta6-leonida-field-notes": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "avatarmanz/VIctory-7900XTX": {
       "ok": false,
       "error": "HTTPError: HTTP Error 404: Not Found",
-      "lastError": "2026-11-30T02:39:23Z"
+      "lastError": "2026-11-30T08:56:57Z"
     },
     "ashudotbuilds/Portfolio-gtaVI": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "aweineverdie7/gta6-pc-status-benchmarks": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "ayan1809/oancake-and-doughnuts": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "b2oaxzyoykzr22/PClabs": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "bapu09-crypto/gta6-port-vireo": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "basedhound/gtavi-portfolio_gsap": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "baummarder/xHoly": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "BasGame1/gta6pc": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "Belobug/VIctory-Belobug-AMD": {
       "ok": false,
       "error": "HTTPError: HTTP Error 404: Not Found",
-      "lastError": "2026-11-30T02:39:23Z"
+      "lastError": "2026-11-30T08:56:57Z"
     },
     "bc160201983/gta6-pc-port-tracker": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "beecoder77/vice-harbor-3": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "bailu12300/chaomi": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 2,
       "lastRelease": {
         "title": "超米 v4.10.0",
@@ -4413,56 +4525,56 @@
     "biswalprince/can-my-pc-run-gta6": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "brcly/TuxBox": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "byzzerMdl/rage62": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "bulkynomad/ScarlettEdge": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "bolado-dev/mandy-port": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "BrinkLarva75/GTA-VI-Victory-Nvidia-AMD-Recompile": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "BVLGARISSK/hotscarlett-6gb": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "C00L3RWASTAKEN/GTA-VI-Discord-RPC": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 1,
       "lastRelease": {
         "title": "GTAVIRPC",
@@ -4473,49 +4585,49 @@
     "Caliiu/DedSec": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "cee3ee/port-of-the-americas": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "Cappi1998/LONDBackup": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "ColtxKiLA/port-test-finder": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "Cranefomo/gta6-pc-check": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "chenzejia9239/gta6-pc-port-progress": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "californiaAlmonds/OpenScarlett": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 8,
       "lastRelease": {
         "title": "OpenScarlett v0.6.0-alpha (Early Portable Hardware Test Bundle)",
@@ -4526,21 +4638,21 @@
     "CavernaDoTorresmo/CavernaDoTorresmo-Portal": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "crbns/victory-tapin": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "blobus01/GTA6-PS5-AI-by-Apofiz": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 1,
       "lastRelease": {
         "title": "ApofizPlay GTA6 0.2.0",
@@ -4551,42 +4663,42 @@
     "DailyMok/Our-Leonida": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "dankurniaone/gta6-trophy-guide-01-v4": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "Daolyap/leonida": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "Dark3581/AnyBox": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "DeeDop/gitwatch-vi": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "Currsey/gta6-pc-prank-assets": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 1,
       "lastRelease": {
         "title": "Build v1",
@@ -4597,14 +4709,14 @@
     "deployjackson/Americas-Native-mac": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "delysidemanYT1/viceport": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 3,
       "lastRelease": {
         "title": "VicePort 0.6.3 · Automatic port updates",
@@ -4615,43 +4727,44 @@
     "DesignWithTommy/i95-GTA6-PC-Launcher": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
-      "entries": 4,
+      "lastSuccess": "2026-11-30T08:56:57Z",
+      "entries": 8,
       "lastRelease": {
-        "title": "i95 0.5.2",
-        "published": "2026-11-29T16:14:11Z",
-        "url": "https://github.com/DesignWithTommy/i95-GTA6-PC-Launcher/releases/tag/v0.5.2"
+        "title": "i95 0.5.6",
+        "published": "2026-11-30T04:46:56Z",
+        "url": "https://github.com/DesignWithTommy/i95-GTA6-PC-Launcher/releases/tag/v0.5.6"
       }
     },
     "DexNom/VIctory": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "Dio77799/neon-atlas": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "denisost03091995-hash/victory-8gb-dlss-fg-preset": {
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "HTTPError: HTTP Error 404: Not Found",
       "lastSuccess": "2026-11-30T02:39:23Z",
       "entries": 6,
       "lastRelease": {
         "title": "v1.5.0 - rollback to v2026.11.28.03 (no open-world stutter)",
         "published": "2026-11-29T16:33:35Z",
         "url": "https://github.com/denisost03091995-hash/victory-8gb-dlss-fg-preset/releases/tag/v1.5.0-rollback"
-      }
+      },
+      "lastError": "2026-11-30T08:56:57Z"
     },
     "Deya012/gta6-macos-metal": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 1,
       "lastRelease": {
         "title": "v0.1.0: the prologue on a 16 GB Mac",
@@ -4662,14 +4775,14 @@
     "dkoz/leonida": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "dev-drozd/GTA6SubVoice": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 5,
       "lastRelease": {
         "title": "GTA6SubVoice v1.1.1",
@@ -4680,7 +4793,7 @@
     "Dmitry18758/GTA6-Stable-port": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 1,
       "lastRelease": {
         "title": "GTA6-PORT",
@@ -4691,32 +4804,32 @@
     "dazacode/vilauncher": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
-      "entries": 8,
+      "lastSuccess": "2026-11-30T08:56:57Z",
+      "entries": 10,
       "lastRelease": {
-        "title": "VILauncher v1.2.2",
-        "published": "2026-11-29T05:44:05Z",
-        "url": "https://github.com/dazacode/vilauncher/releases/tag/v1.2.2"
+        "title": "VILauncher v2.0.2",
+        "published": "2026-11-30T08:00:44Z",
+        "url": "https://github.com/dazacode/vilauncher/releases/tag/v2.0.2"
       }
     },
     "dodo4154/vi-small-vram": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "Dom-in/Gta6AchivmentsList": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "DKTTT/gta6-pc-launcher": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 10,
       "lastRelease": {
         "title": "v1.10.9 - vf-cn ? play ?? + ??????",
@@ -4727,67 +4840,67 @@
     "Dremaus/gta6-xcl": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "deuxdoom/FrameDoubler": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 10,
       "lastRelease": {
-        "title": "FrameDoubler v3.1.2",
-        "published": "2026-11-29T11:25:50Z",
-        "url": "https://github.com/deuxdoom/FrameDoubler/releases/tag/v3.1.2"
+        "title": "FrameDoubler v3.1.3",
+        "published": "2026-11-30T07:41:37Z",
+        "url": "https://github.com/deuxdoom/FrameDoubler/releases/tag/v3.1.3"
       }
     },
     "dreaming66/VICauseway": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "DrUnsinn0/gta6-pc-tracker": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "eazyleaks-cyber/Gta6-Xbox-Pc-Port": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "electrondonoradapter/gta-6-install": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "EdisonTKPcom/Awesome-Craft-GTA6": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "ethan00013/keylime": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "edupode/anyxboxseries": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 8,
       "lastRelease": {
         "title": "AnyXboxSeries v0.4.0-preview.4",
@@ -4798,105 +4911,105 @@
     "f0rgent/gta6-pc-dlss5": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "faisalajaah/gta6-trophy-guide-01": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "Faldyreza/makefun-gta6-trophy-guide": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "fedor655/gta6-port": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "fitgirlrecomp/FitGirl": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "fixafail/gta6-codex-racer-xbox-pc-port": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "fixafail/VIctory-FixaFail-Fidelity": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "FQY55kai/ZJOU_PS5toPC_GTA6": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "FREE-GTA-6-FOR-PC/.github": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "FQY55kai/leonida-gta6-pc-notes": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "FQY55kai/ZJOU-VICTORY": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "FREE-GTA-6-PC/.github": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "FREE-GTA6-MODS/.github": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "Freminet/ScarlettX": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "DoubleGhosty/cool_fox": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 2,
       "lastRelease": {
         "title": "v2026.11.29.02",
@@ -4907,70 +5020,70 @@
     "FREE-GTA6-LAUNC-HER/.github": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "fxceless/victory-fork": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "fxh2o/gta6pc": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "GabrieelDuart/GabeGTA6": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "G-T-A-6-DOWNLOADER/.github": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "G-t-a-6-L-a-u-n-c-h-e-r/.github": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "ge9x0/gta6-linux": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "go2afri/gta6-vi-port": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "gokuplayshard-cloud/portwatch-vi": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "gdzali/i-will-wait-for-gta6-pc": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 5,
       "lastRelease": {
         "title": "v1.4.0: update notifications",
@@ -4981,42 +5094,42 @@
     "godinfinity19/GTA6-Fixer": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "GreyNadeOfficial/TitanLeo": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "GTA-6-DOWNLOADER-LAUNCHER/.github": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "GTA-6-ON-PC/.github": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "GTA-6-Port/gta6port": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "Geckomacabre/GTA-VI-Inspired-HUD": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 10,
       "lastRelease": {
         "title": "GTA VI-Inspired HUD 2.8.2",
@@ -5027,21 +5140,21 @@
     "gta6pcworld/gta6pcworld.github.io": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "gta6-pc-port-emulator/gta6-pc-port-emulator.github.io": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "Gomes40044/GTA6-pc-port": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 2,
       "lastRelease": {
         "title": "stable-release",
@@ -5052,56 +5165,56 @@
     "halo-tom/gta6-xbox-on-pc": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "hammadxcm/gta6-pc-tracker": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "hchy-guy/leonida": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "hello3928/Project-VI": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "HyperExtendedReality/strata": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "Hylanderry/DedSec": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "hubby121/portwatch-vi": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "Guernica4u/GTA6-PC-Port-Archive": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 10,
       "lastRelease": {
         "title": "GTA VI Launcher 1.11.0",
@@ -5112,14 +5225,14 @@
     "hunterciki-droid/gta6-trophy-guide": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "halfwave50/VIctory-macOS-halfwave50": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 1,
       "lastRelease": {
         "title": "v0.1: player control on Apple Silicon",
@@ -5130,7 +5243,7 @@
     "igvcc/luacias": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 2,
       "lastRelease": {
         "title": "Luacias v0.2.0-preview - 64-bit Atomics, Spill Tables & Memory Optimizations",
@@ -5141,66 +5254,66 @@
     "ihaterockstargames/sixth-star": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "INSTALL-GTA-6-PC/.github": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "iIshigaami/gta6-vice-port": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "ItsNotRexed/Leonida": {
       "ok": false,
       "error": "HTTPError: HTTP Error 404: Not Found",
-      "lastError": "2026-11-30T02:39:23Z"
+      "lastError": "2026-11-30T08:56:57Z"
     },
     "JamesCicada/GTAVI-Recomp": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "imyatesy-cmd/gta6-pc-tracker": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "jhannesreimann/dux-portwatch": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "jeason1997/Leonida3D": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "jleybourne/triumph-rebuild": {
       "ok": false,
       "error": "HTTPError: HTTP Error 404: Not Found",
-      "lastError": "2026-11-30T02:39:23Z"
+      "lastError": "2026-11-30T08:56:57Z"
     },
     "Jitheswar/VIspot": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 1,
       "lastRelease": {
         "title": "foundation-v1.0",
@@ -5211,7 +5324,7 @@
     "jadeowaowa/scarlett-layer": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 10,
       "lastRelease": {
         "title": "v0.69.0-pre",
@@ -5222,82 +5335,82 @@
     "JokiiiBoy/GTA6-btw": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "joojprays/vi-orbis-research": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "JoseArranzSanchez/GTA6_PCPORT_INFO": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "JPTuba9/xlaunch-vi": {
       "ok": false,
       "error": "HTTPError: HTTP Error 404: Not Found",
-      "lastError": "2026-11-30T02:39:23Z"
+      "lastError": "2026-11-30T08:56:57Z"
     },
     "JPDL8901/leonida-specs": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "JustJoeKingz/leonida": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "JusticeRox98577/Leonida": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "Kajcsi/G6Recomp": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "KevinPratap/ApexVI": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "kazuto-nyx/gta-vi-tracker": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "kingzzim7-create/gta6--port-tracker-live-": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "K66773/KPort": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 2,
       "lastRelease": {
         "title": "KPort 0.3.0 portable",
@@ -5308,42 +5421,42 @@
     "KillianG/gta6-mod-sdk": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "Kiowayyy2109/makefun-gta6-01-v3": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "Kartosuss/gta6": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "Kiosok/GameVoiceGTA6": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "KOLRNCH/gta6-pc-race-ru": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "Justyyin/Cyberleek-Gta6-Malware": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 8,
       "lastRelease": {
         "title": "v1.9: Erklärungen für alle, FAQ, Pressepaket mit PDF",
@@ -5354,98 +5467,98 @@
     "kylepelham/El1xr": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "lameloball2813-ui/cool-fox": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "kui123456789/makefun-gta6-trophy-guide": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "Krys600/gta6-race-rss": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "LakshanSivakumar/Native-Victory-macOS": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "konem-popolam-sketch/portwatch-ru": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "laicailcll/gta6pcwatch.com": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "Lanza17/VIctory-GTX1060-ES": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "Lavande/project-leonida-status-archive": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "Linox-IDK/LNX-victory": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "Leandroazc/Azc-Low-End": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "ljm-233/Xbgtasix": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "LiRang804/GTA6-PC-Launcher": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "lawrence03053/gta6-pc-port": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 1,
       "lastRelease": {
         "title": "Download-Launcher",
@@ -5456,32 +5569,33 @@
     "lm3dptfy/Install-GTA6-PC-Working-Verified": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "leodeveloper1/LeonidaProject": {
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "HTTPError: HTTP Error 404: Not Found",
       "lastSuccess": "2026-11-30T02:39:23Z",
       "entries": 1,
       "lastRelease": {
         "title": "Release: LeonidaProject: import VIctory source tree",
         "published": "2026-11-28T01:33:45Z",
         "url": "https://github.com/leodeveloper1/LeonidaProject/releases/tag/Release"
-      }
+      },
+      "lastError": "2026-11-30T08:56:57Z"
     },
     "Lostimow/GTA6-Logo": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "lepotane/VIctory-leonida": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 6,
       "lastRelease": {
         "title": "v0.7.4 - Wave 13C-1 validation snapshot",
@@ -5492,35 +5606,35 @@
     "luizwidmer/palmetto": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "Luzers-Store/gta6_pc_test": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "lpy214/gta6-trophy-guide-01": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "lukinhasnojento/gta6-port-knowledge": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "LooperSalty/AnyXboxX": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 5,
       "lastRelease": {
         "title": "AnyXboxX launcher 0.3.1",
@@ -5531,35 +5645,35 @@
     "Luzers-Store/gta6_pc_news": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "Marvisak/VIctory": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "miguelpaula738-art/GTA-VI-ps2": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "monte-alt/vesper": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "maximjames80-cell/ViceCry": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 2,
       "lastRelease": {
         "title": "ViceCry  Windows Executable v1.0.1",
@@ -5570,7 +5684,7 @@
     "Mali34465/gta-vi-pc-port-leonida": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 1,
       "lastRelease": {
         "title": "1.01.4",
@@ -5581,14 +5695,14 @@
     "MistAccountantSwitch/gta-6-pc-emulator-ps5": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "LuckyHead11/ViceLauncher": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 10,
       "lastRelease": {
         "title": "ViceLauncher 1.1.9",
@@ -5599,14 +5713,14 @@
     "moraza/GTA6-recomp": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "manueee123456-ctrl/RecompHub-GTA6": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 1,
       "lastRelease": {
         "title": "Recomp Hub v0.1.2",
@@ -5617,14 +5731,14 @@
     "mouad45286/checkm8": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "MacosPorters/betterxen": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 10,
       "lastRelease": {
         "title": "native-first-final",
@@ -5635,49 +5749,49 @@
     "Mumet69/gta6-trophy-guide": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "n-romanovich/NVIctory": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "navaz7/neon-harbor-vice-run": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "Msohaib012/gta6-live-clipper-web": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "nguyentran113/vicetide": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "NexoridaVI/hispaport": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "nalyDzzz/palmrest": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 4,
       "lastRelease": {
         "title": "Palmrest 0.2.1",
@@ -5688,46 +5802,46 @@
     "NeonTideVI/neon-tide": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
-      "entries": 3,
+      "lastSuccess": "2026-11-30T08:56:57Z",
+      "entries": 4,
       "lastRelease": {
-        "title": "Neon Tide 0.5.17",
-        "published": "2026-11-30T01:39:26Z",
-        "url": "https://github.com/NeonTideVI/neon-tide/releases/tag/v0.5.17"
+        "title": "Neon Tide 0.5.18",
+        "published": "2026-11-30T05:14:17Z",
+        "url": "https://github.com/NeonTideVI/neon-tide/releases/tag/v0.5.18"
       }
     },
     "nicugnm/ViNetwork": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "nlhomme/trmnl-gtavi-portwatch": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "nullroot200-arch/Leonida": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "NUXX-G/gta6-pc-tracker": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "NoOneCanSeeThruTheM00n/FakeGTAVILauncher": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 1,
       "lastRelease": {
         "title": "Fake GTA VI Launcher 1.0.0",
@@ -5738,21 +5852,21 @@
     "nyalone/gta6-victory-pc": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "ocoyan31-sys/vice-harbor": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "NotHGM/save-garage": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 10,
       "lastRelease": {
         "title": "Save Garage 1.36.2",
@@ -5763,7 +5877,7 @@
     "OnlyMoisties/GTA6-BootTest": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 1,
       "lastRelease": {
         "title": "v0.1.0: boots to the frame loop",
@@ -5774,42 +5888,42 @@
     "OpenCommunityEdition/OpenScarlett": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "omonkeyz/xbox-emulator": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "oguzhanozfe/gta-vi-port-research": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "ozqari/Unified-VI": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "orbit-potter/gta-6-pc-trainer": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "Noamb15/gta6-ps5-to-victory": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 10,
       "lastRelease": {
         "title": "v2.1.3: works with a normal PS5 too (garlicsaves.com), one zip per save, Ko-fi",
@@ -5820,7 +5934,7 @@
     "p-portela/SCARAB": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 3,
       "lastRelease": {
         "title": "v0.3.0",
@@ -5831,42 +5945,42 @@
     "pagiii/gta6-tracker": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "pavelryandrop/gta6-trophy-forecast": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "Peppacodes/playablegames-peppa": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "pavelryandrop/gta6-trophy-guide": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "Perfecto23/portwatch-vi": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "openragee/openrage": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 1,
       "lastRelease": {
         "title": "v0.1.0",
@@ -5877,49 +5991,49 @@
     "permanasyidikf-sys/gta-6-vice-city-ps5-remote-play-60fps-letalan": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "pixl27/ProjectReCity": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "petisposor1/Vasperty": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "PrimeVexx/PS5-GTA6-EMULATOR-FALSO-PARA-TROLEAR-AMIGOS": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "portrace-vi/portrace-vi.github.io": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "ProjectLeonida/mandy": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "pragyaangaur/VIctory-macOS": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 1,
       "lastRelease": {
         "title": "Gallery media",
@@ -5930,28 +6044,28 @@
     "ProhorovIlja/NativeX-Runtime": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "ProjectLeonida/Mandy-MacOS": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "psviethoa/gta6-text-lang": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "ragetools/openrage": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 1,
       "lastRelease": {
         "title": "v0.1.0",
@@ -5962,35 +6076,35 @@
     "QuasarFlash/LONDBackup": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "qevyx16/GTA-6-Port-Xbox-Series-S-to-PC": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "quietdom/gta6-pc-dexnom": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "queridao-2025/gta6-controller-on-pc": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "R0Y00/Xbox2Windows": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 1,
       "lastRelease": {
         "title": "Windows GPU Check v0.1.0 — native wave64 testers wanted",
@@ -6001,32 +6115,32 @@
     "Razerjrs/gta6-trophy-guide-01": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "ProjectLeonidaL/leonida": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 10,
       "lastRelease": {
-        "title": "Build 800 (5d7cacf8)",
-        "published": "2026-11-29T19:32:04Z",
-        "url": "https://github.com/ProjectLeonidaL/leonida/releases/tag/build-800"
+        "title": "Build 807 (0680d46e)",
+        "published": "2026-11-30T08:34:18Z",
+        "url": "https://github.com/ProjectLeonidaL/leonida/releases/tag/build-807"
       }
     },
     "ReachProject-Git/Reach-Project-Emulator-For-GTA-6": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "rainer32303/GTA6-KytyPS5-GTA-6": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 1,
       "lastRelease": {
         "title": "GTA6-StablePort-140FPS",
@@ -6037,26 +6151,26 @@
     "realdody/americas-recomp": {
       "ok": false,
       "error": "HTTPError: HTTP Error 404: Not Found",
-      "lastError": "2026-11-30T02:39:23Z"
+      "lastError": "2026-11-30T08:56:57Z"
     },
     "rmems/lucia-portkit": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "RipcuBAN/victory-fork": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "revunix/6Radio": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 2,
       "lastRelease": {
         "title": "6Radio 0.2.1",
@@ -6067,28 +6181,28 @@
     "rodrigogrx-blip/gta6-leonida-strategic-map": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "RVDFeen/leonida": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "saltdam36/VIctibard": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "rpatty-dev/phantomframe": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 8,
       "lastRelease": {
         "title": "PhantomFrame v2.0.1",
@@ -6099,28 +6213,28 @@
     "ruisibai-cloud/makefun-gta6-meme": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "Ryukein19/gta6-trophy-guide": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "sbaha-ship-it/gta6-pc-tracker": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "RParagon/roda-o-vi": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 9,
       "lastRelease": {
         "title": "v1.5.0: Mural da comunidade: compartilhar o resultado e ver no site",
@@ -6131,7 +6245,7 @@
     "saqibkayani2077/fakesix": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 1,
       "lastRelease": {
         "title": "FakeSix v0.1.0",
@@ -6142,7 +6256,7 @@
     "rpatty-dev/PercyScarlett": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 10,
       "lastRelease": {
         "title": "PercyScarlett v1.0.1",
@@ -6153,28 +6267,28 @@
     "Shoaib03969/GTA6-PC-Archive-2026": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "settlementwaybreak/GTAVI-PS5-Compatibility": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "SheikhSahel/gta-vi-portfolio": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "Sean19824/GTA6-GTAVI-GTA6-GTAVI-GTA6-GTAVI-GTA6-GTAVI-GTA6-GTAVI-GTA6-GTAVI-GTA6-GTAVI-GTA6-GTAVI": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 1,
       "lastRelease": {
         "title": "Official-realice",
@@ -6185,14 +6299,14 @@
     "Sewer2K/VIce6ty-NVIDIA-8GB": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "sammwyy/xvalkyrie": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 10,
       "lastRelease": {
         "title": "XValkyrie v0.1.0",
@@ -6203,49 +6317,49 @@
     "Silexia-Studio/gta6-game-launcher": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "Simple96/gta6-pc-data": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "sink0216/canmyrunit-gta6-methodology": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "Smtx199/GTA6-CYD-Tracker": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "sixthin016/gta6-trophy-rarity-forecast-01-v6": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "Solarthis/victory-macos-m5": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "Soffizlly/grand-theft-auto-vi-keyboard-mouse-mod-for-pc": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 3,
       "lastRelease": {
         "title": "GTA Chiaki Controls v0.3.0",
@@ -6256,21 +6370,21 @@
     "SPOOKEXE/victory-fork": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "SonnyTaylor/VickiHub": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "soldsawn/ps5-gta6-rawaim": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 2,
       "lastRelease": {
         "title": "v1.1.0 — Auto-Layer Switching & PS5 Icon Reference",
@@ -6281,7 +6395,7 @@
     "SomeTweaks/ViceWin": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 1,
       "lastRelease": {
         "title": "ViceWin1.0.0",
@@ -6292,54 +6406,54 @@
     "SSTGxf/ScarlettCompat": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "St0rmzly/gta6-port-intel": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "Steinkoloss/port-of-the-americas": {
       "ok": false,
       "error": "HTTPError: HTTP Error 404: Not Found",
-      "lastError": "2026-11-30T02:39:23Z"
+      "lastError": "2026-11-30T08:56:57Z"
     },
     "StartProjectz/take6mod": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "subastian1998/gta6-trophy-guide": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "thaqifT/Frutiger2": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "Suirobot/vice-harbor-makefun": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "spk-c/ViceHex": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 10,
       "lastRelease": {
         "title": "ViceHex v1.39.0 - Public Beta",
@@ -6350,21 +6464,21 @@
     "Test3690/gta6-pc-status-tracker": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "ThatRecompDev/five-star-recomp": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "stellarr-studio/kelvaroq": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 1,
       "lastRelease": {
         "title": "Kelvaroq v0.2.0",
@@ -6375,7 +6489,7 @@
     "Tempestkurumi/gta6-pc-release-checker": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 4,
       "lastRelease": {
         "title": "outdated: Add mobile home screen instructions to README",
@@ -6386,7 +6500,7 @@
     "tiadiff/VIctory-NVIDIA-LowStutter": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 5,
       "lastRelease": {
         "title": "v2026.11.28.03-tiadiff-rev2",
@@ -6397,18 +6511,18 @@
     "ToLIManl/VIctory-Hydra": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 1,
       "lastRelease": {
         "title": "VIctory-Hydra Stage 15",
-        "published": "2026-11-29T21:12:39Z",
+        "published": "2026-11-30T07:30:14Z",
         "url": "https://github.com/ToLIManl/VIctory-Hydra/releases/tag/stage15"
       }
     },
     "tshadofr/Leila": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 1,
       "lastRelease": {
         "title": "Leila 1.0.0",
@@ -6419,63 +6533,63 @@
     "unclemelo/PortwatchTracker": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "uiliannn/VItoriaBr": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "verad-xe/vice-tide": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "vexify-build/gta-port-watch": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "VIctory-GTA-6-PC-Port-From-Xbox/.github": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "viceport/viceport.github.io": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "vladbondarenko97/gta6-testbench": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "VIctory-GTA6-PC-Version/.github": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "viceport-online/gta-vi-pc": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 4,
       "lastRelease": {
         "title": "VicePort Loader 0.3.1 — real runtime",
@@ -6486,7 +6600,7 @@
     "voidharbor/gta6-unlocked": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 2,
       "lastRelease": {
         "title": "v0.1.1",
@@ -6497,14 +6611,14 @@
     "xcl-dev/xcl": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "whoalin1/victory-altracing": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 7,
       "lastRelease": {
         "title": "v2026.11.27.6",
@@ -6515,28 +6629,28 @@
     "xeeshan7342/GTA6PC": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "XcrazymofoX/victory": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "xheloz/gta6-in-pc": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "voidopcode/vilocity": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 1,
       "lastRelease": {
         "title": "Vilocity v0.2.0",
@@ -6547,56 +6661,56 @@
     "xiaoranbot/gta6-trophy-guide": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "Xipli69/vice-tide": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "ximing2026/harbor-vice": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "Xyloechoon/GTA-rpocket-team-VI-Inspired-HUD": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "yeodaienkyle-afk/vice-city": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "youyouguoke/https-portwatchvi-com-https-gta6porttracker-app-seo-gta6": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "Yuan1145408/bird-gta6": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "trustno1-coder/VIctory-NVIDIA": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 10,
       "lastRelease": {
         "title": "v2026.11.29.05",
@@ -6607,33 +6721,33 @@
     "Zettrox/ztrx": {
       "ok": false,
       "error": "HTTPError: HTTP Error 404: Not Found",
-      "lastError": "2026-11-30T02:39:23Z"
+      "lastError": "2026-11-30T08:56:57Z"
     },
     "YunxiRamito/GTA6PC-PortTracker": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "zhangtongxin888/gta6-pc-guide": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "zenitsunox-crypto/gta6pc": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 0,
       "lastRelease": null
     },
     "xpbeats00-sudo/gta6-hq": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 10,
       "lastRelease": {
         "title": "GTA 6 HQ 0.3.5",
@@ -6644,29 +6758,57 @@
     "zohaiblazuli/GrandTheftXbox": {
       "ok": false,
       "error": "HTTPError: HTTP Error 404: Not Found",
-      "lastError": "2026-11-30T02:39:23Z"
+      "lastError": "2026-11-30T08:56:57Z"
     },
     "yonsko-xuma/GTA6-XUMA": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 10,
       "lastRelease": {
-        "title": "GTA6-XUMA v2.9.0 — Fidelity + Stability & Streaming",
-        "published": "2026-11-30T02:07:01Z",
-        "url": "https://github.com/yonsko-xuma/GTA6-XUMA/releases/tag/v2.9.0"
+        "title": "GTA6-XUMA v2.11.0 — Live F1 Smart Mip Cap & Lock-Free Sift",
+        "published": "2026-11-30T04:04:29Z",
+        "url": "https://github.com/yonsko-xuma/GTA6-XUMA/releases/tag/v2.11.0"
       }
     },
     "Two-Play/openRAGE": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-11-30T02:39:23Z",
+      "lastSuccess": "2026-11-30T08:56:57Z",
       "entries": 7,
       "lastRelease": {
         "title": "OpenRAGE v0.7.0",
         "published": "2026-11-29T22:04:35Z",
         "url": "https://github.com/Two-Play/openRAGE/releases/tag/v0.7.0"
       }
+    },
+    "eldavier888/gta6-port-check": {
+      "ok": true,
+      "error": null,
+      "lastSuccess": "2026-11-30T08:56:57Z",
+      "entries": 0,
+      "lastRelease": null
+    },
+    "Jamesn20202/GTA6-stable-pc-port": {
+      "ok": true,
+      "error": null,
+      "lastSuccess": "2026-11-30T08:56:57Z",
+      "entries": 0,
+      "lastRelease": null
+    },
+    "Planetaalternator/PS5-GTAVI-Emulation": {
+      "ok": true,
+      "error": null,
+      "lastSuccess": "2026-11-30T08:56:57Z",
+      "entries": 0,
+      "lastRelease": null
+    },
+    "SZZH/gta6-safe-codes-checklist": {
+      "ok": true,
+      "error": null,
+      "lastSuccess": "2026-11-30T08:56:57Z",
+      "entries": 0,
+      "lastRelease": null
     }
   }
 }
