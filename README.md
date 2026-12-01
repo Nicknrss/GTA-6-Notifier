@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/assets/GTA-6-Notify-GitHub-Banner.png" alt="GTA 6 Notify — Everything about GTA 6 PC, all in one place" width="100%">
+<img src="assets/GTA-6-Notify-GitHub-Banner.png" alt="GTA 6 Notify — Everything about GTA 6 PC, all in one place" width="100%">
 
 # GTA 6 Notify
 
