@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-12-01T11:16:10Z",
-  "currentProgress": 65.9,
+  "lastUpdated": "2026-12-01T20:14:05Z",
+  "currentProgress": 79.0,
   "highestRecorded": 91.3,
   "history": [
     {
@@ -63,9 +63,15 @@
       "label": "Eikkapine's AMD Victory Build",
       "value": 65.9,
       "method": "portwatch-lab-community-ranking"
+    },
+    {
+      "timestamp": "2026-12-01T20:14:05Z",
+      "label": "VIctory-xmem",
+      "value": 79.0,
+      "method": "portwatch-lab-community-ranking"
     }
   ],
-  "latestCheckpoint": "Eikkapine's AMD Victory Build",
+  "latestCheckpoint": "VIctory-xmem",
   "calculation": "Pontuação do líder no PortWatch Lab; não é média.",
   "chartHistory": [
     {
