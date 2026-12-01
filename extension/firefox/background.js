@@ -1,6 +1,10 @@
+
+// Render the extension toolbar icon with the selected theme accent.
+function updateThemeIcon(theme){const colors={'vice-city-light':'#d93691','sunset-light':'#e66a4c','ocean-light':'#168e9a','vice-city-dark':'#ff4db8','neon-nights':'#35c9ed','midnight-sunset':'#ff806c'};const accent=colors[theme]||colors['vice-city-dark'];try{const action=api.action||api.browserAction;if(typeof OffscreenCanvas==='undefined'||!action?.setIcon)return;const canvas=new OffscreenCanvas(32,32),ctx=canvas.getContext('2d');ctx.clearRect(0,0,32,32);ctx.fillStyle='#17101b';ctx.beginPath();ctx.roundRect(2,2,28,28,8);ctx.fill();ctx.strokeStyle=accent;ctx.lineWidth=3;ctx.stroke();ctx.fillStyle=accent;ctx.font='bold 22px Arial';ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText('6',16,17);action.setIcon({imageData:ctx.getImageData(0,0,32,32)});}catch(e){console.debug('Theme icon unavailable',e);}}
+try{api.storage.local.get('appearanceTheme').then(v=>updateThemeIcon(v.appearanceTheme));api.storage.onChanged.addListener((changes,area)=>{if(area==='local'&&changes.appearanceTheme)updateThemeIcon(changes.appearanceTheme.newValue);});}catch(e){}
 /* GTA 6 Notifier 3.0.0
  * GitHub Releases via public per-repository Atom feeds (latest feed entry only).
- * PortWatch VI via public tracker JSON + news Atom feed.
+ * PortWatch VI via community Lab leaderboard + tracker JSON for discovery.
  */
 try { importScripts('locale.js'); } catch (e) { console.warn('Localization load:', e); }
 const api = globalThis.browser || globalThis.chrome;
@@ -20,6 +24,7 @@ const REPOS = [
 ];
 const PORTWATCH = {
   tracker:'https://portwatch-vi.xyz/data/tracker.json',
+  community:'https://portwatch-vi.xyz/data/community.json',
   feed:'https://portwatch-vi.xyz/news/feed.xml',
   home:'https://portwatch-vi.xyz/'
 };
@@ -129,6 +134,13 @@ async function discoverProjects(){
  const response=await getJson(PORTWATCH.tracker);
  const data=response.data||{};
  const efforts=[...(Array.isArray(data.efforts)?data.efforts:[]),...(Array.isArray(data.candidates)?data.candidates:[])];
+ // Lab builds are the current public race participants and may not yet exist
+ // in tracker.json's hand-maintained efforts list.
+ let community={};
+ try{community=(await getJson(PORTWATCH.community)).data||{};}catch(e){console.warn('PortWatch Lab discovery:',e.message||e);}
+ for(const [id,build] of Object.entries(community.builds||{})){
+  if(build&&typeof build==='object'&&build.repo)efforts.push({id,name:build.name||id,repo:build.repo,tier:'tracked'});
+ }
  const discovered=[],pending=[],seen=new Set();
  for(const effort of efforts){
   if(!effort||effort.nuked)continue;
@@ -233,12 +245,46 @@ function scoreEffort(e){
  if(Number.isFinite(e.manualScore))score=Math.min(100,Math.max(0,e.manualScore));
  return Math.round(score*10)/10;
 }
+// PortWatch VI switched its public race to PortWatch Lab on 2026-11-30.
+// community.json is now the source of the live ranked race; tracker.json remains
+// the source for repository discovery, private efforts and the watchlist.
+const PORTWATCH_LAB_MIN_TESTERS=25;
+function extractCommunityRace(data){
+ const builds=data?.builds;
+ if(!builds||typeof builds!=='object'||Array.isArray(builds))throw new Error('PortWatch community.json sem builds válidos');
+ const ranked=[],waiting=[];
+ for(const [id,b] of Object.entries(builds)){
+  if(!b||typeof b!=='object'||(b.status??'testing')!=='testing')continue;
+  const views=[];
+  for(const mode of ['on','off']){
+   const m=b.modes?.[mode];
+   if(b.rt===mode){
+    const testers=Number(m?.testers??b.testers)||0;
+    const score=Number(b.lab?.score);
+    if(Number.isFinite(score))views.push({mode,testers,score});
+    continue;
+   }
+   if(!(Number(m?.testers)>0))continue;
+   const score=Number(m?.lab?.score??m?.score);
+   if(Number.isFinite(score))views.push({mode,testers:Number(m.testers)||0,score});
+  }
+  const eligible=views.filter(v=>v.testers>=PORTWATCH_LAB_MIN_TESTERS).sort((a,b)=>b.score-a.score||b.testers-a.testers);
+  if(!views.length)continue;
+  const row={id:String(id),name:String(b.name||id),score:eligible[0]?.score??Math.max(0,...views.map(v=>v.score)),testers:eligible[0]?.testers??Math.max(0,...views.map(v=>v.testers)),mode:eligible[0]?.mode??null,repo:typeof b.repo==='string'?b.repo:null};
+  if(eligible.length)ranked.push(row); else waiting.push(row);
+ }
+ ranked.sort((a,b)=>b.score-a.score||b.testers-a.testers||a.name.localeCompare(b.name));
+ waiting.sort((a,b)=>b.testers-a.testers||a.name.localeCompare(b.name));
+ return {entries:ranked.map((r,i)=>({...r,position:i+1})),waiting};
+}
+// Compatibility parser for the pre-Lab tracker format. It is only used to
+// discover legacy projects, never to replace a valid community leaderboard.
 function extractRace(data){
  const efforts=Array.isArray(data?.efforts)?data.efforts:[];
  return efforts.filter(e=>String(e?.tier||'').toLowerCase()==='tracked'&&!e.nuked)
   .map(e=>({name:effortName(e),score:scoreEffort(e),stars:Number(e.stats?.stars)||0,id:String(e.id||e.repo||e.slug||e.repository||effortName(e))}))
   .sort((a,b)=>b.score-a.score||b.stars-a.stars||a.name.localeCompare(b.name))
-  .map(({name,score,id})=>({name,score,id}));
+  .map(({name,score,id},i)=>({name,score,id,position:i+1}));
 }
 function sameRanking(a,b){
  return JSON.stringify(a.map(x=>[x.id,x.name,x.score]))===JSON.stringify(b.map(x=>[x.id,x.name,x.score]));
@@ -247,54 +293,42 @@ function fmtPct(n){return `${Number(n).toFixed(1).replace('.',',')}%`;}
 async function monitorPortwatch(s){
  const out={events:0,errors:[],success:false};
  try{
-  const x=await getJson(PORTWATCH.tracker,s.portEtag);
-  if(!x.notModified){
-   out.success=true;
-   const current=extractRace(x.data);
-   const previous=s.portRaceSnapshot||[];
-   if(!s.portRaceBaseline){
-    await api.storage.local.set({portRaceSnapshot:current,portRaceBaseline:true,portEtag:x.etag});
-   }else{
-    const oldById=new Map(previous.map(e=>[e.id,e]));
-    const newById=new Map(current.map(e=>[e.id,e]));
-    const changes=[];
-    // Notify on any tracked effort percentage change, including decreases.
-    for(const now of current){
-     const old=oldById.get(now.id);
-     if(old&&old.score!==now.score){
-      changes.push(t('scoreChange',{name:now.name,old:fmtPct(old.score),now:fmtPct(now.score)}));
-     }else if(!old){
-      changes.push(t('entered',{name:now.name,score:fmtPct(now.score)}));
-     }
-    }
-    for(const old of previous){if(!newById.has(old.id))changes.push(t('left',{name:old.name}));}
-    const oldLeader=previous[0],newLeader=current[0];
-    if(oldLeader&&newLeader&&oldLeader.id!==newLeader.id){
-     changes.unshift(t('newLeader',{name:newLeader.name,old:oldLeader.name}));
-    }
-    // Reordering matters even if scores did not change.
-    const oldPositions=new Map(previous.map((e,i)=>[e.id,i+1]));
-    for(let i=0;i<current.length;i++){
-     const now=current[i],oldPos=oldPositions.get(now.id);
-     if(oldPos&&oldPos!==i+1&&now.id!==newLeader?.id){
-      changes.push(t('position',{name:now.name,old:oldPos,now:i+1}));
-     }
-    }
-    if(changes.length){
-     await notify(t('portRaceTitle'),changes.slice(0,30).join('\n'),PORTWATCH.home,'portwatch','portRanking');
-     out.events++;
-    }
-    // Headline progress is the score of the current race leader. A changed
-    // top score is reported separately from per-project score changes.
-    if(oldLeader&&newLeader&&oldLeader.score!==newLeader.score){
-     await notify(t('portGeneralTitle'),t('overall',{old:fmtPct(oldLeader.score),now:fmtPct(newLeader.score),name:newLeader.name}),PORTWATCH.home,'portwatch','portGeneral');
-     out.events++;
-    }
-    await api.storage.local.set({portRaceSnapshot:current,portEtag:x.etag});
-    if(newLeader)await recordProgress(newLeader.score,newLeader.name);
+  // The current race is sourced from community.json. Do not turn a fetch/schema
+  // failure into an empty ranking: retain the last good snapshot instead.
+  const x=await getJson(PORTWATCH.community);
+  const parsed=extractCommunityRace(x.data);
+  const current=parsed.entries;
+  if(!current.length)throw new Error('PortWatch Lab retornou zero projetos elegíveis; snapshot anterior preservado');
+  out.success=true;
+  const previous=Array.isArray(s.portRaceSnapshot)?s.portRaceSnapshot:[];
+  if(!s.portRaceBaseline||s.portRaceSource!=='community.json'){
+   await api.storage.local.set({portRaceSnapshot:current,portRaceWaiting:parsed.waiting,portRaceBaseline:true,portCommunityUpdated:x.data.updated||x.data.lastUpdated||null,portRaceSource:'community.json'});
+   if(current[0])await recordProgress(current[0].score,current[0].name);
+  }else{
+   const oldById=new Map(previous.map(e=>[String(e.id),e]));
+   const newById=new Map(current.map(e=>[String(e.id),e]));
+   const changes=[];
+   for(const now of current){
+    const old=oldById.get(String(now.id));
+    if(old&&Number(old.score)!==Number(now.score))changes.push(t('scoreChange',{name:now.name,old:fmtPct(old.score),now:fmtPct(now.score)}));
+    else if(!old)changes.push(t('entered',{name:now.name,score:fmtPct(now.score)}));
    }
+   for(const old of previous)if(!newById.has(String(old.id)))changes.push(t('left',{name:old.name}));
+   const oldLeader=previous[0],newLeader=current[0];
+   if(oldLeader&&newLeader&&String(oldLeader.id)!==String(newLeader.id))changes.unshift(t('newLeader',{name:newLeader.name,old:oldLeader.name}));
+   const oldPositions=new Map(previous.map((e,i)=>[String(e.id),Number(e.position)||i+1]));
+   for(let i=0;i<current.length;i++){
+    const now=current[i],oldPos=oldPositions.get(String(now.id));
+    if(oldPos&&oldPos!==i+1&&String(now.id)!==String(newLeader?.id))changes.push(t('position',{name:now.name,old:oldPos,now:i+1}));
+   }
+   if(changes.length){await notify(t('portRaceTitle'),changes.slice(0,30).join('\n'),PORTWATCH.home,'portwatch','portRanking');out.events++;}
+   if(oldLeader&&newLeader&&Number(oldLeader.score)!==Number(newLeader.score)){
+    await notify(t('portGeneralTitle'),t('overall',{old:fmtPct(oldLeader.score),now:fmtPct(newLeader.score),name:newLeader.name}),PORTWATCH.home,'portwatch','portGeneral');out.events++;
+   }
+   await api.storage.local.set({portRaceSnapshot:current,portRaceWaiting:parsed.waiting,portCommunityUpdated:x.data.updated||x.data.lastUpdated||null,portRaceSource:'community.json'});
+   if(newLeader)await recordProgress(newLeader.score,newLeader.name);
   }
- }catch(e){out.errors.push(`PortWatch ranking: ${e.message}`);}
+ }catch(e){out.errors.push(`PortWatch Lab ranking: ${e.message||String(e)}`);}
  return out;
 }
 const CENTRAL_DATA_BASE='https://raw.githubusercontent.com/Nicknrss/GTA-6-Notifier/main/data';

@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
   "name": "GTA 6 Notifier",
-  "version": "5.0.0-preview.8",
-  "description": "GTA 6 Notifier 5.0.0 preview — community repository monitoring.",
+  "version": "5.3.0",
+  "description": "GTA 6 Notify 5.3.0 — six GTA VI-inspired themes and improved settings persistence.",
   "permissions": [
     "storage",
     "alarms",
@@ -45,5 +45,6 @@
     "128": "icon-128.png"
   },
   "options_page": "dashboard.html",
-  "homepage_url": "https://github.com/Nicknrss/GTA-6-Notifier"
+  "homepage_url": "https://github.com/Nicknrss/GTA-6-Notifier",
+  "version_name": "5.3.0"
 }

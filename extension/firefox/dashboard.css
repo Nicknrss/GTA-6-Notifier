@@ -123,3 +123,21 @@ footer{background:#0a101a;color:#71819a}
 #historyList.history-grid .eventrow time{flex:none;white-space:nowrap}
 @media(max-width:950px){#historyList.history-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:620px){#historyList.history-grid{grid-template-columns:1fr}}
+
+/* GTA 6 Notify 5.3.0 — six selectable Vice City-inspired palettes */
+:root{--bg:#100d14;--panel:#1c1521;--panel2:#241a2a;--line:#493049;--pink:#ff4db8;--text:#f8edf6;--muted:#bca9bd;--accent-ink:#220d1c;--surface-top:#130e18dd;--field:#130e18;--button-bg:#2b2030;--button-line:#74446b;--button-text:#f9eaf5;}
+body{background:radial-gradient(ellipse at 12% 0%,color-mix(in srgb,var(--pink) 17%,transparent),transparent 36%),var(--bg);color:var(--text)}
+.top{background:var(--surface-top);border-color:var(--line)}
+button,.linkbtn{background:var(--pink);color:var(--accent-ink)}
+button.outline,.outline{background:var(--button-bg);border-color:var(--button-line);color:var(--button-text)}
+nav button.active{color:var(--text);border-color:var(--pink);background:color-mix(in srgb,var(--pink) 10%,transparent)}
+.card,.box,.diagCard,.reporow{background:linear-gradient(145deg,var(--panel2),var(--panel));border-color:var(--line)}
+select,input[type=password],.searchinput{background:var(--field);color:var(--text);border-color:var(--button-line)}
+.theme-settings{grid-column:1/-1}.theme-intro,.theme-note{color:var(--muted)}.theme-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:14px 0}.theme-choice{display:grid;grid-template-columns:42px 1fr;grid-template-rows:auto auto;gap:2px 10px;align-items:center;text-align:left;background:var(--panel);color:var(--text);border:1px solid var(--line);padding:10px 12px;border-radius:10px}.theme-choice strong{font-size:13px}.theme-choice small{grid-column:2;color:var(--muted);font-size:11px}.theme-choice.active{outline:2px solid var(--pink);border-color:var(--pink)}.theme-swatch{grid-row:1/3;width:38px;height:38px;border-radius:9px;border:1px solid #ffffff55}.sw-vcl{background:linear-gradient(135deg,#fff4fa 0 33%,#ff9ecf 33% 66%,#9cecff 66%)}.sw-sl{background:linear-gradient(135deg,#fff7e9 0 33%,#ffb18b 33% 66%,#ffd86e 66%)}.sw-ol{background:linear-gradient(135deg,#f0ffff 0 33%,#8de5dc 33% 66%,#c9b8ff 66%)}.sw-vcd{background:linear-gradient(135deg,#100b18 0 33%,#54205f 33% 66%,#ff4db8 66%)}.sw-nn{background:linear-gradient(135deg,#071326 0 33%,#075a82 33% 66%,#ec42b5 66%)}.sw-ms{background:linear-gradient(135deg,#160e20 0 33%,#652b58 33% 66%,#ff806c 66%)}
+html[data-theme="vice-city-light"]{color-scheme:light;--bg:#fff4fa;--panel:#fffafd;--panel2:#ffeaf4;--line:#efbdd7;--pink:#d93691;--text:#302033;--muted:#796477;--accent-ink:#fff;--surface-top:#fffafaeF;--field:#fff;--button-bg:#f8dce9;--button-line:#e5a9c9;--button-text:#48243a}
+html[data-theme="sunset-light"]{color-scheme:light;--bg:#fff7e9;--panel:#fffdf7;--panel2:#fff0dc;--line:#f0c9a6;--pink:#e66a4c;--text:#38251f;--muted:#80665b;--accent-ink:#fff;--surface-top:#fffdf7ef;--field:#fff;--button-bg:#ffe5c9;--button-line:#e9b58d;--button-text:#503126}
+html[data-theme="ocean-light"]{color-scheme:light;--bg:#effbfc;--panel:#fbffff;--panel2:#e2f5f5;--line:#a9d9d9;--pink:#168e9a;--text:#17343a;--muted:#58777c;--accent-ink:#fff;--surface-top:#f8ffffef;--field:#fff;--button-bg:#d4eeee;--button-line:#91caca;--button-text:#17444a}
+html[data-theme="vice-city-dark"]{color-scheme:dark;--bg:#100b18;--panel:#1c1426;--panel2:#291a35;--line:#58315f;--pink:#ff4db8;--text:#fff0fb;--muted:#c2a9c6;--accent-ink:#220d1c;--surface-top:#140d1ddd;--field:#140d1d;--button-bg:#30203b;--button-line:#784a7d;--button-text:#fff0fb}
+html[data-theme="neon-nights"]{color-scheme:dark;--bg:#071326;--panel:#0d1d34;--panel2:#122944;--line:#245a79;--pink:#35c9ed;--text:#eafaff;--muted:#9bbdce;--accent-ink:#061722;--surface-top:#09182be8;--field:#09182b;--button-bg:#17334d;--button-line:#32718e;--button-text:#eafaff}
+html[data-theme="midnight-sunset"]{color-scheme:dark;--bg:#160e20;--panel:#24152c;--panel2:#321b38;--line:#6a345d;--pink:#ff806c;--text:#fff0ed;--muted:#c9a9ad;--accent-ink:#2b1117;--surface-top:#1a1024e8;--field:#1a1024;--button-bg:#40243e;--button-line:#87506d;--button-text:#fff0ed}
+@media(max-width:650px){.theme-grid{grid-template-columns:1fr}}
