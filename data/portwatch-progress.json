@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-12-01T20:14:05Z",
-  "currentProgress": 79.0,
+  "lastUpdated": "2026-12-02T09:08:36Z",
+  "currentProgress": 79.2,
   "highestRecorded": 91.3,
   "history": [
     {
@@ -68,6 +68,12 @@
       "timestamp": "2026-12-01T20:14:05Z",
       "label": "VIctory-xmem",
       "value": 79.0,
+      "method": "portwatch-lab-community-ranking"
+    },
+    {
+      "timestamp": "2026-12-02T09:08:36Z",
+      "label": "VIctory-xmem",
+      "value": 79.2,
       "method": "portwatch-lab-community-ranking"
     }
   ],
