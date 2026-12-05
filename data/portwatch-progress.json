@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-12-05T04:33:37Z",
-  "currentProgress": 78.3,
+  "lastUpdated": "2026-12-05T13:42:41Z",
+  "currentProgress": 81.5,
   "highestRecorded": 91.3,
   "history": [
     {
@@ -105,9 +105,15 @@
       "label": "VIctory-xmem",
       "value": 78.3,
       "method": "portwatch-lab-community-ranking"
+    },
+    {
+      "timestamp": "2026-12-05T13:42:41Z",
+      "label": "ReVictory-RDNA3",
+      "value": 81.5,
+      "method": "portwatch-lab-community-ranking"
     }
   ],
-  "latestCheckpoint": "VIctory-xmem",
+  "latestCheckpoint": "ReVictory-RDNA3",
   "calculation": "Pontuação do líder no PortWatch Lab; não é média.",
   "chartHistory": [
     {
