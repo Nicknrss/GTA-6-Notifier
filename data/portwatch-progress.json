@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-12-05T13:42:41Z",
-  "currentProgress": 81.5,
+  "lastUpdated": "2026-12-05T21:33:26Z",
+  "currentProgress": 88.8,
   "highestRecorded": 91.3,
   "history": [
     {
@@ -111,9 +111,15 @@
       "label": "ReVictory-RDNA3",
       "value": 81.5,
       "method": "portwatch-lab-community-ranking"
+    },
+    {
+      "timestamp": "2026-12-05T21:33:26Z",
+      "label": "CNF",
+      "value": 88.8,
+      "method": "portwatch-lab-community-ranking"
     }
   ],
-  "latestCheckpoint": "ReVictory-RDNA3",
+  "latestCheckpoint": "CNF",
   "calculation": "Pontuação do líder no PortWatch Lab; não é média.",
   "chartHistory": [
     {
