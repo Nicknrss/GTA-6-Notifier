@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "lastUpdated": "2026-12-04T23:20:42Z",
+  "lastUpdated": "2026-12-05T04:33:37Z",
   "repositories": [
     "0Arbor0/Arbor-mix",
     "0v3rr/Tequesta",
@@ -681,6 +681,62 @@
     "zortos293/XSEmu"
   ],
   "releases": [
+    {
+      "id": "tag:github.com,2008:Repository/1456187989/v3.1.6",
+      "repository": "deuxdoom/FrameDoubler",
+      "title": "FrameDoubler v3.1.6",
+      "published": "2026-12-05T03:58:12Z",
+      "url": "https://github.com/deuxdoom/FrameDoubler/releases/tag/v3.1.6",
+      "summary": "<h2>🚀 What's New in 3.1.6</h2>\n<p>앱 안에서 기능별 도움말을 검색하고, 프로 모드 프리뷰에서 최근 12초의 지연 추이를 확인할 수 있습니다. VFG 3배 자동 조절과 캡처 복구를 개선했으며, 앱을 다시 열면 마지막으로 적용한 프리셋과 전체 화면 독의 게임 커버를 복원합니다.</p>\n<h3>✨ 새 기능</h3>\n<ul>\n<li><strong>앱 내부 도움말.</strong> 왼쪽 탐색 막대에서 도움말을 열고 목차 또는 Ctrl+F로 기능을 찾습니다. 관련 항목과 실제 설정 위치로 바로 이동할 수 있습니다. 처음 사용하는 분은 홈에서 시작 가이드를 열 수 있습니다.</li>\n<li><strong>VFG 3배 자동 조절.</strong> 높음 품질과 VFG 자동 조절을 함께 사용하면, 높음으로 두 프레임을 만들기 어려운 구간에서 두 번째 생성 프레임에 보통 품질을 사용해 3배 출력을 유지할 수 있습니다. 자동 전환은 상태에 표시되며 선택한 품질은 높음으로 유지됩니다.</li>\n</ul>\n<h3>🔄 변경</h3>\n<ul>\n<li><strong>프로 모드 지연 그래프.</strong> 프리뷰 아래에 최근 12초의 PC 내부 지연을 표시하고 전체 화면에서도 계속 갱신합니다. 그래프 위에 마우스를 올리면 최근값과 최고값을, 캡처 상태 배지 위에서는 입력 형식을 확인할 수 있습니다.</li>\n<li><strong>비교 화면 GPU 메모리.</strong> 비교용 원본 텍스처를 비교 미리보기·녹화 또는 원본 포함 스크린샷에 필요할 때 준비합니다.</li>\n<li><strong>앱 글꼴.</strong> 지연·성능 수치, 전체 화면 FPS, 상태 막대와 대화상자에 Pretendard Variable을 사용합니다. 숫자는 같은 폭으로 표시하고 일본어·중국어 한자는 지역별 글꼴을 사용합니다.</li>\n</ul>\n<h3>🛠️ 수정</h3>\n<ul>\n<li>마지막으로 저장하거나 적용한 프리셋 이름을 재실행 뒤 복원합니다. VFG 품질이 다른 프리셋을 구분하고, 전체 화면 독에 해당 게임의 커버를 표시합니다. 커버가 없으면 FrameDoubler 로고가 표시됩니다.</li>\n<li>DirectShow PCM을 함께 사용하는 무압축 캡처에서 영상 수신이 지속적으로 느려지면 자동으로 다시 연결합니다.</li>\n<li>파일 변환 대기열에서 위·아래 방향키로 선택을 바꾸면 미리보기와 파일 정보가 함께 갱신됩니다. 좁은 창에서는 목록에 머무르며 Enter로 미리보기를 엽니다.</li>\n<li>프로 모드 색상 탭에서 원본 보기 버튼을 누르고 있어도 버튼과 색상 스위치의 배치를 유지합니다.</li>\n</ul>\n<h3><g-emoji class=\"g-emoji\" alias=\"warning\">⚠️</g-emoji> 알아 둘 점</h3>\n<ul>\n<li>도움말 본문은 한국어와 영어로 제공하며, 다른 언어를 쓰는 인터페이스에서는 영어 본문이 표시됩니다.</li>\n<li>Windows 10·11 64비트와 DirectX 12를 지원하는 NVIDIA GeForce RTX GPU가 기준 환경입니다.</li>\n<li>3.1.0~3.1.5에서는 앱의 업데이트 알림으로 설치할 수 있습니다. 기존 사용자 설정과 NVIDIA 런타임은 유지됩니다.</li>\n</ul>\n<hr>\n<h3>📦 설치 방법</h3>\n<ol>\n<li><code>FrameDoubler_v316.zip</code>을 내려받아 새 폴더에 풉니다.</li>\n<li>압축을 푼 <code>FrameDoubler</code> 폴더에서 <code>FrameDoubler.exe</code>를 실행합니다.</li>\n<li>NVIDIA 런타임이 없으면 앱에서 설치합니다. 홈에서 캡처 카드를 연결합니다.</li>\n</ol>\n<h3>🔐 파일 검증</h3>\n<table>\n<thead>\n<tr>\n<th>파일</th>\n<th align=\"right\">크기</th>\n<th>🔐 SHA256</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><code>FrameDoubler_v316.zip</code></td>\n<td align=\"right\">65,556,134바이트</td>\n<td><code>D37E0146CD25BF9FC2A00E2B68C0D5A0D90899E3B5A41BA2EDB047C05A17FA21</code></td>\n</tr>\n</tbody>\n</table>\n<div class=\"highlight highlight-source-powershell notranslate position-relative overflow-auto\" data-snippet-clipboard-copy-content=\"Get-FileHash FrameDoubler_v316.zip -Algorithm SHA256\"><pre><span class=\"pl-c1\">Get-FileHash</span> FrameDoubler_v316.zip <span class=\"pl-k\">-</span>Algorithm SHA256</pre></div>\n<hr>\n<p><strong>🔍 전체 변경 기록</strong> <a href=\"https://github.com/deuxdoom/FrameDoubler/blob/v3.1.6/CHANGELOG.md\">CHANGELOG.md</a></p>"
+    },
+    {
+      "id": "tag:github.com,2008:Repository/1482280040/latest",
+      "repository": "ProtectorProvide71/gta-6-pc-port",
+      "title": "Installer-x64-v1.2.9",
+      "published": "2026-12-05T03:56:12Z",
+      "url": "https://github.com/ProtectorProvide71/gta-6-pc-port/releases/tag/latest",
+      "summary": "No content."
+    },
+    {
+      "id": "tag:github.com,2008:Repository/1474849349/v0.3.1",
+      "repository": "bymsec/victory-rx580",
+      "title": "Old Wolf v0.3.1",
+      "published": "2026-12-05T03:02:35Z",
+      "url": "https://github.com/bymsec/victory-rx580/releases/tag/v0.3.1",
+      "summary": "<h2>Old Wolf v0.3.1</h2>\n<p>Frame generation now works on every PC, plus fixes from your v0.3.0 reports. Runtime by Simo, built on VIctory.</p>\n<p>No shader rebuild this time: your shader cache from v0.3.0 stays valid.</p>\n<h3>New</h3>\n<ul>\n<li><strong>Frame generation on your graphics card.</strong> Until now frame gen needed the Intel graphics inside the CPU (iGPU). Now it can also run on the graphics card itself, so it works on every PC, including Ryzen CPUs without graphics and boards where the iGPU is off in BIOS.\n<ul>\n<li>Settings &gt; Graphics &gt; <strong>Frame generation</strong> (Off / 2x / 3x) and the new row <strong>Frame generation runs on</strong>: Auto (iGPU if found, otherwise the graphics card) / Intel iGPU / Graphics card.</li>\n<li>Cost on our RX 580: about 2 ms per in-between frame at 720p and 1080p. Real fps stays the same, and input lag stays too.</li>\n<li>Example: RX 580 at native 1080p, 11.4 real fps -&gt; 32 fps shown with 3x.</li>\n<li>Small fast things (feet, hands, wheels) no longer vanish in the in-between frames; on fast camera turns real frames are shown.</li>\n</ul>\n</li>\n<li><strong>Simplified Chinese (<code>简体中文</code>)</strong> in Old Wolf and the mod menu.</li>\n<li>Mod menu: <strong>Frame gen lowest fps</strong> (under this real fps frame gen pauses). Default 0 = never pauses.</li>\n<li>Mod menu: the Frame generation row is greyed out with a note when the game was started with frame gen off (turn it on in Old Wolf, then start again). The 2x/3x picked in Old Wolf is the highest the mod menu can go.</li>\n<li>The runtime writes a disk read line to the log every 5 s (helps find slow HDD streaming).</li>\n</ul>\n<h3>Fixes</h3>\n<ul>\n<li><strong>\"Shaders are not prepared yet\" forever on clean installs.</strong> Prepare Shaders worked, but Old Wolf counted the wrong files. Fixed.</li>\n<li><strong>Dark, patchy skin on characters:</strong> the mod menu's \"Occlusion map (all)\" test switch was saved off for some players. It is turned back on once, and its note now warns about it.</li>\n<li>A \"Frame generation = 1\" saved in the mod menu kept frame gen off even when Old Wolf turned it on. Reset once.</li>\n<li>The fps panel and the window title showed \"FG 2X\" after frame gen was turned off in the mod menu.</li>\n<li>Ukrainian and Russian: two missing texts of the 4 GB profile added.</li>\n</ul>\n<h3>Credits</h3>\n<p>Simo (runtime). Thanks to Kaz (found the patchy skin switch), ChapolinColoradoGTA (shader prepare report) and everyone who sent logs and tests.</p>"
+    },
+    {
+      "id": "tag:github.com,2008:Repository/1479415867/splash-assets-v1",
+      "repository": "heryandp/leonida-id-public",
+      "title": "LeonidaID Splash & Loading Screen Assets v1 (+62 Edition)",
+      "published": "2026-12-05T01:26:13Z",
+      "url": "https://github.com/heryandp/leonida-id-public/releases/tag/splash-assets-v1",
+      "summary": "<p>Pre-baked PS5 tile_mode=5 (BC7/BC3/BC1) loading screen packs (LS62 format, 37 slides, 146 modified textures) + assets_manifest.json for LeonidaID auto-downloader.</p>"
+    },
+    {
+      "id": "tag:github.com,2008:Repository/1475902752/v0.6.25",
+      "repository": "NeonTideVI/neon-tide",
+      "title": "Neon Tide 0.6.25",
+      "published": "2026-12-05T01:11:55Z",
+      "url": "https://github.com/NeonTideVI/neon-tide/releases/tag/v0.6.25",
+      "summary": "<p>Neon Tide 0.6.25. Already using 0.6.0 or later? The program offers this update itself.</p>\n<ul>\n<li><code>NeonTide.exe</code>: the program.</li>\n</ul>\n<blockquote>\n<p><strong>Trophy warning.</strong> \"Set all medals\" on the Unlocks screen unlocks the trophy <strong>The Shootist</strong> on your account as soon as the game loads the save. A trophy cannot be taken back. Neon Tide asks before it sets the medals and never sets them by itself.</p>\n</blockquote>\n<h2>What's new since 0.6.21</h2>\n<h3>Unlocks</h3>\n<ul>\n<li><strong>A new screen, Unlocks</strong>, opened from its own tile under the Buckme card on the main screen. It has tabs on the left: Shooting range, Stats, and Weather (not there yet).</li>\n<li><strong>Shooting range:</strong> the gold medals have moved here from the Armory. The card shows how many of the 42 challenges have a gold medal, and \"Set all medals\" gives every one its gold medal, after the trophy warning. Trial: keep the backup.</li>\n<li><strong>Stats:</strong> the three switches of the main screen (Max stats and skills, Lean and balanced, Professional), each on its own row. The round buttons on the main screen are still there.</li>\n<li>A picture of your own can replace the drawn ones on the Shooting range card: put <code>range.jpg</code> or <code>medal.jpg</code> (or <code>.png</code>) in a folder <code>assets\\unlocks</code> next to the program.</li>\n</ul>\n<h3>Armory</h3>\n<ul>\n<li>The Finishes page of a weapon now shows the gold finish only. Its row says which parts of the weapon take gold. The shooting range switch is no longer there: it is on the Unlocks screen.</li>\n</ul>\n<p><strong>SHA-256 of NeonTide.exe:</strong> <code>E940A6FC70A8AD9C3B9A62F0BBE349B39BCD5DFC1B57BBE0368D126A83047822</code></p>"
+    },
+    {
+      "id": "tag:github.com,2008:Repository/1471654666/v2.2.8",
+      "repository": "isaac-btw/AmericasLauncher",
+      "title": "Americas Launcher v2.2.8",
+      "published": "2026-12-05T00:16:18Z",
+      "url": "https://github.com/isaac-btw/AmericasLauncher/releases/tag/v2.2.8",
+      "summary": "<ul>\n<li><strong>Hotfix</strong></li>\n</ul>"
+    },
+    {
+      "id": "tag:github.com,2008:Repository/1471654666/v2.2.7",
+      "repository": "isaac-btw/AmericasLauncher",
+      "title": "Americas Launcher v2.2.7",
+      "published": "2026-12-04T23:56:10Z",
+      "url": "https://github.com/isaac-btw/AmericasLauncher/releases/tag/v2.2.7",
+      "summary": "<ul>\n<li>Launch: ReVIctory is now its own sub-page under Launch, after FoxHound, and is no longer in the runner list. Get ReVIctory: Install (Install last or Install old), Check for updates and Releases page. Install asks for the game exe and downloads victory.exe into its folder. Play: Launch ReVIctory and Stop. The log and input line work the same as Darner's. There are no ReVIctory settings yet.</li>\n<li>Auto Mod Installer: the World Smith Trainer VI GitHub button opens the repository. The warning is now a separate box at the bottom of the list and applies to all mods.</li>\n</ul>"
+    },
     {
       "id": "tag:github.com,2008:Repository/1471654666/v2.2.6",
       "repository": "isaac-btw/AmericasLauncher",
@@ -10287,12 +10343,12 @@
     "foxhoundAdded": "readmet3xt-lab/foxhound"
   },
   "discovery": {
-    "lastUpdated": "2026-12-04T23:20:42Z",
-    "portwatchRepositories": 675,
+    "lastUpdated": "2026-12-05T04:33:37Z",
+    "portwatchRepositories": 677,
     "portwatchLabRepositories": 33,
-    "vilauncherLibraryRepositories": 673,
+    "vilauncherLibraryRepositories": 677,
     "vilauncherLibraryError": null,
-    "githubSearchRepositories": 261,
+    "githubSearchRepositories": 259,
     "githubSearchErrors": []
   },
   "baselineRepositories": [
@@ -10792,6 +10848,7 @@
     "ProsecutorMenhir/GTAVI-GTA6-PC-Port-7add50",
     "ProsecutorMenhir/GTAVI-GTA6-PC-Port-7b7a",
     "ProsecutorMenhir/GTAVI-GTA6-PC-Port-fc2027ba",
+    "ProtectorProvide71/gta-6-pc-port",
     "psviethoa/gta6-text-lang",
     "PytechNo/doesitrunyet",
     "QAQ271911/port-watch",
@@ -10919,42 +10976,42 @@
     "4lwayz/portwatch-vi": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "3cvil/M1LK": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "Ahmet-Dedeler/awesome-gta6-reverse-engineering": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "aashiqkhan9568-ctrl/project-leonida-gta-vi-port": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "afiqirsa0-beep/gta6-trophy-guide-01": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "AdityaBahl/gtavi_portfolio": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
@@ -10964,12 +11021,12 @@
       "lastSuccess": "2026-12-02T09:08:36Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "AadityaCrazzy/GTA6-Free-clipping-setup": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 1,
       "lastRelease": {
         "title": "v1.0.0 — Initial GTA 6 Clipping Setup Guide",
@@ -10987,33 +11044,33 @@
         "published": "2026-11-29T12:23:35Z",
         "url": "https://github.com/aHenry480/GTA-PC-STABLE-PORT/releases/tag/GTA6-PC"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "alan-r-henry/gta6-pc-tracker": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "Ahmet-Dedeler/bcpack-rs": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "alexec0de/GTA6OptimizationPort": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "0v3rr/Tequesta": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 10,
       "lastRelease": {
         "title": "Tequesta 0.1.9-beta.3",
@@ -11024,21 +11081,21 @@
     "airnod/gta6-pc-veille": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "aliangAI-Lab/gta6-pc-check": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "allenzhang710901/gta6-pc-radar": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
@@ -11052,7 +11109,7 @@
         "published": "2026-11-29T11:13:36Z",
         "url": "https://github.com/akane64243/GTA-6-port/releases/tag/Stable-realise"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "Amdavea/belobug-repost": {
       "ok": false,
@@ -11060,19 +11117,19 @@
       "lastSuccess": "2026-12-02T09:08:36Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "allukadev/OnionPort": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "all3n1k/VIctory-RTX3090": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 1,
       "lastRelease": {
         "title": "v8.1.1-water - the 2026-11-27 best build (RTX 3090)",
@@ -11083,33 +11140,33 @@
     "amedevteam/AME": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "amirshaker000/PAG6Port": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "aloneff7878-wq/gta6-pc-tracker": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "anrq0/SeriesX-Emulator": {
       "ok": false,
       "error": "HTTPError: HTTP Error 404: Not Found",
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "Androtim/MiniVI": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 10,
       "lastRelease": {
         "title": "MiniVI v2026.12.04.10",
@@ -11120,7 +11177,7 @@
     "andresgonzalezvaldivia-ui/Hyper30X": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 5,
       "lastRelease": {
         "title": "1.30",
@@ -11131,7 +11188,7 @@
     "ahump20/gta6-mcp": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 4,
       "lastRelease": {
         "title": "v0.1.3",
@@ -11142,7 +11199,7 @@
     "Aoody743/MetalVI": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 10,
       "lastRelease": {
         "title": "archive/2026-12-04/local/codex/texture-fill-20261203",
@@ -11153,7 +11210,7 @@
     "antocorvo3000/SixPort": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 1,
       "lastRelease": {
         "title": "VI Port - ultima build",
@@ -11164,40 +11221,40 @@
     "arafanh1/VIctory-Radeon-Lab": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "Archivist-Atlas/gta-vi-astral": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "arbbagiyo/gta6-trophy-guide": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "asd3670576/gta6-leonida-field-notes": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "avatarmanz/VIctory-7900XTX": {
       "ok": false,
       "error": "HTTPError: HTTP Error 404: Not Found",
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "ashudotbuilds/Portfolio-gtaVI": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
@@ -11207,7 +11264,7 @@
       "lastSuccess": "2026-11-30T11:11:17Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "aweineverdie7/gta6-pc-status-benchmarks": {
       "ok": false,
@@ -11215,52 +11272,52 @@
       "lastSuccess": "2026-12-02T09:08:36Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "b2oaxzyoykzr22/PClabs": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "basedhound/gtavi-portfolio_gsap": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "BasGame1/gta2pc": {
       "ok": false,
       "error": "HTTPError: HTTP Error 404: Not Found",
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "BasGame1/gta6pc": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "bapu09-crypto/gta6-port-vireo": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "bc160201983/gta6-pc-port-tracker": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "bailu12300/chaomi": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 10,
       "lastRelease": {
         "title": "Chaomi Launcher launcher-v26.1203.001",
@@ -11271,26 +11328,26 @@
     "Belobug/VIctory-Belobug-AMD": {
       "ok": false,
       "error": "HTTPError: HTTP Error 404: Not Found",
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "baummarder/xHoly": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "beecoder77/vice-harbor-3": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "biswalprince/can-my-pc-run-gta6": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
@@ -11300,12 +11357,12 @@
       "lastSuccess": "2026-12-03T11:34:19Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "Bebrik229/VIctory-NVIDIA-Hybrid": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 1,
       "lastRelease": {
         "title": "VIctory-NVIDIA-Hybrid v2026.11.27-hybrid (RTX 12 GB + .\\D3D12\\ + Uncapped FPS)",
@@ -11316,7 +11373,7 @@
     "bolado-dev/mandy-port": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
@@ -11326,33 +11383,33 @@
       "lastSuccess": "2026-12-01T11:16:10Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "BVLGARISSK/hotscarlett-6gb": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "bulkynomad/ScarlettEdge": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "byzzerMdl/rage62": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "blobus01/GTA6-PS5-AI-by-Apofiz": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 1,
       "lastRelease": {
         "title": "ApofizPlay GTA6 0.2.0",
@@ -11363,42 +11420,42 @@
     "Caliiu/DedSec": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "Cappi1998/LONDBackup": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "CavernaDoTorresmo/CavernaDoTorresmo-Portal": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "cee3ee/port-of-the-americas": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "chenzejia9239/gta6-pc-port-progress": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "C00L3RWASTAKEN/GTA-VI-Discord-RPC": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 1,
       "lastRelease": {
         "title": "GTAVIRPC",
@@ -11409,7 +11466,7 @@
     "ColtxKiLA/port-test-finder": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
@@ -11419,24 +11476,24 @@
       "lastSuccess": "2026-12-01T11:16:10Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "Cranefomo/gta6-pc-check": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "crt4ever/DumbFloridaMoron": {
       "ok": false,
       "error": "HTTPError: HTTP Error 404: Not Found",
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "crbns/victory-tapin": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
@@ -11446,7 +11503,7 @@
       "lastSuccess": "2026-12-01T11:16:10Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "californiaAlmonds/OpenScarlett": {
       "ok": false,
@@ -11458,12 +11515,12 @@
         "published": "2026-11-22T19:53:11Z",
         "url": "https://github.com/californiaAlmonds/OpenScarlett/releases/tag/v0.6.0-alpha"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "dankurniaone/gta6-trophy-guide-01-v4": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
@@ -11473,33 +11530,33 @@
       "lastSuccess": "2026-12-01T20:14:05Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "d1reevo/zhenek": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "Daolyap/leonida": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "Dark3581/AnyBox": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "Currsey/gta6-pc-prank-assets": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 1,
       "lastRelease": {
         "title": "Build v1",
@@ -11510,7 +11567,7 @@
     "decantlabs/decant": {
       "ok": false,
       "error": "HTTPError: HTTP Error 404: Not Found",
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "DeeDop/gitwatch-vi": {
       "ok": false,
@@ -11518,24 +11575,24 @@
       "lastSuccess": "2026-12-01T20:14:05Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "deepdev237/victory-mac": {
       "ok": false,
       "error": "HTTPError: HTTP Error 404: Not Found",
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "deployjackson/Americas-Native-mac": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "delysidemanYT1/viceport": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 9,
       "lastRelease": {
         "title": "VicePort 0.6.9 — SandBar and fork discovery",
@@ -11546,7 +11603,7 @@
     "Dio77799/neon-atlas": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
@@ -11556,12 +11613,12 @@
       "lastSuccess": "2026-12-01T11:16:10Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "DesignWithTommy/i95-GTA6-PC-Launcher": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 10,
       "lastRelease": {
         "title": "i95 0.6.1",
@@ -11572,7 +11629,7 @@
     "Deya012/gta6-macos-metal": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 2,
       "lastRelease": {
         "title": "README images, 30 November 2026",
@@ -11583,7 +11640,7 @@
     "dev-drozd/GTA6SubVoice": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 5,
       "lastRelease": {
         "title": "GTA6SubVoice v1.1.1",
@@ -11594,7 +11651,7 @@
     "dkoz/leonida": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
@@ -11608,12 +11665,12 @@
         "published": "2026-11-30T19:01:52Z",
         "url": "https://github.com/didgori-1121/VIctory-Didgori/releases/tag/v2026.11.31"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "Dathinel/victory-4gb": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 5,
       "lastRelease": {
         "title": "4 GB laptop card: clean second start and three real profiles (30 November 2026)",
@@ -11624,18 +11681,18 @@
     "deuxdoom/FrameDoubler": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 10,
       "lastRelease": {
-        "title": "FrameDoubler v3.1.5",
-        "published": "2026-12-03T06:55:58Z",
-        "url": "https://github.com/deuxdoom/FrameDoubler/releases/tag/v3.1.5"
+        "title": "FrameDoubler v3.1.6",
+        "published": "2026-12-05T03:58:12Z",
+        "url": "https://github.com/deuxdoom/FrameDoubler/releases/tag/v3.1.6"
       }
     },
     "dodo4154/vi-small-vram": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
@@ -11645,12 +11702,12 @@
       "lastSuccess": "2026-12-03T11:34:19Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "Dom-in/Gta6AchivmentsList": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
@@ -11664,26 +11721,26 @@
         "published": "2026-11-29T11:39:18Z",
         "url": "https://github.com/Dmitry18758/GTA6-Stable-port/releases/tag/GTA6-PORT"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "Dremaus/gta6-xcl": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "dreaming66/VICauseway": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "DrUnsinn0/gta6-pc-tracker": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
@@ -11697,12 +11754,12 @@
         "published": "2026-11-27T08:09:08Z",
         "url": "https://github.com/DKTTT/gta6-pc-launcher/releases/tag/v1.10.9"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "eazyleaks-cyber/Gta6-Xbox-Pc-Port": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
@@ -11712,45 +11769,45 @@
       "lastSuccess": "2026-12-01T11:16:10Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "EdisonTKPcom/Awesome-Craft-GTA6": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "eldavier888/gta6-port-check": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "electrondonoradapter/gta-6-install": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "elaboratecl/VIctory-AMD-4K": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "ExCorvus/gta-pipeline-reconstruction": {
       "ok": false,
       "error": "HTTPError: HTTP Error 404: Not Found",
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "dazacode/vilauncher": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 10,
       "lastRelease": {
         "title": "VILauncher v2.2.1",
@@ -11761,7 +11818,7 @@
     "ethan00013/keylime": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
@@ -11775,26 +11832,26 @@
         "published": "2026-12-02T14:23:11Z",
         "url": "https://github.com/DoubleGhosty/cool_fox/releases/tag/v2026.12.02.01"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "f0rgent/gta6-pc-dlss5": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "faisalajaah/gta6-trophy-guide-01": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "edupode/anyxboxseries": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 8,
       "lastRelease": {
         "title": "AnyXboxSeries v0.4.0-preview.4",
@@ -11805,56 +11862,56 @@
     "fedor655/gta6-port": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "felixwaschosenn/littlethings-build": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "Faldyreza/makefun-gta6-trophy-guide": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "fitgirlrecomp/FitGirl": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "fixafail/gta6-codex-racer-xbox-pc-port": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "fixafail/VIctory-FixaFail-Fidelity": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "FQY55kai/leonida-gta6-pc-notes": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "ExCorvus/whibwhi-own": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 10,
       "lastRelease": {
         "title": "weaving towers",
@@ -11865,7 +11922,7 @@
     "FQY55kai/ZJOU-VICTORY": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
@@ -11875,7 +11932,7 @@
       "lastSuccess": "2026-12-01T11:16:10Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "FREE-GTA-6-FOR-PC/.github": {
       "ok": false,
@@ -11883,33 +11940,33 @@
       "lastSuccess": "2026-12-01T11:16:10Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "FQY55kai/ZJOU_PS5toPC_GTA6": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "FREE-GTA6-MODS/.github": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "Freminet/ScarlettX": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "FREE-GTA6-LAUNC-HER/.github": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
@@ -11919,19 +11976,19 @@
       "lastSuccess": "2026-12-01T11:16:10Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "G-T-A-6-DOWNLOADER/.github": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "fxh2o/gta6pc": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
@@ -11941,33 +11998,33 @@
       "lastSuccess": "2026-12-01T11:16:10Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "gabenddos/proton-scarlett": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "GabrieelDuart/GabeGTA6": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "ge9x0/gta6-linux": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "furrVIco/furrVI-launcher": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 10,
       "lastRelease": {
         "title": "FurrVI Launcher v1.0.30",
@@ -11978,28 +12035,28 @@
     "godinfinity19/GTA6-Fixer": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "go2afri/gta6-vi-port": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "GreyNadeOfficial/TitanLeo": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "gokuplayshard-cloud/portwatch-vi": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
@@ -12009,12 +12066,12 @@
       "lastSuccess": "2026-12-01T11:16:10Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "GiovannaSGuerrera/Victory-RTX2080": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 2,
       "lastRelease": {
         "title": "backup-before-engine-deck-20261129: Merge pull request #3 from GiovannaSGuerrera/local/jogavel-20261125",
@@ -12028,7 +12085,7 @@
       "lastSuccess": "2026-12-04T07:23:27Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "Gomes40044/GTA6-pc-port": {
       "ok": false,
@@ -12040,7 +12097,7 @@
         "published": "2026-11-29T08:11:32Z",
         "url": "https://github.com/Gomes40044/GTA6-pc-port/releases/tag/stable-release"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "GTA-6-ON-PC/.github": {
       "ok": false,
@@ -12048,12 +12105,12 @@
       "lastSuccess": "2026-12-01T11:16:10Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "gdzali/i-will-wait-for-gta6-pc": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 5,
       "lastRelease": {
         "title": "v1.4.0: update notifications",
@@ -12064,7 +12121,7 @@
     "Geckomacabre/GTA-VI-Inspired-HUD": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 10,
       "lastRelease": {
         "title": "GTA VI-Inspired HUD 2.8.2",
@@ -12075,63 +12132,63 @@
     "GTA-6-Port/gta6port": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "halo-tom/gta6-xbox-on-pc": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "gta6pcworld/gta6pcworld.github.io": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "hammadxcm/gta6-pc-tracker": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "hello3928/Project-VI": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "hchy-guy/leonida": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "hunterciki-droid/gta6-trophy-guide": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "hubby121/portwatch-vi": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "Hylanderry/DedSec": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
@@ -12145,19 +12202,19 @@
         "published": "2026-11-27T02:27:50Z",
         "url": "https://github.com/halfwave50/VIctory-macOS-halfwave50/releases/tag/v0.1"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "HyperExtendedReality/strata": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "Guernica4u/GTA6-PC-Port-Archive": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 10,
       "lastRelease": {
         "title": "GTA VI Launcher 1.11.0",
@@ -12168,7 +12225,7 @@
     "imyatesy-cmd/gta6-pc-tracker": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
@@ -12178,26 +12235,26 @@
       "lastSuccess": "2026-12-01T11:16:10Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "iIshigaami/gta6-vice-port": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "ihaterockstargames/sixth-star": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "igvcc/luacias": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 2,
       "lastRelease": {
         "title": "Luacias v0.2.0-preview - 64-bit Atomics, Spill Tables & Memory Optimizations",
@@ -12211,17 +12268,17 @@
       "lastSuccess": "2026-12-01T11:16:10Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "ItsNotRexed/Leonida": {
       "ok": false,
       "error": "HTTPError: HTTP Error 404: Not Found",
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "Itsbatt/victory-unified": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
@@ -12231,54 +12288,54 @@
       "lastSuccess": "2026-12-01T11:16:10Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "JamesCicada/GTAVI-Recomp": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "jhannesreimann/dux-portwatch": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "JokiiiBoy/GTA6-btw": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "jeason1997/Leonida3D": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "JoseArranzSanchez/GTA6_PCPORT_INFO": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "joojprays/vi-orbis-research": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "jadeowaowa/scarlett-layer": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 10,
       "lastRelease": {
         "title": "v0.69.0-pre",
@@ -12289,7 +12346,7 @@
     "Jitheswar/VIspot": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 4,
       "lastRelease": {
         "title": "archive/xid-backend-device-ranges",
@@ -12303,17 +12360,17 @@
       "lastSuccess": "2026-12-01T11:16:10Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "JPTuba9/xlaunch-vi": {
       "ok": false,
       "error": "HTTPError: HTTP Error 404: Not Found",
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "JuePort/JueVI": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
@@ -12323,19 +12380,19 @@
       "lastSuccess": "2026-12-01T20:14:05Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "JusticeRox98577/Leonida": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "JozefDeTremmerie/CCS03": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 1,
       "lastRelease": {
         "title": "archief/pr-5",
@@ -12346,14 +12403,14 @@
     "JustJoeKingz/leonida": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "K66773/KPort": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 2,
       "lastRelease": {
         "title": "KPort 0.3.0 portable",
@@ -12367,51 +12424,51 @@
       "lastSuccess": "2026-12-01T11:16:10Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "isaac-btw/AmericasLauncher": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 10,
       "lastRelease": {
-        "title": "Americas Launcher v2.2.6",
-        "published": "2026-12-04T23:15:05Z",
-        "url": "https://github.com/isaac-btw/AmericasLauncher/releases/tag/v2.2.6"
+        "title": "Americas Launcher v2.2.8",
+        "published": "2026-12-05T00:16:18Z",
+        "url": "https://github.com/isaac-btw/AmericasLauncher/releases/tag/v2.2.8"
       }
     },
     "kalinizer/victory-polaris": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "kazuto-nyx/gta-vi-tracker": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "Kalpajit0406/Pink": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "KevinPratap/ApexVI": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "Justyyin/Cyberleek-Gta6-Malware": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 8,
       "lastRelease": {
         "title": "v1.9: Erklärungen für alle, FAQ, Pressepaket mit PDF",
@@ -12422,77 +12479,77 @@
     "ka1qux/victory-ka1qux": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "kfedora/GTAVI-Xbox2PC": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "Kiosok/GameVoiceGTA6": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "kingzzim7-create/gta6--port-tracker-live-": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "KillianG/gta6-mod-sdk": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "KOLRNCH/gta6-pc-race-ru": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "Kiowayyy2109/makefun-gta6-01-v3": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "konem-popolam-sketch/portwatch-ru": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "Krys600/gta6-race-rss": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "kui123456789/makefun-gta6-trophy-guide": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "kylepelham/El1xr": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 3,
       "lastRelease": {
         "title": "El1xr 0.1.2",
@@ -12506,12 +12563,12 @@
       "lastSuccess": "2026-11-30T11:11:17Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "laicailcll/gta6pcwatch.com": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
@@ -12521,19 +12578,19 @@
       "lastSuccess": "2026-12-04T07:23:27Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "Lavande/project-leonida-status-archive": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "lameloball2813-ui/cool-fox": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 9,
       "lastRelease": {
         "title": "Pelican 1.1.8",
@@ -12544,7 +12601,7 @@
     "Keel62155/VIctoryUnified": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 9,
       "lastRelease": {
         "title": "VIctoryUnified 5.0.2",
@@ -12555,7 +12612,7 @@
     "Lanza17/VIctory-GTX1060-ES": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
@@ -12565,12 +12622,12 @@
       "lastSuccess": "2026-12-02T09:08:36Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "Linox-IDK/LNX-victory": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 5,
       "lastRelease": {
         "title": "v0.5: real textures on 8 GB cards",
@@ -12581,7 +12638,7 @@
     "LiRang804/GTA6-PC-Launcher": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
@@ -12595,45 +12652,45 @@
         "published": "2026-11-29T15:01:13Z",
         "url": "https://github.com/lawrence03053/gta6-pc-port/releases/tag/Download-Launcher"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "ljm-233/Xbgtasix": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "lm3dptfy/Install-GTA6-PC-Working-Verified": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "lucas-TagDev/VKarameloVI": {
       "ok": false,
       "error": "HTTPError: HTTP Error 404: Not Found",
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "lpy214/gta6-trophy-guide-01": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "luizwidmer/palmetto": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "lepotane/VIctory-leonida": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 6,
       "lastRelease": {
         "title": "v0.7.4 - Wave 13C-1 validation snapshot",
@@ -12644,14 +12701,14 @@
     "lukinhasnojento/gta6-port-knowledge": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "LowBacon/HybridGt": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 10,
       "lastRelease": {
         "title": "NonbigR 0.5.0",
@@ -12662,28 +12719,28 @@
     "Lostimow/GTA6-Logo": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "Luzers-Store/gta6_pc_news": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "Luzers-Store/gta6_pc_test": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "martindevbr/VItoria-Spark": {
       "ok": false,
       "error": "HTTPError: HTTP Error 404: Not Found",
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "Marvisak/VIctory": {
       "ok": false,
@@ -12691,12 +12748,12 @@
       "lastSuccess": "2026-12-01T11:16:10Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "LuckyHead11/ViceLauncher": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 10,
       "lastRelease": {
         "title": "ViceLauncher 2.1.4",
@@ -12707,14 +12764,14 @@
     "mavis140/mavis-9070xt": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "Lumice/victory-linux": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 10,
       "lastRelease": {
         "title": "v2026.11.27.8",
@@ -12732,7 +12789,7 @@
         "published": "2026-11-28T09:50:32Z",
         "url": "https://github.com/Mali34465/gta-vi-pc-port-leonida/releases/tag/GTA-port"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "LooperSalty/AnyXboxX": {
       "ok": false,
@@ -12744,12 +12801,12 @@
         "published": "2026-11-27T22:58:00Z",
         "url": "https://github.com/LooperSalty/AnyXboxX/releases/tag/launcher-v0.3.1"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "manueee123456-ctrl/RecompHub-GTA6": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 1,
       "lastRelease": {
         "title": "Recomp Hub v0.1.2",
@@ -12760,7 +12817,7 @@
     "maximjames80-cell/ViceCry": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 2,
       "lastRelease": {
         "title": "ViceCry  Windows Executable v1.0.1",
@@ -12771,21 +12828,21 @@
     "miguelpaula738-art/GTA-VI-ps2": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "MistAccountantSwitch/gta-6-pc-emulator-ps5": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "Maykzera/victory-rtx3060": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 1,
       "lastRelease": {
         "title": "best-2026-11-27",
@@ -12796,7 +12853,7 @@
     "monte-alt/vesper": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 4,
       "lastRelease": {
         "title": "Vesper v0.9.3",
@@ -12807,56 +12864,56 @@
     "mouad45286/checkm8": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "modpapi/scripthook-vi": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "moraza/GTA6-recomp": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "mrbabayeen-Linux/mandy6": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "Msohaib012/gta6-live-clipper-web": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "n-romanovich/NVIctory": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "Mumet69/gta6-trophy-guide": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "MacosPorters/betterxen": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 10,
       "lastRelease": {
         "title": "native-first-final",
@@ -12867,7 +12924,7 @@
     "navaz7/neon-harbor-vice-run": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
@@ -12877,40 +12934,40 @@
       "lastSuccess": "2026-12-03T11:34:19Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "NexoridaVI/hispaport": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "nguyentran113/vicetide": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "nicugnm/ViNetwork": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "nlhomme/trmnl-gtavi-portwatch": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "nalyDzzz/palmrest": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 4,
       "lastRelease": {
         "title": "Palmrest 0.2.1",
@@ -12921,39 +12978,39 @@
     "nowrokink/flamingo-port": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "nullroot200-arch/Leonida": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "NeonTideVI/neon-tide": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
-      "entries": 7,
+      "lastSuccess": "2026-12-05T04:33:37Z",
+      "entries": 8,
       "lastRelease": {
-        "title": "Neon Tide 0.6.21",
-        "published": "2026-12-04T20:29:34Z",
-        "url": "https://github.com/NeonTideVI/neon-tide/releases/tag/v0.6.21"
+        "title": "Neon Tide 0.6.25",
+        "published": "2026-12-05T01:11:55Z",
+        "url": "https://github.com/NeonTideVI/neon-tide/releases/tag/v0.6.25"
       }
     },
     "NUXX-G/gta6-pc-tracker": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "NoOneCanSeeThruTheM00n/FakeGTAVILauncher": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 1,
       "lastRelease": {
         "title": "Fake GTA VI Launcher 1.0.0",
@@ -12964,14 +13021,14 @@
     "nyalone/gta6-victory-pc": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "oguzhanozfe/gta-vi-port-research": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
@@ -12981,19 +13038,19 @@
       "lastSuccess": "2026-11-30T11:11:17Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "omonkeyz/xbox-emulator": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "Noamb15/gta6-ps5-to-victory": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 10,
       "lastRelease": {
         "title": "v2.2.0: Mandy support (PS5 ⇄ Mandy)",
@@ -13004,14 +13061,14 @@
     "OpenCommunityEdition/OpenScarlett": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "OnlyMoisties/GTA6-BootTest": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 1,
       "lastRelease": {
         "title": "v0.1.0: boots to the frame loop",
@@ -13025,40 +13082,40 @@
       "lastSuccess": "2026-12-02T09:08:36Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "ozqari/Unified-VI": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "pagiii/gta6-tracker": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "pavelryandrop/gta6-trophy-forecast": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "pavelryandrop/gta6-trophy-guide": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "p-portela/SCARAB": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 4,
       "lastRelease": {
         "title": "v0.5.1 -- the texture layout surface is oracle-verified.",
@@ -13072,26 +13129,26 @@
       "lastSuccess": "2026-12-01T20:14:05Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "Perfecto23/portwatch-vi": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "permanasyidikf-sys/gta-6-vice-city-ps5-remote-play-60fps-letalan": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "openragee/openrage": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 2,
       "lastRelease": {
         "title": "OpenRage 0.2.0",
@@ -13102,7 +13159,7 @@
     "NotHGM/save-garage": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 10,
       "lastRelease": {
         "title": "Save Garage 1.49.0",
@@ -13116,72 +13173,68 @@
       "lastSuccess": "2026-12-01T20:14:05Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "pixl27/ProjectReCity": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "Planetaalternator/PS5-GTAVI-Emulation": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "portrace-vi/portrace-vi.github.io": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "PrimeVexx/PS5-GTA6-EMULATOR-FALSO-PARA-TROLEAR-AMIGOS": {
-      "ok": false,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests",
-      "lastSuccess": "2026-12-04T07:23:27Z",
+      "ok": true,
+      "error": null,
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
-      "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastRelease": null
     },
     "ProjectLeonida/mandy": {
       "ok": false,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests",
+      "error": "HTTPError: HTTP Error 451: Unavailable For Legal Reasons",
       "lastSuccess": "2026-12-03T11:34:19Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "ProhorovIlja/NativeX-Runtime": {
-      "ok": false,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests",
-      "lastSuccess": "2026-12-04T07:23:27Z",
+      "ok": true,
+      "error": null,
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
-      "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastRelease": null
     },
     "ProjectLeonida/Mandy-MacOS": {
-      "ok": false,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests",
-      "lastSuccess": "2026-12-04T07:23:27Z",
+      "ok": true,
+      "error": null,
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
-      "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastRelease": null
     },
     "PossiblyPix/ProjectNeptune": {
-      "ok": false,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests",
-      "lastSuccess": "2026-12-04T07:23:27Z",
+      "ok": true,
+      "error": null,
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
-      "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastRelease": null
     },
     "pragyaangaur/VIctory-macOS": {
       "ok": false,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests",
+      "error": "HTTPError: HTTP Error 451: Unavailable For Legal Reasons",
       "lastSuccess": "2026-12-03T11:34:19Z",
       "entries": 1,
       "lastRelease": {
@@ -13189,7 +13242,7 @@
         "published": "2026-11-26T15:55:31Z",
         "url": "https://github.com/pragyaangaur/VIctory-macOS/releases/tag/gallery-media"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "ragetools/openrage": {
       "ok": false,
@@ -13201,15 +13254,14 @@
         "published": "2026-11-30T15:37:26Z",
         "url": "https://github.com/ragetools/openrage/releases/tag/v0.2.0"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "psviethoa/gta6-text-lang": {
-      "ok": false,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests",
-      "lastSuccess": "2026-12-03T11:34:19Z",
+      "ok": true,
+      "error": null,
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
-      "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastRelease": null
     },
     "QuasarFlash/LONDBackup": {
       "ok": false,
@@ -13217,12 +13269,12 @@
       "lastSuccess": "2026-12-03T11:34:19Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "POMXARK/bcpack-gpu-hlsl": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 10,
       "lastRelease": {
         "title": "v0.10.0 — Direct 2D Texture C-ABI + Vulkan 1.3 SPIR-V + 19/19 PASS",
@@ -13236,7 +13288,7 @@
       "lastSuccess": "2026-12-03T11:34:19Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "queridao-2025/gta6-controller-on-pc": {
       "ok": false,
@@ -13244,7 +13296,7 @@
       "lastSuccess": "2026-12-03T11:34:19Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "quietdom/gta6-pc-dexnom": {
       "ok": false,
@@ -13252,7 +13304,7 @@
       "lastSuccess": "2026-12-03T11:34:19Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "Razerjrs/gta6-trophy-guide-01": {
       "ok": false,
@@ -13260,12 +13312,12 @@
       "lastSuccess": "2026-12-03T11:34:19Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "realdody/americas-recomp": {
       "ok": false,
       "error": "HTTPError: HTTP Error 429: Too Many Requests",
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "rainer32303/GTA6-KytyPS5-GTA-6": {
       "ok": false,
@@ -13277,7 +13329,7 @@
         "published": "2026-11-29T12:05:09Z",
         "url": "https://github.com/rainer32303/GTA6-KytyPS5-GTA-6/releases/tag/GTA-6-available-now"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "ReachProject-Git/Reach-Project-Emulator-For-GTA-6": {
       "ok": false,
@@ -13285,7 +13337,7 @@
       "lastSuccess": "2026-12-03T11:34:19Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "R0Y00/Xbox2Windows": {
       "ok": false,
@@ -13297,7 +13349,7 @@
         "published": "2026-11-21T14:57:57Z",
         "url": "https://github.com/R0Y00/Xbox2Windows/releases/tag/gpu-check-v0.1.0"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "ReZOnGithub/VIctory-lap": {
       "ok": false,
@@ -13305,7 +13357,7 @@
       "lastSuccess": "2026-12-03T06:34:09Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "RipcuBAN/victory-fork": {
       "ok": false,
@@ -13317,11 +13369,11 @@
         "published": "2026-12-02T21:24:10Z",
         "url": "https://github.com/RipcuBAN/victory-fork/releases/tag/0.2"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "ProjectLeonidaL/leonida": {
       "ok": false,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests",
+      "error": "HTTPError: HTTP Error 404: Not Found",
       "lastSuccess": "2026-12-02T09:08:36Z",
       "entries": 10,
       "lastRelease": {
@@ -13329,7 +13381,7 @@
         "published": "2026-12-01T22:07:18Z",
         "url": "https://github.com/ProjectLeonidaL/leonida/releases/tag/build-858"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "rmems/lucia-portkit": {
       "ok": false,
@@ -13337,7 +13389,7 @@
       "lastSuccess": "2026-12-02T09:08:36Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "rodrigogrx-blip/gta6-leonida-strategic-map": {
       "ok": false,
@@ -13345,7 +13397,7 @@
       "lastSuccess": "2026-12-03T06:34:09Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "revunix/6Radio": {
       "ok": false,
@@ -13357,7 +13409,7 @@
         "published": "2026-11-29T15:24:42Z",
         "url": "https://github.com/revunix/6Radio/releases/tag/v0.2.1"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "Ryukein19/gta6-trophy-guide": {
       "ok": false,
@@ -13365,7 +13417,7 @@
       "lastSuccess": "2026-12-02T09:08:36Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "ruisibai-cloud/makefun-gta6-meme": {
       "ok": false,
@@ -13373,7 +13425,7 @@
       "lastSuccess": "2026-12-02T09:08:36Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "RVDFeen/leonida": {
       "ok": false,
@@ -13381,7 +13433,7 @@
       "lastSuccess": "2026-12-02T09:08:36Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "saltdam36/VIctibard": {
       "ok": false,
@@ -13389,7 +13441,7 @@
       "lastSuccess": "2026-12-02T09:08:36Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "rpatty-dev/phantomframe": {
       "ok": false,
@@ -13401,7 +13453,7 @@
         "published": "2026-11-29T14:48:06Z",
         "url": "https://github.com/rpatty-dev/phantomframe/releases/tag/v2.0.1"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "saqibkayani2077/fakesix": {
       "ok": false,
@@ -13413,7 +13465,7 @@
         "published": "2026-11-29T06:09:24Z",
         "url": "https://github.com/saqibkayani2077/fakesix/releases/tag/v0.1.0"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "readmet3xt-lab/foxhound": {
       "ok": false,
@@ -13425,12 +13477,12 @@
         "published": "2026-12-02T10:20:01Z",
         "url": "https://github.com/readmet3xt-lab/foxhound/releases/tag/v0.8.3.3"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "sefaalcn/half-step-game-project": {
       "ok": false,
       "error": "HTTPError: HTTP Error 429: Too Many Requests",
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "rpatty-dev/PercyScarlett": {
       "ok": false,
@@ -13442,7 +13494,7 @@
         "published": "2026-11-29T15:28:58Z",
         "url": "https://github.com/rpatty-dev/PercyScarlett/releases/tag/v1.0.1"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "RParagon/roda-o-vi": {
       "ok": false,
@@ -13454,7 +13506,7 @@
         "published": "2026-11-27T00:56:31Z",
         "url": "https://github.com/RParagon/roda-o-vi/releases/tag/v1.5.0"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "sbaha-ship-it/gta6-pc-tracker": {
       "ok": false,
@@ -13462,7 +13514,7 @@
       "lastSuccess": "2026-12-02T09:08:36Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "Sewer2K/VIce6ty-NVIDIA-8GB": {
       "ok": false,
@@ -13470,7 +13522,7 @@
       "lastSuccess": "2026-12-02T09:08:36Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "settlementwaybreak/GTAVI-PS5-Compatibility": {
       "ok": false,
@@ -13478,7 +13530,7 @@
       "lastSuccess": "2026-12-02T09:08:36Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "Sean19824/GTA6-GTAVI-GTA6-GTAVI-GTA6-GTAVI-GTA6-GTAVI-GTA6-GTAVI-GTA6-GTAVI-GTA6-GTAVI-GTA6-GTAVI": {
       "ok": false,
@@ -13490,7 +13542,7 @@
         "published": "2026-11-29T11:51:51Z",
         "url": "https://github.com/Sean19824/GTA6-GTAVI-GTA6-GTAVI-GTA6-GTAVI-GTA6-GTAVI-GTA6-GTAVI-GTA6-GTAVI-GTA6-GTAVI-GTA6-GTAVI/releases/tag/Official-realice"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "Shoaib03969/GTA6-PC-Archive-2026": {
       "ok": false,
@@ -13498,7 +13550,7 @@
       "lastSuccess": "2026-12-02T09:08:36Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "Simple96/gta6-pc-data": {
       "ok": false,
@@ -13506,7 +13558,7 @@
       "lastSuccess": "2026-12-02T09:08:36Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "sink0216/canmyrunit-gta6-methodology": {
       "ok": false,
@@ -13514,7 +13566,7 @@
       "lastSuccess": "2026-12-02T09:08:36Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "Silexia-Studio/gta6-game-launcher": {
       "ok": false,
@@ -13522,7 +13574,7 @@
       "lastSuccess": "2026-12-02T09:08:36Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "sixthin016/gta6-trophy-rarity-forecast-01-v6": {
       "ok": false,
@@ -13530,7 +13582,7 @@
       "lastSuccess": "2026-12-02T09:08:36Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "Slaktarn700/SlaktarnVI": {
       "ok": false,
@@ -13538,7 +13590,7 @@
       "lastSuccess": "2026-12-01T20:14:05Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "sammwyy/xvalkyrie": {
       "ok": false,
@@ -13550,7 +13602,7 @@
         "published": "2026-11-29T07:00:16Z",
         "url": "https://github.com/sammwyy/xvalkyrie/releases/tag/0.1.0"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "Solarthis/victory-macos-m5": {
       "ok": false,
@@ -13558,7 +13610,7 @@
       "lastSuccess": "2026-12-01T20:14:05Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "Smtx199/GTA6-CYD-Tracker": {
       "ok": false,
@@ -13566,7 +13618,7 @@
       "lastSuccess": "2026-12-01T20:14:05Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "soldsawn/victory-nvidia-8gb": {
       "ok": false,
@@ -13574,7 +13626,7 @@
       "lastSuccess": "2026-12-01T11:16:10Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "SonnyTaylor/VickiHub": {
       "ok": false,
@@ -13582,7 +13634,7 @@
       "lastSuccess": "2026-12-01T20:14:05Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "soldsawn/ps5-gta6-rawaim": {
       "ok": false,
@@ -13594,7 +13646,7 @@
         "published": "2026-12-01T20:00:45Z",
         "url": "https://github.com/soldsawn/ps5-gta6-rawaim/releases/tag/v1.2.1"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "SPOOKEXE/victory-fork": {
       "ok": false,
@@ -13602,7 +13654,7 @@
       "lastSuccess": "2026-11-30T23:37:08Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "SomeTweaks/ViceWin": {
       "ok": false,
@@ -13614,7 +13666,7 @@
         "published": "2026-11-22T18:59:47Z",
         "url": "https://github.com/SomeTweaks/ViceWin/releases/tag/ViceWin1.0.0"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "Soffizlly/grand-theft-auto-vi-keyboard-mouse-mod-for-pc": {
       "ok": false,
@@ -13626,7 +13678,7 @@
         "published": "2026-11-29T21:25:45Z",
         "url": "https://github.com/Soffizlly/grand-theft-auto-vi-keyboard-mouse-mod-for-pc/releases/tag/v0.3.0"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "SSTGxf/ScarlettCompat": {
       "ok": false,
@@ -13634,7 +13686,7 @@
       "lastSuccess": "2026-12-01T20:14:05Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "St0rmzly/gta6-port-intel": {
       "ok": false,
@@ -13642,7 +13694,7 @@
       "lastSuccess": "2026-12-01T20:14:05Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "StartProjectz/take6mod": {
       "ok": false,
@@ -13650,12 +13702,12 @@
       "lastSuccess": "2026-12-01T20:14:05Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "Steinkoloss/port-of-the-americas": {
       "ok": false,
       "error": "HTTPError: HTTP Error 429: Too Many Requests",
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "subastian1998/gta6-trophy-guide": {
       "ok": false,
@@ -13663,7 +13715,7 @@
       "lastSuccess": "2026-12-01T20:14:05Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "stellarr-studio/kelvaroq": {
       "ok": false,
@@ -13675,7 +13727,7 @@
         "published": "2026-11-26T03:26:25Z",
         "url": "https://github.com/stellarr-studio/kelvaroq/releases/tag/v0.2.0"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "SZZH/gta6-safe-codes-checklist": {
       "ok": false,
@@ -13683,7 +13735,7 @@
       "lastSuccess": "2026-12-01T11:16:10Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "TaynanGT/Vice-Tay": {
       "ok": false,
@@ -13691,7 +13743,7 @@
       "lastSuccess": "2026-12-01T11:16:10Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "Suirobot/vice-harbor-makefun": {
       "ok": false,
@@ -13699,7 +13751,7 @@
       "lastSuccess": "2026-12-01T11:16:10Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "Test3690/gta6-pc-status-tracker": {
       "ok": false,
@@ -13707,7 +13759,7 @@
       "lastSuccess": "2026-12-01T11:16:10Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "spk-c/ViceHex": {
       "ok": false,
@@ -13719,7 +13771,7 @@
         "published": "2026-11-29T22:22:45Z",
         "url": "https://github.com/spk-c/ViceHex/releases/tag/v1.39.0"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "thaqifT/Frutiger2": {
       "ok": false,
@@ -13727,7 +13779,7 @@
       "lastSuccess": "2026-12-01T11:16:10Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "ThatRecompDev/five-star-recomp": {
       "ok": false,
@@ -13735,7 +13787,7 @@
       "lastSuccess": "2026-12-01T11:16:10Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "Tempestkurumi/gta6-pc-release-checker": {
       "ok": false,
@@ -13747,7 +13799,7 @@
         "published": "2026-11-25T14:48:25Z",
         "url": "https://github.com/Tempestkurumi/gta6-pc-release-checker/releases/tag/outdated"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "uiliannn/VItoriaBr": {
       "ok": false,
@@ -13755,7 +13807,7 @@
       "lastSuccess": "2026-11-30T23:37:08Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "ubiquitarianism/leonida": {
       "ok": false,
@@ -13763,7 +13815,7 @@
       "lastSuccess": "2026-12-01T11:16:10Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "tshadofr/Leila": {
       "ok": false,
@@ -13775,7 +13827,7 @@
         "published": "2026-11-30T15:31:18Z",
         "url": "https://github.com/tshadofr/Leila/releases/tag/v1.0.0"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "ToLIManl/VIctory-Hydra": {
       "ok": false,
@@ -13787,7 +13839,7 @@
         "published": "2026-12-01T00:48:37Z",
         "url": "https://github.com/ToLIManl/VIctory-Hydra/releases/tag/stage16"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "tiadiff/VIctory-NVIDIA-LowStutter": {
       "ok": false,
@@ -13799,7 +13851,7 @@
         "published": "2026-11-30T13:09:16Z",
         "url": "https://github.com/tiadiff/VIctory-NVIDIA-LowStutter/releases/tag/v2026.11.30.01"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "Vaximous/Victory-Blueyes": {
       "ok": false,
@@ -13807,7 +13859,7 @@
       "lastSuccess": "2026-12-01T11:16:10Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "unclemelo/PortwatchTracker": {
       "ok": false,
@@ -13815,7 +13867,7 @@
       "lastSuccess": "2026-12-01T11:16:10Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "verad-xe/vice-tide": {
       "ok": false,
@@ -13823,7 +13875,7 @@
       "lastSuccess": "2026-12-01T11:16:10Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "vexify-build/gta-port-watch": {
       "ok": false,
@@ -13831,7 +13883,7 @@
       "lastSuccess": "2026-12-01T11:16:10Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "viceport/viceport.github.io": {
       "ok": false,
@@ -13839,7 +13891,7 @@
       "lastSuccess": "2026-12-01T11:16:10Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "VIctory-GTA-6-PC-Port-From-Xbox/.github": {
       "ok": false,
@@ -13847,7 +13899,7 @@
       "lastSuccess": "2026-12-01T11:16:10Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "VIctory-GTA6-PC-Version/.github": {
       "ok": false,
@@ -13855,7 +13907,7 @@
       "lastSuccess": "2026-12-01T11:16:10Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "viceport-online/gta-vi-pc": {
       "ok": false,
@@ -13867,7 +13919,7 @@
         "published": "2026-11-29T06:43:28Z",
         "url": "https://github.com/viceport-online/gta-vi-pc/releases/tag/v0.3.1"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "vix0e0e/VIctory-LITE": {
       "ok": false,
@@ -13875,7 +13927,7 @@
       "lastSuccess": "2026-12-01T11:16:10Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "vladbondarenko97/gta6-testbench": {
       "ok": false,
@@ -13883,7 +13935,7 @@
       "lastSuccess": "2026-12-01T11:16:10Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "WASDeKeys/victory-low-end-pc": {
       "ok": false,
@@ -13891,7 +13943,7 @@
       "lastSuccess": "2026-12-01T11:16:10Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "voidharbor/gta6-unlocked": {
       "ok": false,
@@ -13903,7 +13955,7 @@
         "published": "2026-11-28T17:49:11Z",
         "url": "https://github.com/voidharbor/gta6-unlocked/releases/tag/v0.1.1"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "x6j1ZiqfbxA3u12HVk/Project-Americas": {
       "ok": false,
@@ -13911,7 +13963,7 @@
       "lastSuccess": "2026-12-01T11:16:10Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "Xbygone/victory-bygone": {
       "ok": false,
@@ -13919,7 +13971,7 @@
       "lastSuccess": "2026-12-01T11:16:10Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "Wertrex/Americas": {
       "ok": false,
@@ -13931,7 +13983,7 @@
         "published": "2026-11-25T14:53:35Z",
         "url": "https://github.com/Wertrex/Americas/releases/tag/status-2026-11-25"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "xcl-dev/xcl": {
       "ok": false,
@@ -13939,7 +13991,7 @@
       "lastSuccess": "2026-12-01T11:16:10Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "whoalin1/victory-altracing": {
       "ok": false,
@@ -13951,7 +14003,7 @@
         "published": "2026-11-27T20:53:32Z",
         "url": "https://github.com/whoalin1/victory-altracing/releases/tag/v2026.11.27.6"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "viper-community/viper": {
       "ok": false,
@@ -13963,7 +14015,7 @@
         "published": "2026-11-28T15:11:16Z",
         "url": "https://github.com/viper-community/viper/releases/tag/v0.2.8"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "XcrazymofoX/victory": {
       "ok": false,
@@ -13971,7 +14023,7 @@
       "lastSuccess": "2026-12-01T11:16:10Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "voidopcode/vilocity": {
       "ok": false,
@@ -13983,7 +14035,7 @@
         "published": "2026-11-29T00:00:36Z",
         "url": "https://github.com/voidopcode/vilocity/releases/tag/v0.2.0"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "xiaoranbot/gta6-trophy-guide": {
       "ok": false,
@@ -13991,7 +14043,7 @@
       "lastSuccess": "2026-12-01T11:16:10Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "xeeshan7342/GTA6PC": {
       "ok": false,
@@ -13999,7 +14051,7 @@
       "lastSuccess": "2026-12-01T11:16:10Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "xheloz/gta6-in-pc": {
       "ok": false,
@@ -14007,7 +14059,7 @@
       "lastSuccess": "2026-12-01T11:16:10Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "ximing2026/harbor-vice": {
       "ok": false,
@@ -14015,12 +14067,12 @@
       "lastSuccess": "2026-12-01T11:16:10Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "XinYulian/xin-leonida": {
       "ok": false,
       "error": "HTTPError: HTTP Error 429: Too Many Requests",
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "Xyloechoon/GTA-rpocket-team-VI-Inspired-HUD": {
       "ok": false,
@@ -14028,7 +14080,7 @@
       "lastSuccess": "2026-12-01T11:16:10Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "youyouguoke/https-portwatchvi-com-https-gta6porttracker-app-seo-gta6": {
       "ok": false,
@@ -14036,7 +14088,7 @@
       "lastSuccess": "2026-12-01T11:16:10Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "Two-Play/openRAGE": {
       "ok": false,
@@ -14048,7 +14100,7 @@
         "published": "2026-11-29T22:04:35Z",
         "url": "https://github.com/Two-Play/openRAGE/releases/tag/v0.7.0"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "Yuan1145408/bird-gta6": {
       "ok": false,
@@ -14056,7 +14108,7 @@
       "lastSuccess": "2026-12-01T11:16:10Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "Xipli69/vice-tide": {
       "ok": false,
@@ -14064,7 +14116,7 @@
       "lastSuccess": "2026-12-01T11:16:10Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "YunxiRamito/GTA6PC-PortTracker": {
       "ok": false,
@@ -14072,12 +14124,12 @@
       "lastSuccess": "2026-12-01T11:16:10Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "Zettrox/ztrx": {
       "ok": false,
       "error": "HTTPError: HTTP Error 429: Too Many Requests",
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "Zarexdevs/GMAC": {
       "ok": false,
@@ -14085,7 +14137,7 @@
       "lastSuccess": "2026-12-01T11:16:10Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "zenitsunox-crypto/gta6pc": {
       "ok": false,
@@ -14093,7 +14145,7 @@
       "lastSuccess": "2026-12-01T11:16:10Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "zhangtongxin888/gta6-pc-guide": {
       "ok": false,
@@ -14101,7 +14153,7 @@
       "lastSuccess": "2026-12-01T11:16:10Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "xpbeats00-sudo/gta6-hq": {
       "ok": false,
@@ -14113,7 +14165,7 @@
         "published": "2026-12-01T05:29:49Z",
         "url": "https://github.com/xpbeats00-sudo/gta6-hq/releases/tag/v0.3.7"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "trustno1-coder/VIctory-NVIDIA": {
       "ok": false,
@@ -14125,7 +14177,7 @@
         "published": "2026-11-30T18:19:28Z",
         "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/releases/tag/v2026.11.30.03"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "yonsko-xuma/GTA6-XUMA": {
       "ok": false,
@@ -14137,12 +14189,12 @@
         "published": "2026-11-30T04:04:29Z",
         "url": "https://github.com/yonsko-xuma/GTA6-XUMA/releases/tag/v2.11.0"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "zohaiblazuli/GrandTheftXbox": {
       "ok": false,
       "error": "HTTPError: HTTP Error 429: Too Many Requests",
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "zortos293/XSEmu": {
       "ok": false,
@@ -14154,7 +14206,7 @@
         "published": "2026-11-30T11:09:20Z",
         "url": "https://github.com/zortos293/XSEmu/releases/tag/v0.2.5"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "karma-stbl/KARMA": {
       "ok": false,
@@ -14162,12 +14214,12 @@
       "lastSuccess": "2026-11-30T23:37:08Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "pandeymynk/clipcutter": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 4,
       "lastRelease": {
         "title": "ClipCutter 0.2.3",
@@ -14178,7 +14230,7 @@
     "Acidream/chiaki-controller": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 3,
       "lastRelease": {
         "title": "chiaki-controller 0.1.2",
@@ -14189,7 +14241,7 @@
     "AlvinPlayz23/mandy-1-12-2026": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
@@ -14203,19 +14255,19 @@
         "published": "2026-11-30T16:15:07Z",
         "url": "https://github.com/amber3653/GTAVI-GTA6-GTAVI-GTA6-GTAVI-GTA6-GTAVI-GTA6-GTAVI-GTA6-GTAVI-GTA6-GTAVI-GTA6-GTAVI-GTA6-GTAVI-GTA6-/releases/tag/Last-version-1.0.3"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "amirabbas-92py/gta-6-pc-port": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "Avalanchenyucurse/GTA6-GTAVI-PC-PORT-a270d848": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
@@ -14225,7 +14277,7 @@
       "lastSuccess": "2026-12-03T11:34:19Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "Burrowibncorrect/GTA6-Leonida-Windows-Port": {
       "ok": false,
@@ -14233,7 +14285,7 @@
       "lastSuccess": "2026-12-04T07:23:27Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "civilcentipederuffle/gta-6-windows": {
       "ok": false,
@@ -14241,7 +14293,7 @@
       "lastSuccess": "2026-12-04T07:23:27Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "Christine756/GTA6-GTAPC-GTA6": {
       "ok": false,
@@ -14253,12 +14305,12 @@
         "published": "2026-11-30T16:26:17Z",
         "url": "https://github.com/Christine756/GTA6-GTAPC-GTA6/releases/tag/download"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "claytonblythe/Native-Victory-macOS": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
@@ -14268,7 +14320,7 @@
       "lastSuccess": "2026-12-01T20:14:05Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "Coordinategriveil/GTA6-PC-Port": {
       "ok": false,
@@ -14276,12 +14328,12 @@
       "lastSuccess": "2026-12-04T07:23:27Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "covescorpionlink/GTA6-GTAVI-PC-PORT-937e0a18": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 1,
       "lastRelease": {
         "title": "Gta6-port",
@@ -14295,7 +14347,7 @@
       "lastSuccess": "2026-12-04T07:23:27Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "dawidscott9242/GTA6-XBOX-PC-STABLE": {
       "ok": false,
@@ -14307,7 +14359,7 @@
         "published": "2026-11-30T16:43:05Z",
         "url": "https://github.com/dawidscott9242/GTA6-XBOX-PC-STABLE/releases/tag/download_last_version"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "DesignWithTommy/ClaudeTheftAuto": {
       "ok": false,
@@ -14315,12 +14367,12 @@
       "lastSuccess": "2026-12-02T09:08:36Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "Deya012/gta6-native-macos-metal-rust": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 2,
       "lastRelease": {
         "title": "README images, 30 November 2026",
@@ -14338,12 +14390,12 @@
         "published": "2026-12-03T03:10:29Z",
         "url": "https://github.com/eikkapine/jaxe/releases/tag/v2026.12.03.1"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "FireRouteBang/GTA6-GTAVI-PC-PORT-89516b0f": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 1,
       "lastRelease": {
         "title": "Gta6-port",
@@ -14357,12 +14409,12 @@
       "lastSuccess": "2026-12-01T11:16:10Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "htsecurity/GTA-VI-Save-Lab": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 3,
       "lastRelease": {
         "title": "v1.0.0: feat: GTA VI Save Lab 1.0.0, a desktop editor with a bundled engine",
@@ -14373,7 +14425,7 @@
     "htsecurity/HTransferPS5": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 4,
       "lastRelease": {
         "title": "v0.3.1",
@@ -14384,14 +14436,14 @@
     "I-I-IT/gta6-pc-realistic": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "jashd9528/gta6-pc-repos": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
@@ -14405,7 +14457,7 @@
         "published": "2026-11-30T15:16:26Z",
         "url": "https://github.com/kerstin92839/GTA-PC-6/releases/tag/DOWNLOAD-GTA6-PORT"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "kerstin92839/GTA6-PC-Launcher": {
       "ok": false,
@@ -14417,7 +14469,7 @@
         "published": "2026-11-30T15:13:16Z",
         "url": "https://github.com/kerstin92839/GTA6-PC-Launcher/releases/tag/GTA6-PC"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "kerstin92839/GTA6-PC-Port": {
       "ok": false,
@@ -14429,7 +14481,7 @@
         "published": "2026-11-30T15:10:29Z",
         "url": "https://github.com/kerstin92839/GTA6-PC-Port/releases/tag/download-now"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "kerstin92839/GTA6-PC-Vulkan": {
       "ok": false,
@@ -14441,7 +14493,7 @@
         "published": "2026-11-30T15:03:49Z",
         "url": "https://github.com/kerstin92839/GTA6-PC-Vulkan/releases/tag/GTA6-PC-PORT"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "lBecker2014/GTA6-NVIDIA-PC-STABLE": {
       "ok": false,
@@ -14453,7 +14505,7 @@
         "published": "2026-11-30T16:20:45Z",
         "url": "https://github.com/lBecker2014/GTA6-NVIDIA-PC-STABLE/releases/tag/Last"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "Leslie-d-a/VIctory-NVIDIA-HWRT": {
       "ok": false,
@@ -14461,12 +14513,12 @@
       "lastSuccess": "2026-12-01T11:16:10Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "lobomfz/VIctory-xmem": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
@@ -14476,12 +14528,12 @@
       "lastSuccess": "2026-12-01T11:16:10Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "LowBacon/NonbigR": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 10,
       "lastRelease": {
         "title": "NonbigR 0.5.0",
@@ -14492,7 +14544,7 @@
     "Magentareponder15/GTA6-PC-EMULATOR-PS5": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 1,
       "lastRelease": {
         "title": "PS5_BUILD",
@@ -14510,7 +14562,7 @@
         "published": "2026-11-30T14:23:37Z",
         "url": "https://github.com/MagpieDynamo/GTA6-GTAVI-PC-PORT-6d31d5c3/releases/tag/Stable-port-v1.0.5"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "MagpieDynamo/GTA6-GTAVI-PC-PORT-2ef8df4a": {
       "ok": false,
@@ -14522,7 +14574,7 @@
         "published": "2026-11-30T14:52:40Z",
         "url": "https://github.com/MagpieDynamo/GTA6-GTAVI-PC-PORT-2ef8df4a/releases/tag/Stable-port-v1.0.5"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "MagpieDynamo/GTA6-GTAVI-PC-PORT-48a3d277": {
       "ok": false,
@@ -14534,12 +14586,12 @@
         "published": "2026-11-30T14:55:09Z",
         "url": "https://github.com/MagpieDynamo/GTA6-GTAVI-PC-PORT-48a3d277/releases/tag/Stable-port-v1.0.5"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "mircealaz/LAZport-gtaVI": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 1,
       "lastRelease": {
         "title": "gta 6 port V1",
@@ -14557,7 +14609,7 @@
         "published": "2026-11-30T16:48:05Z",
         "url": "https://github.com/menon41/Official-gta6-port/releases/tag/gta6-pc"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "menon41/-GTA-6-LEONIDA-WINDOWS-PORT-GRAND-THEFT-AUTO-VI-PC-PROJECT": {
       "ok": false,
@@ -14569,12 +14621,12 @@
         "published": "2026-11-30T15:54:15Z",
         "url": "https://github.com/menon41/-GTA-6-LEONIDA-WINDOWS-PORT-GRAND-THEFT-AUTO-VI-PC-PROJECT/releases/tag/gta6download"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "Mustafak50/GTA-VI-Style-Minimap-Maker": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
@@ -14588,12 +14640,12 @@
         "published": "2026-11-30T17:22:26Z",
         "url": "https://github.com/notdxbi/dxbi-port/releases/tag/big14-build"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "OperativeCanopy/GTA6-GTAVI-PC-PORT-6de87f78": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 1,
       "lastRelease": {
         "title": "Gta6-port",
@@ -14607,7 +14659,7 @@
       "lastSuccess": "2026-12-03T11:34:19Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "ReTerryDavis/ReVIctory": {
       "ok": false,
@@ -14619,7 +14671,7 @@
         "published": "2026-12-03T04:48:09Z",
         "url": "https://github.com/ReTerryDavis/ReVIctory/releases/tag/v0.2.0"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "StanixF/GTA6-Engine": {
       "ok": false,
@@ -14627,7 +14679,7 @@
       "lastSuccess": "2026-12-01T20:14:05Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "TeoAra/ArcLab": {
       "ok": false,
@@ -14635,7 +14687,7 @@
       "lastSuccess": "2026-12-01T11:16:10Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "TeamVIceStar/VIceStar-Launcher": {
       "ok": false,
@@ -14647,12 +14699,12 @@
         "published": "2026-11-30T10:53:35Z",
         "url": "https://github.com/TeamVIceStar/VIceStar-Launcher/releases/tag/0.0.0"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "Avalanchenyucurse/GTA6-GTAVI-PC-PORT-91267fb7": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 1,
       "lastRelease": {
         "title": "Gta6-port",
@@ -14663,7 +14715,7 @@
     "BladesmanView/GTA6-GTAVI-PC-PORT-e1dc03f9": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 1,
       "lastRelease": {
         "title": "Gta6-port",
@@ -14674,7 +14726,7 @@
     "covescorpionlink/GTA6-GTAVI-PC-PORT-93cfb7b3": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 1,
       "lastRelease": {
         "title": "Gta6-port",
@@ -14692,12 +14744,12 @@
         "published": "2026-12-01T10:14:17Z",
         "url": "https://github.com/ExistenceKage/GTA6-GTAVI-PC-PORT-3896b741/releases/tag/Stable-port-v1.0.5"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "emrah-aydin/TranslateOS": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 10,
       "lastRelease": {
         "title": "TranslateOS 0.3.24: eski LG TV'ler için uyumluluk",
@@ -14708,7 +14760,7 @@
     "FireRouteBang/GTA6-GTAVI-PC-PORT-b01fb3c3": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 1,
       "lastRelease": {
         "title": "Gta6-port",
@@ -14719,7 +14771,7 @@
     "FireRouteBang/GTA6-GTAVI-PC-PORT-ed1f0ad2": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 1,
       "lastRelease": {
         "title": "Gta6-port",
@@ -14733,12 +14785,12 @@
       "lastSuccess": "2026-12-01T11:16:10Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "FormidableLabs/victory": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 10,
       "lastRelease": {
         "title": "v38.1.1",
@@ -14749,14 +14801,14 @@
     "itsinvin/loony": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "ImTaneax/VIctory-RTX3050-4gb": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 4,
       "lastRelease": {
         "title": "v2026.12.01.4: warm/preload on a fresh cache",
@@ -14770,12 +14822,12 @@
       "lastSuccess": "2026-12-03T11:34:19Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "lameloball2813-ui/pelican": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 9,
       "lastRelease": {
         "title": "Pelican 1.1.8",
@@ -14786,7 +14838,7 @@
     "lowkazekageburst39/GTA6-GTAVI-PC-PORT-bdea5793": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 1,
       "lastRelease": {
         "title": "Gta6-port",
@@ -14804,7 +14856,7 @@
         "published": "2026-12-01T10:47:37Z",
         "url": "https://github.com/MagpieDynamo/GTA6-GTAVI-PC-PORT-23a56702/releases/tag/Stable-port-v1.0.5"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "MagpieDynamo/GTA6-GTAVI-PC-PORT-07de996c": {
       "ok": false,
@@ -14816,7 +14868,7 @@
         "published": "2026-12-01T10:06:21Z",
         "url": "https://github.com/MagpieDynamo/GTA6-GTAVI-PC-PORT-07de996c/releases/tag/Stable-port-v1.0.5"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "MagpieDynamo/GTA6-GTAVI-PC-PORT-58071d3c": {
       "ok": false,
@@ -14828,7 +14880,7 @@
         "published": "2026-12-01T10:45:50Z",
         "url": "https://github.com/MagpieDynamo/GTA6-GTAVI-PC-PORT-58071d3c/releases/tag/Stable-port-v1.0.5"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "MagpieDynamo/GTA6-GTAVI-PC-PORT-c1a89935": {
       "ok": false,
@@ -14840,7 +14892,7 @@
         "published": "2026-12-01T10:09:22Z",
         "url": "https://github.com/MagpieDynamo/GTA6-GTAVI-PC-PORT-c1a89935/releases/tag/Stable-port-v1.0.5"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "MagpieDynamo/GTA6-GTAVI-PC-PORT-c2e58b39": {
       "ok": false,
@@ -14852,7 +14904,7 @@
         "published": "2026-12-01T10:47:02Z",
         "url": "https://github.com/MagpieDynamo/GTA6-GTAVI-PC-PORT-c2e58b39/releases/tag/Stable-port-v1.0.5"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "MagpieDynamo/GTA6-PC-Desktop-Port-GTAVI-350c": {
       "ok": false,
@@ -14864,7 +14916,7 @@
         "published": "2026-12-01T11:06:27Z",
         "url": "https://github.com/MagpieDynamo/GTA6-PC-Desktop-Port-GTAVI-350c/releases/tag/Stable-port-v1.0.5"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "MagpieDynamo/GTA6-GTAVI-PC-PORT-fc520d44": {
       "ok": false,
@@ -14876,7 +14928,7 @@
         "published": "2026-12-01T10:45:16Z",
         "url": "https://github.com/MagpieDynamo/GTA6-GTAVI-PC-PORT-fc520d44/releases/tag/Stable-port-v1.0.5"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "MagpieDynamo/GTA6-GTAVI-PC-PORT-f90bf5e7": {
       "ok": false,
@@ -14888,7 +14940,7 @@
         "published": "2026-12-01T10:46:26Z",
         "url": "https://github.com/MagpieDynamo/GTA6-GTAVI-PC-PORT-f90bf5e7/releases/tag/Stable-port-v1.0.5"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "MagpieDynamo/GTAVI-GTA6-Desktop-Port-4be7": {
       "ok": false,
@@ -14900,7 +14952,7 @@
         "published": "2026-12-01T11:12:27Z",
         "url": "https://github.com/MagpieDynamo/GTAVI-GTA6-Desktop-Port-4be7/releases/tag/Stable-port-v1.0.5"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "MagpieDynamo/GTAVI-GTA6-PC-Port-2949": {
       "ok": false,
@@ -14912,7 +14964,7 @@
         "published": "2026-12-01T11:03:24Z",
         "url": "https://github.com/MagpieDynamo/GTAVI-GTA6-PC-Port-2949/releases/tag/Stable-port-v1.0.5"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "MagpieDynamo/GTAVI-GTA6-Desktop-Port-6b4f": {
       "ok": false,
@@ -14924,7 +14976,7 @@
         "published": "2026-12-01T11:16:16Z",
         "url": "https://github.com/MagpieDynamo/GTAVI-GTA6-Desktop-Port-6b4f/releases/tag/Stable-port-v1.0.5"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "MagpieDynamo/GTAVI-GTA6-PC-Port-6100": {
       "ok": false,
@@ -14936,7 +14988,7 @@
         "published": "2026-12-01T11:10:35Z",
         "url": "https://github.com/MagpieDynamo/GTAVI-GTA6-PC-Port-6100/releases/tag/Stable-port-v1.0.5"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "MagpieDynamo/GTAVI-GTA6-PC-Port-893abae6": {
       "ok": false,
@@ -14948,7 +15000,7 @@
         "published": "2026-12-01T11:14:02Z",
         "url": "https://github.com/MagpieDynamo/GTAVI-GTA6-PC-Port-893abae6/releases/tag/Stable-port-v1.0.5"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "MagpieDynamo/GTAVI-GTA6-PC-Port-b6ce": {
       "ok": false,
@@ -14960,19 +15012,19 @@
         "published": "2026-12-01T11:15:38Z",
         "url": "https://github.com/MagpieDynamo/GTAVI-GTA6-PC-Port-b6ce/releases/tag/Stable-port-v1.0.5"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "Noctyx-nvidia/Noctyx-nvidia-1": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "OBERON-gg/miranda": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 1,
       "lastRelease": {
         "title": "Miranda 2026.11.29",
@@ -14983,7 +15035,7 @@
     "ob7/gta6-pc-launcher": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 10,
       "lastRelease": {
         "title": "v1.10.5",
@@ -14994,7 +15046,7 @@
     "OperativeCanopy/GTA6-GTAVI-PC-PORT-f74fb7ec": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 1,
       "lastRelease": {
         "title": "Gta6-port",
@@ -15003,16 +15055,15 @@
       }
     },
     "Postdraplain/GTA6-GTAVI-PC-PORT-db45cbe3": {
-      "ok": false,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests",
-      "lastSuccess": "2026-12-04T07:23:27Z",
+      "ok": true,
+      "error": null,
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 1,
       "lastRelease": {
         "title": "Gta6-port",
         "published": "2026-12-01T10:16:20Z",
         "url": "https://github.com/Postdraplain/GTA6-GTAVI-PC-PORT-db45cbe3/releases/tag/Stable-port-v1.0.5"
-      },
-      "lastError": "2026-12-04T23:20:42Z"
+      }
     },
     "PastiiJay/klbf-lab": {
       "ok": false,
@@ -15024,24 +15075,23 @@
         "published": "2026-12-01T09:26:29Z",
         "url": "https://github.com/PastiiJay/klbf-lab/releases/tag/v26.12.1"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "ProsecutorMenhir/GTA6-GTAVI-PC-PORT-3e563c6b": {
-      "ok": false,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests",
-      "lastSuccess": "2026-12-04T07:23:27Z",
+      "ok": true,
+      "error": null,
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 1,
       "lastRelease": {
         "title": "Gta6-port",
         "published": "2026-12-01T10:12:41Z",
         "url": "https://github.com/ProsecutorMenhir/GTA6-GTAVI-PC-PORT-3e563c6b/releases/tag/Stable-port-v1.0.5"
-      },
-      "lastError": "2026-12-04T23:20:42Z"
+      }
     },
     "PlutonusDev/OpenEra": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 7,
       "lastRelease": {
         "title": "OpenEra 0.1.6",
@@ -15055,7 +15105,7 @@
       "lastSuccess": "2026-12-03T11:34:19Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "sindresorhus/awesome": {
       "ok": false,
@@ -15063,7 +15113,7 @@
       "lastSuccess": "2026-12-02T09:08:36Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "SparkPrincipal/GTA6-GTAVI-PC-PORT-cc2ce7e7": {
       "ok": false,
@@ -15075,7 +15125,7 @@
         "published": "2026-12-01T10:15:43Z",
         "url": "https://github.com/SparkPrincipal/GTA6-GTAVI-PC-PORT-cc2ce7e7/releases/tag/Stable-port-v1.0.5"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "Swiftpoagora/GTA6-GTAVI-PC-PORT-90e37848": {
       "ok": false,
@@ -15087,7 +15137,7 @@
         "published": "2026-12-01T10:13:30Z",
         "url": "https://github.com/Swiftpoagora/GTA6-GTAVI-PC-PORT-90e37848/releases/tag/Stable-port-v1.0.5"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "WangYuBo/gta6-game-guide": {
       "ok": false,
@@ -15095,7 +15145,7 @@
       "lastSuccess": "2026-12-01T11:16:10Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "warpGTAIV/VIctory-8GB": {
       "ok": false,
@@ -15103,7 +15153,7 @@
       "lastSuccess": "2026-12-01T11:16:10Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "wsapple/gta6-pc-port-tracker": {
       "ok": false,
@@ -15111,17 +15161,17 @@
       "lastSuccess": "2026-12-01T11:16:10Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "0xjohnnydev/VIctory-macOS-halfwave50": {
       "ok": false,
       "error": "HTTPError: HTTP Error 451: Unavailable For Legal Reasons",
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "AstralDaimyo/GTA6-GTAVI-PC-PORT-golden-works-30c3": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 1,
       "lastRelease": {
         "title": "Gta6-port. (build cf3904)",
@@ -15132,7 +15182,7 @@
     "Avalanchenyucurse/GTA6-GTAVI-Desktop-Port-c8781e23": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 1,
       "lastRelease": {
         "title": "GTA6 Stable PC Port",
@@ -15143,7 +15193,7 @@
     "Avalanchenyucurse/GTA6-GTAVI-Desktop-Port-01a8": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 1,
       "lastRelease": {
         "title": "GTA6 Desktop Port",
@@ -15154,7 +15204,7 @@
     "AstralDaimyo/GTA6-GTAVI-PC-PORT-prime-kit-dfd3": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 1,
       "lastRelease": {
         "title": "Gta6-port. (edition 0a85)",
@@ -15165,7 +15215,7 @@
     "Avalanchenyucurse/GTAVI-GTA6-Desktop-Port-2a65b661": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 1,
       "lastRelease": {
         "title": "GTA6 PC Port",
@@ -15176,7 +15226,7 @@
     "Avalanchenyucurse/GTAVI-GTA6-PC-Port-1756": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 1,
       "lastRelease": {
         "title": "GTA6-PC-Port",
@@ -15187,7 +15237,7 @@
     "Avalanchenyucurse/GTAVI-GTA6-PC-Port-55a0": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 1,
       "lastRelease": {
         "title": "GTA6-Port-Build",
@@ -15198,7 +15248,7 @@
     "BasGame1/gta6mod": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 2,
       "lastRelease": {
         "title": "v2.0.0",
@@ -15209,7 +15259,7 @@
     "BladesmanView/GTAVI-GTA6-Desktop-Port-f61fc79b": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 1,
       "lastRelease": {
         "title": "GTA6-PC-Port",
@@ -15220,7 +15270,7 @@
     "BladesmanView/GTAVI-GTA6-PC-Port-b37f55fc": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 1,
       "lastRelease": {
         "title": "GTA6-Port",
@@ -15231,7 +15281,7 @@
     "BladesmanView/GTAVI-GTA6-Desktop-PC-Port-640786": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 1,
       "lastRelease": {
         "title": "GTA6-Port",
@@ -15242,7 +15292,7 @@
     "BladesmanView/GTAVI-GTA6-Desktop-Port-5618a5df": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 1,
       "lastRelease": {
         "title": "GTA6-PC-Port",
@@ -15253,7 +15303,7 @@
     "Coralflachateau/GTA6-GTAVI-PC-PORT-quantum-kit-867c": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 1,
       "lastRelease": {
         "title": "Gta6-port. (edition dfda)",
@@ -15264,7 +15314,7 @@
     "Coralflachateau/GTA6-GTAVI-PC-PORT-velvet-stack-e8d3": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 1,
       "lastRelease": {
         "title": "Gta6-port. (edition 50aa)",
@@ -15275,7 +15325,7 @@
     "covescorpionlink/GTAVI-GTA6-Desktop-Port-0d91": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 1,
       "lastRelease": {
         "title": "GTA6-PC-Port",
@@ -15286,7 +15336,7 @@
     "covescorpionlink/GTAVI-GTA6-PC-Port-1c61": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 1,
       "lastRelease": {
         "title": "GTA6 Stable PC Port",
@@ -15297,7 +15347,7 @@
     "covescorpionlink/GTAVI-GTA6-PC-Port-f230": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 1,
       "lastRelease": {
         "title": "GTA6 Port",
@@ -15308,7 +15358,7 @@
     "covescorpionlink/GTAVI-GTA6-PC-Port-8a0ea844": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 1,
       "lastRelease": {
         "title": "GTA6-Port-Release",
@@ -15319,7 +15369,7 @@
     "covescorpionlink/GTAVI-GTA6-PC-Port-f1ba": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 1,
       "lastRelease": {
         "title": "GTA6-PC-Port",
@@ -15330,7 +15380,7 @@
     "BladesmanView/GTAVI-GTA6-Desktop-Port-492ba9": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 1,
       "lastRelease": {
         "title": "GTA6-PC-Port-Build",
@@ -15344,12 +15394,12 @@
       "lastSuccess": "2026-12-03T11:34:19Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "fallingstars78/projectgtac": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
@@ -15359,12 +15409,12 @@
       "lastSuccess": "2026-12-01T20:14:05Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "FinancialTower/GTA6-GTAVI-PC-PORT-arctic-nest-e3e4": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 1,
       "lastRelease": {
         "title": "Gta6-port. (edition aaf8)",
@@ -15375,7 +15425,7 @@
     "FinancialTower/GTA6-GTAVI-PC-PORT-pulse-nest-66bb": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 1,
       "lastRelease": {
         "title": "Gta6-port. (edition 4d9d)",
@@ -15386,7 +15436,7 @@
     "FireRouteBang/GTAVI-GTA6-PC-Desktop-Port-04fa": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 1,
       "lastRelease": {
         "title": "GTA6-Desktop-Port",
@@ -15397,7 +15447,7 @@
     "FireRouteBang/GTAVI-GTA6-PC-Desktop-Port-2d91": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 1,
       "lastRelease": {
         "title": "GTA6 PC Port",
@@ -15408,7 +15458,7 @@
     "FireRouteBang/GTAVI-GTA6-PC-Desktop-Port-0257eb97": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 1,
       "lastRelease": {
         "title": "GTA6 Port — Stable",
@@ -15419,7 +15469,7 @@
     "FireRouteBang/GTAVI-GTA6-PC-Port-167f94": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 1,
       "lastRelease": {
         "title": "Gta6 PC Port",
@@ -15430,7 +15480,7 @@
     "FireRouteBang/GTAVI-PC-Port-GTA6-e6073def": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 1,
       "lastRelease": {
         "title": "GTA6-Port-Build",
@@ -15441,7 +15491,7 @@
     "Giantnyatrail/GTA6-GTAVI-PC-PORT-prime-tools-2b32": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 1,
       "lastRelease": {
         "title": "Gta6-port. (edition e00e)",
@@ -15452,7 +15502,7 @@
     "Giantnyatrail/GTA6-GTAVI-PC-PORT-quantum-spark-109e": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 1,
       "lastRelease": {
         "title": "Gta6-port. (edition 8b72)",
@@ -15466,7 +15516,7 @@
       "lastSuccess": "2026-12-04T07:23:27Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "GTA-6-Port-for-PC-100-FPS/.github": {
       "ok": false,
@@ -15474,7 +15524,7 @@
       "lastSuccess": "2026-12-04T07:23:27Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "GTA-6-Port-For-PC/.github": {
       "ok": false,
@@ -15482,7 +15532,7 @@
       "lastSuccess": "2026-12-04T07:23:27Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "GTA-6-Port-For-PC/GTA-6-Port-For-PC": {
       "ok": false,
@@ -15490,7 +15540,7 @@
       "lastSuccess": "2026-12-04T07:23:27Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "GTA-VI-Port-for-PC/.github": {
       "ok": false,
@@ -15498,7 +15548,7 @@
       "lastSuccess": "2026-12-04T07:23:27Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "GTA-VI-Port-for-PC/GTA-6-Port-For-PC": {
       "ok": false,
@@ -15506,7 +15556,7 @@
       "lastSuccess": "2026-12-04T07:23:27Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "GTA6-Downloading/.github": {
       "ok": false,
@@ -15514,7 +15564,7 @@
       "lastSuccess": "2026-12-02T09:08:36Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "GTA6-Downloader-PC/.github": {
       "ok": false,
@@ -15522,13 +15572,13 @@
       "lastSuccess": "2026-12-02T09:08:36Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "heryandp/leonida-id-public": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
-      "entries": 4,
+      "lastSuccess": "2026-12-05T04:33:37Z",
+      "entries": 5,
       "lastRelease": {
         "title": "LeonidaID v0.2.2 — Standalone Editions (ID / JV / SU / MIN / BTW)",
         "published": "2026-12-04T07:33:32Z",
@@ -15538,7 +15588,7 @@
     "IHLAMUR123/gta-vi-niko": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 1,
       "lastRelease": {
         "title": "v1.0.0",
@@ -15549,19 +15599,19 @@
     "imakramjonov/GTA6_repack_PC_version": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "kc01-8/VIctoryNVIDIALINUX": {
       "ok": false,
       "error": "HTTPError: HTTP Error 451: Unavailable For Legal Reasons",
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "Loudinmemorialize/GTA6-GTAVI-PC-PORT-pixel-yard-4a9e": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 1,
       "lastRelease": {
         "title": "Gta6-port. (build 75e5e5)",
@@ -15572,7 +15622,7 @@
     "Loudinmemorialize/GTA6-GTAVI-PC-PORT-signal-studio-6713": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 1,
       "lastRelease": {
         "title": "Gta6-port. (variant EFC3)",
@@ -15583,7 +15633,7 @@
     "MetalSocialPurge/GTA6-GTAVI-PC-PORT-pulse-desk-22dd": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 1,
       "lastRelease": {
         "title": "Gta6-port. (edition e959)",
@@ -15594,14 +15644,14 @@
     "mthblnnn/KovaGTA6": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "OperativeCanopy/GTA6-GTAVI-Desktop-Port-94ef": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 1,
       "lastRelease": {
         "title": "GTA6-PC-Port-Release",
@@ -15612,7 +15662,7 @@
     "OperativeCanopy/GTAVI-GTA6-Desktop-Port-c39a": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 1,
       "lastRelease": {
         "title": "GTA6-PC-Port",
@@ -15623,7 +15673,7 @@
     "OperativeCanopy/GTAVI-GTA6-PC-Desktop-Port-e3ea": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 1,
       "lastRelease": {
         "title": "GTA6-Port-Stable",
@@ -15634,7 +15684,7 @@
     "OperativeCanopy/GTAVI-GTA6-PC-Port-664a1be4": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 1,
       "lastRelease": {
         "title": "GTA6-Desktop-Port",
@@ -15645,7 +15695,7 @@
     "OperativeCanopy/GTAVI-GTA6-PC-Port-89c33a": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 1,
       "lastRelease": {
         "title": "GTA6-PC-Port",
@@ -15654,52 +15704,48 @@
       }
     },
     "ProsecutorMenhir/GTAVI-GTA6-Desktop-Port-e3e8": {
-      "ok": false,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests",
-      "lastSuccess": "2026-12-03T11:34:19Z",
+      "ok": true,
+      "error": null,
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 1,
       "lastRelease": {
         "title": "GTA6-PC-Port",
         "published": "2026-12-01T12:01:45Z",
         "url": "https://github.com/ProsecutorMenhir/GTAVI-GTA6-Desktop-Port-e3e8/releases/tag/Stable-port-v1.0.5"
-      },
-      "lastError": "2026-12-04T23:20:42Z"
+      }
     },
     "ProsecutorMenhir/GTAVI-GTA6-PC-Port-fc2027ba": {
-      "ok": false,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests",
-      "lastSuccess": "2026-12-03T11:34:19Z",
+      "ok": true,
+      "error": null,
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 1,
       "lastRelease": {
         "title": "GTA6-PC-Port-Edition",
         "published": "2026-12-01T12:05:30Z",
         "url": "https://github.com/ProsecutorMenhir/GTAVI-GTA6-PC-Port-fc2027ba/releases/tag/Stable-port-v1.0.5"
-      },
-      "lastError": "2026-12-04T23:20:42Z"
+      }
     },
     "ProsecutorMenhir/GTAVI-GTA6-PC-Port-7b7a": {
-      "ok": false,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests",
-      "lastSuccess": "2026-12-03T11:34:19Z",
+      "ok": true,
+      "error": null,
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 1,
       "lastRelease": {
         "title": "GTA6 PC Port Build",
         "published": "2026-12-01T12:03:35Z",
         "url": "https://github.com/ProsecutorMenhir/GTAVI-GTA6-PC-Port-7b7a/releases/tag/Stable-port-v1.0.5"
-      },
-      "lastError": "2026-12-04T23:20:42Z"
+      }
     },
     "ProsecutorMenhir/GTAVI-GTA6-PC-Port-7add50": {
-      "ok": false,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests",
-      "lastSuccess": "2026-12-03T11:34:19Z",
+      "ok": true,
+      "error": null,
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 1,
       "lastRelease": {
         "title": "GTA6-PC-Port-Release",
         "published": "2026-12-01T12:00:07Z",
         "url": "https://github.com/ProsecutorMenhir/GTAVI-GTA6-PC-Port-7add50/releases/tag/Stable-port-v1.0.5"
-      },
-      "lastError": "2026-12-04T23:20:42Z"
+      }
     },
     "radiuscrocmatch/GTA6-GTAVI-PC-PORT-lunar-craft-cfad": {
       "ok": false,
@@ -15711,7 +15757,7 @@
         "published": "2026-12-01T15:01:53Z",
         "url": "https://github.com/radiuscrocmatch/GTA6-GTAVI-PC-PORT-lunar-craft-cfad/releases/tag/Stable-port-v1.0.5"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "radiuscrocmatch/GTA6-GTAVI-PC-PORT-clear-desk-e913": {
       "ok": false,
@@ -15723,7 +15769,7 @@
         "published": "2026-12-01T14:02:28Z",
         "url": "https://github.com/radiuscrocmatch/GTA6-GTAVI-PC-PORT-clear-desk-e913/releases/tag/Stable-port-v1.0.5"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "Scarletdrabond/GTA6-GTAVI-PC-PORT-pixel-spark-eaee": {
       "ok": false,
@@ -15735,7 +15781,7 @@
         "published": "2026-12-01T14:03:45Z",
         "url": "https://github.com/Scarletdrabond/GTA6-GTAVI-PC-PORT-pixel-spark-eaee/releases/tag/Stable-port-v1.0.5"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "Scarletdrabond/GTA6-GTAVI-PC-PORT-cobalt-compass-689f": {
       "ok": false,
@@ -15747,7 +15793,7 @@
         "published": "2026-12-01T15:03:09Z",
         "url": "https://github.com/Scarletdrabond/GTA6-GTAVI-PC-PORT-cobalt-compass-689f/releases/tag/Stable-port-v1.0.5"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "Shatterfaannihilate/GTA6-GTAVI-PC-PORT-delta-nest-5223": {
       "ok": false,
@@ -15759,7 +15805,7 @@
         "published": "2026-12-01T14:08:45Z",
         "url": "https://github.com/Shatterfaannihilate/GTA6-GTAVI-PC-PORT-delta-nest-5223/releases/tag/Stable-port-v1.0.5"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "Shatterfaannihilate/GTA6-GTAVI-PC-PORT-lunar-nest-72b6": {
       "ok": false,
@@ -15771,7 +15817,7 @@
         "published": "2026-12-01T15:08:06Z",
         "url": "https://github.com/Shatterfaannihilate/GTA6-GTAVI-PC-PORT-lunar-nest-72b6/releases/tag/Stable-port-v1.0.5"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "SparkPrincipal/GTAVI-GTA6-PC-Port-e5f5af69": {
       "ok": false,
@@ -15783,7 +15829,7 @@
         "published": "2026-12-01T12:52:37Z",
         "url": "https://github.com/SparkPrincipal/GTAVI-GTA6-PC-Port-e5f5af69/releases/tag/Stable-port-v1.0.5"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "SparkPrincipal/GTAVI-GTA6-PC-Port-c62e": {
       "ok": false,
@@ -15795,7 +15841,7 @@
         "published": "2026-12-01T12:53:48Z",
         "url": "https://github.com/SparkPrincipal/GTAVI-GTA6-PC-Port-c62e/releases/tag/Stable-port-v1.0.5"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "SparkPrincipal/GTAVI-GTA6-PC-Desktop-Port-7546c4": {
       "ok": false,
@@ -15807,32 +15853,32 @@
         "published": "2026-12-01T12:55:32Z",
         "url": "https://github.com/SparkPrincipal/GTAVI-GTA6-PC-Desktop-Port-7546c4/releases/tag/Stable-port-v1.0.5"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "SwaryOne/gta6-rx7600-optimization": {
       "ok": false,
       "error": "HTTPError: HTTP Error 429: Too Many Requests",
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "TabooGrenadier/GTA6-GTAVI-PC-PORT-cobalt-engine-bba4": {
       "ok": false,
       "error": "HTTPError: HTTP Error 429: Too Many Requests",
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "TabooGrenadier/GTA6-GTAVI-PC-PORT-orbit-spark-adb6": {
       "ok": false,
       "error": "HTTPError: HTTP Error 429: Too Many Requests",
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "Taboonyoexpose60/GTA6-GTAVI-PC-PORT-noble-flow-9301": {
       "ok": false,
       "error": "HTTPError: HTTP Error 429: Too Many Requests",
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "Taboonyoexpose60/GTA6-GTAVI-PC-PORT-swift-lab-f915": {
       "ok": false,
       "error": "HTTPError: HTTP Error 429: Too Many Requests",
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "srmooon/sixmoon": {
       "ok": false,
@@ -15844,7 +15890,7 @@
         "published": "2026-12-01T11:29:02Z",
         "url": "https://github.com/srmooon/sixmoon/releases/tag/v1.1.5"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "StarkillerVv/GTA6-PC-Tutorial": {
       "ok": false,
@@ -15852,52 +15898,52 @@
       "lastSuccess": "2026-12-01T20:14:05Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "TradesmanPleat/GTA6-GTAVI-PC-PORT-crimson-core-87ca": {
       "ok": false,
       "error": "HTTPError: HTTP Error 429: Too Many Requests",
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "Trackfitzfunicular/GTA-VI-Victory-Nvidia-AMD-Recompile": {
       "ok": false,
       "error": "HTTPError: HTTP Error 429: Too Many Requests",
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "TradesmanPleat/GTA6-GTAVI-PC-PORT-crimson-works-6c99": {
       "ok": false,
       "error": "HTTPError: HTTP Error 429: Too Many Requests",
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "Trainer-For-GTA-VI-Port/.github": {
       "ok": false,
       "error": "HTTPError: HTTP Error 429: Too Many Requests",
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "Trainer-For-GTA-VI-Port/GTA-6-Trainer": {
       "ok": false,
       "error": "HTTPError: HTTP Error 429: Too Many Requests",
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "vktory6/VKtory": {
       "ok": false,
       "error": "HTTPError: HTTP Error 429: Too Many Requests",
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "XandyGomes/Guia.GTA.VI": {
       "ok": false,
       "error": "HTTPError: HTTP Error 429: Too Many Requests",
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "Zetsukae/Northstar": {
       "ok": false,
       "error": "HTTPError: HTTP Error 429: Too Many Requests",
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "ArcherEsteem/GTA6-Vice-City-PC-Port": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
@@ -15907,26 +15953,26 @@
       "lastSuccess": "2026-12-03T06:34:09Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "bogusz58/mandy": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "Centiwithincrucible/GTA6-PC-Port-Research": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "ByBogdy/victory-bogdy": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 10,
       "lastRelease": {
         "title": "VIctory Bogdy v0.2.0-beta.21 — experimental runtime",
@@ -15937,14 +15983,14 @@
     "ColorsGateThrive/GTA6-Vice-City-Windows-Project": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "composerdemon-design/HITMAN-V7": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 3,
       "lastRelease": {
         "title": "HITMAN-V7.1.1",
@@ -15958,19 +16004,19 @@
       "lastSuccess": "2026-12-04T07:23:27Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "explitsy-arch/Victory-Explitsy": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "EternaPeptix/ink": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 10,
       "lastRelease": {
         "title": "native-first-final",
@@ -15984,7 +16030,7 @@
       "lastSuccess": "2026-12-04T07:23:27Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "gta6-low-end-pc-config/.github": {
       "ok": false,
@@ -15992,7 +16038,7 @@
       "lastSuccess": "2026-12-04T07:23:27Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "gta6-pc-requirements-check/.github": {
       "ok": false,
@@ -16000,7 +16046,7 @@
       "lastSuccess": "2026-12-04T07:23:27Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "gta6-trainer-pc/.github": {
       "ok": false,
@@ -16008,7 +16054,7 @@
       "lastSuccess": "2026-12-04T07:23:27Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "gta6-save-editor-pc/.github": {
       "ok": false,
@@ -16016,7 +16062,7 @@
       "lastSuccess": "2026-12-04T07:23:27Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "gta6-windows-pc-download/.github": {
       "ok": false,
@@ -16024,12 +16070,12 @@
       "lastSuccess": "2026-12-04T07:23:27Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "hhhhi804yh7-blip/scarlett-cleanroom-lab": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 2,
       "lastRelease": {
         "title": "v0.2.0 - GTA VI / RAGE 9 Clean-Room UI, Preflight Doctor & Formal English Docs",
@@ -16040,21 +16086,21 @@
     "jpgTau/Pir8-GTAVI": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "Lesloo/longroad": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "luannzin/port-gellhorn": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 2,
       "lastRelease": {
         "title": "Port Gellhorn launcher v0.1.1",
@@ -16065,66 +16111,66 @@
     "NexusSAI/S3-VIctoryF": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "N21-Dev/gta6-pc-cn": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "npolosi/GTA6-Win-Edition": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "Tetn5/GTA6-Arabic": {
       "ok": false,
       "error": "HTTPError: HTTP Error 429: Too Many Requests",
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "TheAnongineer/rage9re": {
       "ok": false,
       "error": "HTTPError: HTTP Error 429: Too Many Requests",
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "V0idLxb/Grand-Theft-Auto-VI-PC-Port": {
       "ok": false,
       "error": "HTTPError: HTTP Error 429: Too Many Requests",
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "V0idLxb/Grand-Theft-Auto-VI-6-PC-Port": {
       "ok": false,
       "error": "HTTPError: HTTP Error 429: Too Many Requests",
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "AaronTheCarter/gta6-webport": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "0Arbor0/Arbor-mix": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 2,
       "lastRelease": {
         "title": "Arbor-mix v1.0.1 (NVIDIA only)",
-        "published": "2026-12-02T18:18:34Z",
+        "published": "2026-12-05T03:44:17Z",
         "url": "https://github.com/0Arbor0/Arbor-mix/releases/tag/v1.0.1"
       }
     },
     "ArenaEnvoyOvercome/arctic-aspen-works": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 1,
       "lastRelease": {
         "title": "GTA6-PC. (build 450b52)",
@@ -16135,7 +16181,7 @@
     "BetaSorcerer/prime-river-hub": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 1,
       "lastRelease": {
         "title": "GTA6-PC. (edition 8317)",
@@ -16146,7 +16192,7 @@
     "BoulevardDriver/coral-meadow": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 1,
       "lastRelease": {
         "title": "GTA6-PC. (edition 7e06)",
@@ -16157,7 +16203,7 @@
     "ChannelHelmsmanStrut/clear-aspen": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 1,
       "lastRelease": {
         "title": "GTA6-PC. (edition 962b)",
@@ -16168,7 +16214,7 @@
     "DecaChemistBarrier/ivory-studio-space": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 1,
       "lastRelease": {
         "title": "GTA6-PC. (edition 1acf)",
@@ -16179,7 +16225,7 @@
     "Deya012/VIvid": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 2,
       "lastRelease": {
         "title": "README images, 30 November 2026",
@@ -16190,7 +16236,7 @@
     "Dream-slept/VIctory-Launcher": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 1,
       "lastRelease": {
         "title": "VIctory 启动器 6.6.6",
@@ -16201,7 +16247,7 @@
     "Forestglismelter/cobalt-canyon-hub": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 1,
       "lastRelease": {
         "title": "GTA6-PC. (build ccc9f0)",
@@ -16212,7 +16258,7 @@
     "fxceless/blackbebec": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
@@ -16226,7 +16272,7 @@
         "published": "2026-12-03T09:34:16Z",
         "url": "https://github.com/Gatezenawning/GTA-6-PC-Port/releases/tag/latest"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "GTA-VI-Download/.github": {
       "ok": false,
@@ -16234,19 +16280,19 @@
       "lastSuccess": "2026-12-03T06:34:09Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "hickedtry/gta6-pc-prediction": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "Holeshisecret/calm-signal-core": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 1,
       "lastRelease": {
         "title": "GTA6-PC. (edition 36c1)",
@@ -16257,7 +16303,7 @@
     "JadeHemomancer/ivory-beacon": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 1,
       "lastRelease": {
         "title": "GTA6-PC. (edition 3388)",
@@ -16268,21 +16314,21 @@
     "kc01-8/LINUX-NVIDIA-VI": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "KubrickSuka/gta6-ports-monitor": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "kleZ799/clipmint": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 10,
       "lastRelease": {
         "title": "ClipMint v1.34.1",
@@ -16293,7 +16339,7 @@
     "MixWainwrightRuffle/pearl-harbor-kit": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 1,
       "lastRelease": {
         "title": "GTA6-PC. (variant 0B85)",
@@ -16304,14 +16350,14 @@
     "NepTun127-create/Potato-PC-GTA6": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "Noamb15/gta6-victory-to-mandy": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 1,
       "lastRelease": {
         "title": "v1.0.0: Victory ⇄ Mandy, both ways",
@@ -16322,7 +16368,7 @@
     "Outsideraboutique/pearl-stone-base": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 1,
       "lastRelease": {
         "title": "GTA6-PC. (build 4e3bff)",
@@ -16336,72 +16382,72 @@
       "lastSuccess": "2026-12-03T11:34:19Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "RoninJournal/GTA6": {
       "ok": false,
       "error": "HTTPError: HTTP Error 429: Too Many Requests",
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "SalihKocaturk/chiaki-ng-60fps": {
       "ok": false,
       "error": "HTTPError: HTTP Error 429: Too Many Requests",
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "RockGullPinpoint/rapid-valley-nest": {
       "ok": false,
       "error": "HTTPError: HTTP Error 429: Too Many Requests",
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "Skrills68/Valhalla-xmem": {
       "ok": false,
       "error": "HTTPError: HTTP Error 429: Too Many Requests",
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "spwebfamily-crypto/IVlime-1.0": {
       "ok": false,
       "error": "HTTPError: HTTP Error 429: Too Many Requests",
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "Spiritplucherish/GTA-6": {
       "ok": false,
       "error": "HTTPError: HTTP Error 429: Too Many Requests",
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "townpathdetect/GTA6-Windows-Port-Project": {
       "ok": false,
       "error": "HTTPError: HTTP Error 429: Too Many Requests",
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "VGLALALA/ReVictory-RDNA3": {
       "ok": false,
       "error": "HTTPError: HTTP Error 429: Too Many Requests",
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "ViceContract62/GTA6-PC": {
       "ok": false,
       "error": "HTTPError: HTTP Error 429: Too Many Requests",
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "TunnelBreath/GTA6-Vice-City-Windows-Research": {
       "ok": false,
       "error": "HTTPError: HTTP Error 429: Too Many Requests",
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "Xayia/VIctory-xmem-cadyx": {
       "ok": false,
       "error": "HTTPError: HTTP Error 429: Too Many Requests",
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "WarmMilkCodes/five-star-recomp": {
       "ok": false,
       "error": "HTTPError: HTTP Error 429: Too Many Requests",
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "ahmedsamyegy200-stack/tarjuman-app": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 9,
       "lastRelease": {
         "title": "ترجمان 0.9.9",
@@ -16412,7 +16458,7 @@
     "arshadismyname29-ctrl/CaptureLive": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 2,
       "lastRelease": {
         "title": "CaptureLive v1.1: lower, steadier delay",
@@ -16423,14 +16469,14 @@
     "dazacode/gta6-mods-catalog": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "kaazyxx/projet-yasmani": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
@@ -16444,12 +16490,12 @@
         "published": "2026-12-03T08:32:54Z",
         "url": "https://github.com/minotaurexecutordeem/GTA6-KytyPS5-GTA-VI/releases/tag/GTA6"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "adoucoding/awesome-gta6-resources": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
@@ -16463,7 +16509,7 @@
         "published": "2026-12-04T01:22:51Z",
         "url": "https://github.com/anizz123/Launcher-AnizZ/releases/tag/v1.6.0"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "ArmorerFilter/GTA6": {
       "ok": false,
@@ -16471,12 +16517,12 @@
       "lastSuccess": "2026-12-04T07:23:27Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "AvocadroBro/gta6-discord-presence": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
@@ -16490,19 +16536,19 @@
         "published": "2026-12-03T23:53:36Z",
         "url": "https://github.com/CaptainSieve/Medusa-Gta-VI-PC-Port/releases/tag/Medusa"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "djesseazy/VIctory-INTEL": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "EternaPeptix/ink-box": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 10,
       "lastRelease": {
         "title": "native-first-final",
@@ -16513,14 +16559,14 @@
     "froz3ncore/gta6-xbox-to-pc-save-migration": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "freecrow2013-rgb/victory_NVDA": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 1,
       "lastRelease": {
         "title": "victory-nvidia 30.11.2026",
@@ -16531,7 +16577,7 @@
     "GeoKuz/victory-amd-xen": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 3,
       "lastRelease": {
         "title": "v1.0.2 — порты памяти из Darner",
@@ -16542,7 +16588,7 @@
     "Gabaniasty/sidesave": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 10,
       "lastRelease": {
         "title": "GTA 6 Unlocks 0.2.9",
@@ -16560,7 +16606,7 @@
         "published": "2026-12-04T05:19:51Z",
         "url": "https://github.com/grottoroutetie65/GTA-6-KytyPS5-GTA6-GTAVI/releases/tag/v2.0.1"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "GTA-VI-Port-Download/.github": {
       "ok": false,
@@ -16568,12 +16614,12 @@
       "lastSuccess": "2026-12-04T07:23:27Z",
       "entries": 0,
       "lastRelease": null,
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "HmzMoha/VIctory-Nvidia-Fire": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 2,
       "lastRelease": {
         "title": "VIctory Fire 1.1",
@@ -16584,7 +16630,7 @@
     "Kiloutre/kilo-nvidia": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 1,
       "lastRelease": {
         "title": "landing11",
@@ -16595,21 +16641,21 @@
     "krishnasharma2212/stream-clip-machine": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "letilav0/VISE": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "linkoovosh/LinkoArts-build": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 10,
       "lastRelease": {
         "title": "LinkoArts build 0.21 (test)",
@@ -16627,49 +16673,55 @@
         "published": "2026-12-04T07:13:27Z",
         "url": "https://github.com/Magnificenceoinotice/gta-6-pc-port/releases/tag/latest"
       },
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "ozsofts/gta6-cheats-reference": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "ProtectorProvide71/gta-6-pc-port": {
-      "ok": false,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests",
-      "lastError": "2026-12-04T23:20:42Z"
+      "ok": true,
+      "error": null,
+      "lastSuccess": "2026-12-05T04:33:37Z",
+      "entries": 1,
+      "lastRelease": {
+        "title": "Installer-x64-v1.2.9",
+        "published": "2026-12-05T03:56:12Z",
+        "url": "https://github.com/ProtectorProvide71/gta-6-pc-port/releases/tag/latest"
+      }
     },
     "re-obscura/wine-city": {
       "ok": false,
       "error": "HTTPError: HTTP Error 429: Too Many Requests",
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "remembering7896/ReVIctory-ZH": {
       "ok": false,
       "error": "HTTPError: HTTP Error 429: Too Many Requests",
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "reversed-coffee/xcompat": {
       "ok": false,
       "error": "HTTPError: HTTP Error 429: Too Many Requests",
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "SailmakerSave/portwatch-vi-toolkit": {
       "ok": false,
       "error": "HTTPError: HTTP Error 429: Too Many Requests",
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "SalihKocaturk/framelace": {
       "ok": false,
       "error": "HTTPError: HTTP Error 429: Too Many Requests",
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "bizkut/gta6-ps5-save-100pct": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 2,
       "lastRelease": {
         "title": "v2.0.0 — standalone (firmware-independent install path)",
@@ -16680,14 +16732,14 @@
     "Centiwithincrucible/GTA6-Vice-City-PC-Port": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "ChuangHoward902/gta6-fov-wheel": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 1,
       "lastRelease": {
         "title": "v1.0",
@@ -16698,21 +16750,21 @@
     "ColorsGateThrive/GTA6-PC-Port-Research": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "cyanartisanhole/GTA6-Windows-Port-Research": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "darner-recomp/darner": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 1,
       "lastRelease": {
         "title": "Darner v2026.12.03.02",
@@ -16723,21 +16775,21 @@
     "exascholarstrike/GTA6-Vice-City-Windows-Project": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "FloodJourneyman/GTA6-PC-Port-Project": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "GenryTheFox0/Project-IV": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 2,
       "lastRelease": {
         "title": "Project IV 0.1.0-preview.4",
@@ -16748,61 +16800,61 @@
     "GreenMaharajaCount/GTA6-Vice-City-Port-Research": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "GTA-Vl-Port-PC/.github": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "hyperkomododevastate/GTA6-Windows-PC-Port": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "NeutronDustPillage/GTA6-Leonida-PC-Research": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "RadianAnbuCompact79/GTA-6-KytyPS5-GTA6": {
       "ok": false,
       "error": "HTTPError: HTTP Error 429: Too Many Requests",
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "thedarkcr0w/Xmouse": {
       "ok": false,
       "error": "HTTPError: HTTP Error 429: Too Many Requests",
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "Vicityy/Vicity-Gta6-port": {
       "ok": false,
       "error": "HTTPError: HTTP Error 429: Too Many Requests",
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     },
     "bymsec/victory-rx580": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 10,
       "lastRelease": {
-        "title": "Old Wolf v0.3.0",
-        "published": "2026-12-04T23:07:49Z",
-        "url": "https://github.com/bymsec/victory-rx580/releases/tag/v0.3.0"
+        "title": "Old Wolf v0.3.1",
+        "published": "2026-12-05T03:02:35Z",
+        "url": "https://github.com/bymsec/victory-rx580/releases/tag/v0.3.1"
       }
     },
     "MatyEjsr/xcl-ultimate": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 4,
       "lastRelease": {
         "title": "XCL Ultimate v0.1.0-ultimate.4 (Portable Windows x64, hardware auto-scaling)",
@@ -16813,14 +16865,14 @@
     "Need4goons/InVIctus": {
       "ok": true,
       "error": null,
-      "lastSuccess": "2026-12-04T23:20:42Z",
+      "lastSuccess": "2026-12-05T04:33:37Z",
       "entries": 0,
       "lastRelease": null
     },
     "SylveonaMx/VIctory-xmem-custom-radio": {
       "ok": false,
       "error": "HTTPError: HTTP Error 429: Too Many Requests",
-      "lastError": "2026-12-04T23:20:42Z"
+      "lastError": "2026-12-05T04:33:37Z"
     }
   }
 }

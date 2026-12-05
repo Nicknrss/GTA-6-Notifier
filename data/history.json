@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-12-04T23:20:42Z",
+  "lastUpdated": "2026-12-05T04:33:37Z",
   "events": [
     {
       "category": "githubRelease",
@@ -5797,6 +5797,100 @@
       "message": "Último registro (VIctory-xmem): 78.2% → 78.1%",
       "url": "https://portwatch-vi.xyz/",
       "externalId": "latest-portwatch-lab:78.2:78.1:VIctory-xmem",
+      "notify": true
+    },
+    {
+      "id": "be3328929016c3d8d6e55a26",
+      "timestamp": "2026-12-05T03:02:35Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: bymsec/victory-rx580",
+      "message": "Old Wolf v0.3.1 — bymsec/victory-rx580",
+      "url": "https://github.com/bymsec/victory-rx580/releases/tag/v0.3.1",
+      "externalId": "tag:github.com,2008:Repository/1474849349/v0.3.1",
+      "notify": true,
+      "detectedAt": "2026-12-05T04:33:37Z"
+    },
+    {
+      "id": "fa2f62474559a4bb7faabe2c",
+      "timestamp": "2026-12-05T03:58:12Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: deuxdoom/FrameDoubler",
+      "message": "FrameDoubler v3.1.6 — deuxdoom/FrameDoubler",
+      "url": "https://github.com/deuxdoom/FrameDoubler/releases/tag/v3.1.6",
+      "externalId": "tag:github.com,2008:Repository/1456187989/v3.1.6",
+      "notify": true,
+      "detectedAt": "2026-12-05T04:33:37Z"
+    },
+    {
+      "id": "9ca7acfa862e5bda5bec3240",
+      "timestamp": "2026-12-05T01:26:13Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: heryandp/leonida-id-public",
+      "message": "LeonidaID Splash & Loading Screen Assets v1 (+62 Edition) — heryandp/leonida-id-public",
+      "url": "https://github.com/heryandp/leonida-id-public/releases/tag/splash-assets-v1",
+      "externalId": "tag:github.com,2008:Repository/1479415867/splash-assets-v1",
+      "notify": true,
+      "detectedAt": "2026-12-05T04:33:37Z"
+    },
+    {
+      "id": "f05443ad9b988ade51d3fd25",
+      "timestamp": "2026-12-05T00:16:18Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: isaac-btw/AmericasLauncher",
+      "message": "Americas Launcher v2.2.8 — isaac-btw/AmericasLauncher",
+      "url": "https://github.com/isaac-btw/AmericasLauncher/releases/tag/v2.2.8",
+      "externalId": "tag:github.com,2008:Repository/1471654666/v2.2.8",
+      "notify": true,
+      "detectedAt": "2026-12-05T04:33:37Z"
+    },
+    {
+      "id": "41f03327f8fe0b8b1cc96061",
+      "timestamp": "2026-12-04T23:56:10Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: isaac-btw/AmericasLauncher",
+      "message": "Americas Launcher v2.2.7 — isaac-btw/AmericasLauncher",
+      "url": "https://github.com/isaac-btw/AmericasLauncher/releases/tag/v2.2.7",
+      "externalId": "tag:github.com,2008:Repository/1471654666/v2.2.7",
+      "notify": true,
+      "detectedAt": "2026-12-05T04:33:37Z"
+    },
+    {
+      "id": "cc16b3d494f327b219a1822e",
+      "timestamp": "2026-12-05T01:11:55Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: NeonTideVI/neon-tide",
+      "message": "Neon Tide 0.6.25 — NeonTideVI/neon-tide",
+      "url": "https://github.com/NeonTideVI/neon-tide/releases/tag/v0.6.25",
+      "externalId": "tag:github.com,2008:Repository/1475902752/v0.6.25",
+      "notify": true,
+      "detectedAt": "2026-12-05T04:33:37Z"
+    },
+    {
+      "id": "07008e7953bf77ad3bdb49ca",
+      "timestamp": "2026-12-05T04:33:37Z",
+      "source": "portwatch",
+      "category": "portRanking",
+      "title": "Atualização do ranking PortWatch VI",
+      "message": "VIctory-xmem: 78.1% → 78.3%\nDarner: 75.2% → 75.5%\nReVIctory: 73.8% → 75.0%\nEntrou no ranking: Arbor-mix (72.4%)\nmandy: posição 4 → 5\nvictory-bogdy: 67.9% → 69.5%\nEikkapine's AMD Victory Build: posição 5 → 7\nMiniVI: 66.0% → 65.3%\nMiniVI: posição 7 → 8\nlongroad: 65.3% → 65.1%\nlongroad: posição 8 → 9\nfoxhound: 64.8% → 64.9%\nfoxhound: posição 9 → 10\nsixmoon: posição 10 → 11\nLeila: 63.4% → 63.6%\nLeila: posição 11 → 12\nkuma: 63.0% → 62.8%\nkuma: posição 12 → 13\nvesper: posição 13 → 14\nHITMAN-V7: 60.5% → 60.3%\nVIctory-LITE: 60.8% → 60.3%\nVIctory-LITE: posição 14 → 16\nWhiplash-NVIDIA: 60.3% → 60.2%\nWhiplash-NVIDIA: posição 16 → 17\nSlaktarnVI: 59.6% → 60.2%\nSlaktarnVI: posição 17 → 18\nNVIctory: posição 18 → 19\nWhiplash-AMD: 49.7% → 49.9%\nWhiplash-AMD: posição 19 → 20",
+      "url": "https://portwatch-vi.xyz/",
+      "externalId": "899cb6df1d4ef177f9e4dcc55fb0e2654effadc03709f4ae81f1ce39d0addcbf",
+      "notify": true
+    },
+    {
+      "id": "10fa93ceed76a9d1e56cc05f",
+      "timestamp": "2026-12-05T04:33:37Z",
+      "source": "portwatch",
+      "category": "portGeneral",
+      "title": "Novo progresso PortWatch VI",
+      "message": "Último registro (VIctory-xmem): 78.1% → 78.3%",
+      "url": "https://portwatch-vi.xyz/",
+      "externalId": "latest-portwatch-lab:78.1:78.3:VIctory-xmem",
       "notify": true
     }
   ],
