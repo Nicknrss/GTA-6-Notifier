@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-12-05T21:33:26Z",
-  "currentProgress": 88.8,
+  "lastUpdated": "2026-12-06T02:42:21Z",
+  "currentProgress": 88.0,
   "highestRecorded": 91.3,
   "history": [
     {
@@ -116,6 +116,12 @@
       "timestamp": "2026-12-05T21:33:26Z",
       "label": "CNF",
       "value": 88.8,
+      "method": "portwatch-lab-community-ranking"
+    },
+    {
+      "timestamp": "2026-12-06T02:42:21Z",
+      "label": "CNF",
+      "value": 88.0,
       "method": "portwatch-lab-community-ranking"
     }
   ],
