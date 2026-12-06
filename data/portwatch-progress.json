@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-12-06T02:42:21Z",
-  "currentProgress": 88.0,
-  "highestRecorded": 91.3,
+  "lastUpdated": "2026-12-06T10:56:02Z",
+  "currentProgress": 94.1,
+  "highestRecorded": 94.1,
   "history": [
     {
       "timestamp": null,
@@ -123,9 +123,15 @@
       "label": "CNF",
       "value": 88.0,
       "method": "portwatch-lab-community-ranking"
+    },
+    {
+      "timestamp": "2026-12-06T10:56:02Z",
+      "label": "larp-amd",
+      "value": 94.1,
+      "method": "portwatch-lab-community-ranking"
     }
   ],
-  "latestCheckpoint": "CNF",
+  "latestCheckpoint": "larp-amd",
   "calculation": "Pontuação do líder no PortWatch Lab; não é média.",
   "chartHistory": [
     {
