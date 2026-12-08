@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-12-08T08:30:54Z",
+  "lastUpdated": "2026-12-08T20:48:01Z",
   "currentProgress": 89.3,
   "highestRecorded": 94.1,
   "history": [
@@ -161,7 +161,7 @@
       "method": "portwatch-lab-community-ranking"
     }
   ],
-  "latestCheckpoint": "larp-amd",
+  "latestCheckpoint": "LarpCity",
   "calculation": "Pontuação do líder no PortWatch Lab; não é média.",
   "chartHistory": [
     {
