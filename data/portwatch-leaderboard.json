@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-12-08T20:48:01Z",
+  "lastUpdated": "2026-12-09T05:10:58Z",
   "baselineComplete": true,
   "entries": [
     {
       "id": "cnf",
       "name": "LarpCity",
-      "score": 89.3,
-      "testers": 479,
+      "score": 89.2,
+      "testers": 518,
       "mode": "off",
       "repo": "larpcity/larp",
       "position": 1
@@ -15,43 +15,43 @@
     {
       "id": "larp-amd",
       "name": "larp-amd",
-      "score": 88.6,
-      "testers": 268,
+      "score": 88.7,
+      "testers": 281,
       "mode": "off",
       "repo": "iceboerg00/larp-amd",
       "position": 2
     },
     {
+      "id": "victory-bogdy",
+      "name": "victory-bogdy",
+      "score": 88.0,
+      "testers": 31,
+      "mode": "on",
+      "repo": "ByBogdy/victory-bogdy",
+      "position": 3
+    },
+    {
       "id": "minixs",
       "name": "MiniXS",
-      "score": 86.1,
-      "testers": 32,
+      "score": 86.8,
+      "testers": 44,
       "mode": "on",
       "repo": "Androtim/MiniXS",
-      "position": 3
+      "position": 4
     },
     {
       "id": "gimmzy",
       "name": "Gimmzy",
-      "score": 84.5,
-      "testers": 47,
+      "score": 84.8,
+      "testers": 48,
       "mode": "on",
       "repo": null,
-      "position": 4
-    },
-    {
-      "id": "victory-bogdy",
-      "name": "victory-bogdy",
-      "score": 81.7,
-      "testers": 41,
-      "mode": "off",
-      "repo": "ByBogdy/victory-bogdy",
       "position": 5
     },
     {
       "id": "victory-xmem",
       "name": "VIctory-xmem",
-      "score": 78.9,
+      "score": 79.5,
       "testers": 118,
       "mode": "off",
       "repo": "lobomfz/VIctory-xmem",
@@ -60,28 +60,28 @@
     {
       "id": "revictory-rdna3",
       "name": "ReVictory-RDNA3",
-      "score": 78.3,
+      "score": 78.4,
       "testers": 111,
       "mode": "off",
       "repo": "VGLALALA/ReVictory-RDNA3",
       "position": 7
     },
     {
-      "id": "darner",
-      "name": "Darner",
-      "score": 75.9,
-      "testers": 675,
+      "id": "revictory",
+      "name": "ReVIctory",
+      "score": 76.0,
+      "testers": 219,
       "mode": "off",
-      "repo": null,
+      "repo": "ReTerryDavis/ReVIctory",
       "position": 8
     },
     {
-      "id": "revictory",
-      "name": "ReVIctory",
-      "score": 75.7,
-      "testers": 217,
-      "mode": "off",
-      "repo": "ReTerryDavis/ReVIctory",
+      "id": "darner",
+      "name": "Darner",
+      "score": 75.8,
+      "testers": 165,
+      "mode": "on",
+      "repo": null,
       "position": 9
     },
     {
@@ -96,7 +96,7 @@
     {
       "id": "eikkapine-s-amd-victory-build",
       "name": "Eikkapine's AMD Victory Build",
-      "score": 67.9,
+      "score": 69.6,
       "testers": 263,
       "mode": "off",
       "repo": "eikkapine/victory-amd",
@@ -112,21 +112,21 @@
       "position": 12
     },
     {
-      "id": "leila",
-      "name": "Leila",
-      "score": 66.5,
-      "testers": 141,
+      "id": "victory-hydra",
+      "name": "VIctory-Hydra",
+      "score": 66.8,
+      "testers": 39,
       "mode": "off",
-      "repo": "tshadofr/Leila",
+      "repo": "ToLIManl/VIctory-Hydra",
       "position": 13
     },
     {
-      "id": "kuma",
-      "name": "kuma",
-      "score": 66.4,
-      "testers": 29,
+      "id": "leila",
+      "name": "Leila",
+      "score": 66.3,
+      "testers": 141,
       "mode": "off",
-      "repo": "klong4/kuma",
+      "repo": "tshadofr/Leila",
       "position": 14
     },
     {
@@ -139,12 +139,12 @@
       "position": 15
     },
     {
-      "id": "victory-hydra",
-      "name": "VIctory-Hydra",
-      "score": 65.2,
-      "testers": 38,
+      "id": "kuma",
+      "name": "kuma",
+      "score": 65.6,
+      "testers": 29,
       "mode": "off",
-      "repo": "ToLIManl/VIctory-Hydra",
+      "repo": "klong4/kuma",
       "position": 16
     },
     {
@@ -159,7 +159,7 @@
     {
       "id": "sixmoon",
       "name": "sixmoon",
-      "score": 64.4,
+      "score": 63.9,
       "testers": 60,
       "mode": "off",
       "repo": "srmooon/sixmoon",
@@ -168,7 +168,7 @@
     {
       "id": "hitman-v7",
       "name": "HITMAN-V7",
-      "score": 58.3,
+      "score": 60.2,
       "testers": 43,
       "mode": "off",
       "repo": "composerdemon-design/HITMAN-V7",
@@ -177,11 +177,20 @@
     {
       "id": "victory-lite",
       "name": "VIctory-LITE",
-      "score": 57.7,
+      "score": 57.9,
       "testers": 39,
       "mode": "off",
       "repo": "vix0e0e/VIctory-LITE",
       "position": 20
+    },
+    {
+      "id": "vesper",
+      "name": "vesper",
+      "score": 40.0,
+      "testers": 40,
+      "mode": "on",
+      "repo": "monte-alt/vesper",
+      "position": 21
     },
     {
       "id": "slaktarnvi",
@@ -190,15 +199,6 @@
       "testers": 44,
       "mode": "off",
       "repo": "Slaktarn700/SlaktarnVI",
-      "position": 21
-    },
-    {
-      "id": "vesper",
-      "name": "vesper",
-      "score": 30.0,
-      "testers": 40,
-      "mode": "on",
-      "repo": "monte-alt/vesper",
       "position": 22
     },
     {
@@ -213,7 +213,7 @@
     {
       "id": "whiplash-amd",
       "name": "Whiplash-AMD",
-      "score": 15.0,
+      "score": 9.0,
       "testers": 45,
       "mode": "off",
       "repo": null,
@@ -3927,24 +3927,245 @@
           "position": 24
         }
       ]
+    },
+    {
+      "timestamp": "2026-12-09T05:10:58Z",
+      "entries": [
+        {
+          "id": "cnf",
+          "name": "LarpCity",
+          "score": 89.2,
+          "testers": 518,
+          "mode": "off",
+          "repo": "larpcity/larp",
+          "position": 1
+        },
+        {
+          "id": "larp-amd",
+          "name": "larp-amd",
+          "score": 88.7,
+          "testers": 281,
+          "mode": "off",
+          "repo": "iceboerg00/larp-amd",
+          "position": 2
+        },
+        {
+          "id": "victory-bogdy",
+          "name": "victory-bogdy",
+          "score": 88.0,
+          "testers": 31,
+          "mode": "on",
+          "repo": "ByBogdy/victory-bogdy",
+          "position": 3
+        },
+        {
+          "id": "minixs",
+          "name": "MiniXS",
+          "score": 86.8,
+          "testers": 44,
+          "mode": "on",
+          "repo": "Androtim/MiniXS",
+          "position": 4
+        },
+        {
+          "id": "gimmzy",
+          "name": "Gimmzy",
+          "score": 84.8,
+          "testers": 48,
+          "mode": "on",
+          "repo": null,
+          "position": 5
+        },
+        {
+          "id": "victory-xmem",
+          "name": "VIctory-xmem",
+          "score": 79.5,
+          "testers": 118,
+          "mode": "off",
+          "repo": "lobomfz/VIctory-xmem",
+          "position": 6
+        },
+        {
+          "id": "revictory-rdna3",
+          "name": "ReVictory-RDNA3",
+          "score": 78.4,
+          "testers": 111,
+          "mode": "off",
+          "repo": "VGLALALA/ReVictory-RDNA3",
+          "position": 7
+        },
+        {
+          "id": "revictory",
+          "name": "ReVIctory",
+          "score": 76.0,
+          "testers": 219,
+          "mode": "off",
+          "repo": "ReTerryDavis/ReVIctory",
+          "position": 8
+        },
+        {
+          "id": "darner",
+          "name": "Darner",
+          "score": 75.8,
+          "testers": 165,
+          "mode": "on",
+          "repo": null,
+          "position": 9
+        },
+        {
+          "id": "longroad",
+          "name": "longroad",
+          "score": 74.7,
+          "testers": 38,
+          "mode": "off",
+          "repo": "Lesloo/longroad",
+          "position": 10
+        },
+        {
+          "id": "eikkapine-s-amd-victory-build",
+          "name": "Eikkapine's AMD Victory Build",
+          "score": 69.6,
+          "testers": 263,
+          "mode": "off",
+          "repo": "eikkapine/victory-amd",
+          "position": 11
+        },
+        {
+          "id": "mandy",
+          "name": "mandy",
+          "score": 67.6,
+          "testers": 255,
+          "mode": "off",
+          "repo": "ProjectLeonida/mandy",
+          "position": 12
+        },
+        {
+          "id": "victory-hydra",
+          "name": "VIctory-Hydra",
+          "score": 66.8,
+          "testers": 39,
+          "mode": "off",
+          "repo": "ToLIManl/VIctory-Hydra",
+          "position": 13
+        },
+        {
+          "id": "leila",
+          "name": "Leila",
+          "score": 66.3,
+          "testers": 141,
+          "mode": "off",
+          "repo": "tshadofr/Leila",
+          "position": 14
+        },
+        {
+          "id": "foxhound",
+          "name": "foxhound",
+          "score": 65.6,
+          "testers": 595,
+          "mode": "off",
+          "repo": "readmet3xt-lab/foxhound",
+          "position": 15
+        },
+        {
+          "id": "kuma",
+          "name": "kuma",
+          "score": 65.6,
+          "testers": 29,
+          "mode": "off",
+          "repo": "klong4/kuma",
+          "position": 16
+        },
+        {
+          "id": "whiplash-nvidia",
+          "name": "Whiplash-NVIDIA",
+          "score": 64.7,
+          "testers": 88,
+          "mode": "on",
+          "repo": null,
+          "position": 17
+        },
+        {
+          "id": "sixmoon",
+          "name": "sixmoon",
+          "score": 63.9,
+          "testers": 60,
+          "mode": "off",
+          "repo": "srmooon/sixmoon",
+          "position": 18
+        },
+        {
+          "id": "hitman-v7",
+          "name": "HITMAN-V7",
+          "score": 60.2,
+          "testers": 43,
+          "mode": "off",
+          "repo": "composerdemon-design/HITMAN-V7",
+          "position": 19
+        },
+        {
+          "id": "victory-lite",
+          "name": "VIctory-LITE",
+          "score": 57.9,
+          "testers": 39,
+          "mode": "off",
+          "repo": "vix0e0e/VIctory-LITE",
+          "position": 20
+        },
+        {
+          "id": "vesper",
+          "name": "vesper",
+          "score": 40.0,
+          "testers": 40,
+          "mode": "on",
+          "repo": "monte-alt/vesper",
+          "position": 21
+        },
+        {
+          "id": "slaktarnvi",
+          "name": "SlaktarnVI",
+          "score": 30.0,
+          "testers": 44,
+          "mode": "off",
+          "repo": "Slaktarn700/SlaktarnVI",
+          "position": 22
+        },
+        {
+          "id": "nvictory",
+          "name": "NVIctory",
+          "score": 27.0,
+          "testers": 39,
+          "mode": "off",
+          "repo": "n-romanovich/NVIctory",
+          "position": 23
+        },
+        {
+          "id": "whiplash-amd",
+          "name": "Whiplash-AMD",
+          "score": 9.0,
+          "testers": 45,
+          "mode": "off",
+          "repo": null,
+          "position": 24
+        }
+      ]
     }
   ],
   "waiting": [
     {
+      "id": "victory-rx580",
+      "name": "victory-rx580",
+      "score": 69.7,
+      "testers": 20,
+      "mode": "off",
+      "repo": "bymsec/victory-rx580"
+    },
+    {
       "id": "valhalla-xmem",
       "name": "Valhalla-xmem",
-      "score": 9.0,
+      "score": 6.0,
       "testers": 19,
       "mode": "off",
       "repo": "Skrills68/Valhalla-xmem"
-    },
-    {
-      "id": "victory-rx580",
-      "name": "victory-rx580",
-      "score": 68.2,
-      "testers": 19,
-      "mode": "off",
-      "repo": "bymsec/victory-rx580"
     },
     {
       "id": "northstar",
@@ -3953,6 +4174,14 @@
       "testers": 17,
       "mode": "off",
       "repo": "Zetsukae/Northstar"
+    },
+    {
+      "id": "justcity",
+      "name": "JustCity",
+      "score": 80.7,
+      "testers": 14,
+      "mode": "off",
+      "repo": "JustNowaa/JustCity"
     },
     {
       "id": "kilo-nvidia",
@@ -3965,18 +4194,10 @@
     {
       "id": "victory-nvidia-fire",
       "name": "VIctory-Nvidia-Fire",
-      "score": 30.0,
+      "score": 27.0,
       "testers": 14,
       "mode": "off",
       "repo": "HmzMoha/VIctory-Nvidia-Fire"
-    },
-    {
-      "id": "justcity",
-      "name": "JustCity",
-      "score": 72.5,
-      "testers": 13,
-      "mode": "off",
-      "repo": "JustNowaa/JustCity"
     },
     {
       "id": "ivlime-1-0",
@@ -3987,6 +4208,14 @@
       "repo": "spwebfamily-crypto/IVlime-1.0"
     },
     {
+      "id": "victory-xmem-cadyx",
+      "name": "VIctory-xmem-cadyx",
+      "score": 0.0,
+      "testers": 10,
+      "mode": "off",
+      "repo": "Xayia/VIctory-xmem-cadyx"
+    },
+    {
       "id": "vktory",
       "name": "VKtory",
       "score": 3.0,
@@ -3995,20 +4224,20 @@
       "repo": "vktory6/VKtory"
     },
     {
-      "id": "victory-xmem-cadyx",
-      "name": "VIctory-xmem-cadyx",
-      "score": 0.0,
-      "testers": 9,
-      "mode": "off",
-      "repo": "Xayia/VIctory-xmem-cadyx"
-    },
-    {
       "id": "blackbebec",
       "name": "blackbebec",
       "score": 3.0,
       "testers": 7,
       "mode": "off",
       "repo": "fxceless/blackbebec"
+    },
+    {
+      "id": "darlinglucia",
+      "name": "DarlingLucia",
+      "score": 27.0,
+      "testers": 7,
+      "mode": "off",
+      "repo": "Praisser/DarlingLucia"
     },
     {
       "id": "launcher-anizz",
@@ -4035,25 +4264,17 @@
       "repo": "djesseazy/VIctory-INTEL"
     },
     {
-      "id": "darlinglucia",
-      "name": "DarlingLucia",
-      "score": 3.0,
-      "testers": 6,
-      "mode": "off",
-      "repo": "Praisser/DarlingLucia"
-    },
-    {
       "id": "fatality",
       "name": "fatality",
       "score": 30.0,
       "testers": 6,
-      "mode": "off",
+      "mode": "on",
       "repo": "MiguelSilva34/fatality"
     },
     {
       "id": "linkoarts-build",
       "name": "LinkoArts-build",
-      "score": 30.0,
+      "score": 27.0,
       "testers": 6,
       "mode": "off",
       "repo": "linkoovosh/LinkoArts-build"
@@ -4061,10 +4282,18 @@
     {
       "id": "victory-sandbar",
       "name": "VIctory-SandBar",
-      "score": 27.0,
+      "score": 3.0,
       "testers": 6,
       "mode": "off",
       "repo": "SandBar-developer/VIctory-SandBar"
+    },
+    {
+      "id": "larp-xmem",
+      "name": "larp-xmem",
+      "score": 30.0,
+      "testers": 5,
+      "mode": "on",
+      "repo": "DekompileDisDih/larp-xmem"
     },
     {
       "id": "larp",
@@ -4085,7 +4314,7 @@
     {
       "id": "orla",
       "name": "Orla",
-      "score": 0.0,
+      "score": 3.0,
       "testers": 4,
       "mode": "off",
       "repo": "patife99/Orla"
@@ -4137,8 +4366,16 @@
       "testers": 2,
       "mode": "off",
       "repo": "Korruptt-cd/K0rruptt"
+    },
+    {
+      "id": "delusionfix",
+      "name": "DelusionFix",
+      "score": 0.0,
+      "testers": 1,
+      "mode": "off",
+      "repo": "DelusionalWizard/DelusionFix"
     }
   ],
   "source": "PortWatch Lab community.json",
-  "sourceUpdatedAt": "2026-12-08T19:02:01.695Z"
+  "sourceUpdatedAt": "2026-12-09T04:56:24.649Z"
 }
