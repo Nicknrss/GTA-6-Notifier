@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-12-09T05:10:58Z",
-  "currentProgress": 89.2,
+  "lastUpdated": "2026-12-09T18:59:21Z",
+  "currentProgress": 89.7,
   "highestRecorded": 94.1,
   "history": [
     {
@@ -164,6 +164,12 @@
       "timestamp": "2026-12-09T05:10:58Z",
       "label": "LarpCity",
       "value": 89.2,
+      "method": "portwatch-lab-community-ranking"
+    },
+    {
+      "timestamp": "2026-12-09T18:59:21Z",
+      "label": "LarpCity",
+      "value": 89.7,
       "method": "portwatch-lab-community-ranking"
     }
   ],
