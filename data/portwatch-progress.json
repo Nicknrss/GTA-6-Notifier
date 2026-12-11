@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-12-11T01:36:35Z",
-  "currentProgress": 90.4,
+  "lastUpdated": "2026-12-11T17:08:24Z",
+  "currentProgress": 92.2,
   "highestRecorded": 94.1,
   "history": [
     {
@@ -183,9 +183,15 @@
       "label": "LarpCity",
       "value": 90.4,
       "method": "portwatch-lab-community-ranking"
+    },
+    {
+      "timestamp": "2026-12-11T17:08:24Z",
+      "label": "vodka",
+      "value": 92.2,
+      "method": "portwatch-lab-community-ranking"
     }
   ],
-  "latestCheckpoint": "LarpCity",
+  "latestCheckpoint": "vodka",
   "calculation": "Pontuação do líder no PortWatch Lab; não é média.",
   "chartHistory": [
     {
