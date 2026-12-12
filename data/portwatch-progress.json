@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-12-11T17:08:24Z",
-  "currentProgress": 92.2,
+  "lastUpdated": "2026-12-12T08:45:22Z",
+  "currentProgress": 93.2,
   "highestRecorded": 94.1,
   "history": [
     {
@@ -188,6 +188,12 @@
       "timestamp": "2026-12-11T17:08:24Z",
       "label": "vodka",
       "value": 92.2,
+      "method": "portwatch-lab-community-ranking"
+    },
+    {
+      "timestamp": "2026-12-12T08:45:22Z",
+      "label": "vodka",
+      "value": 93.2,
       "method": "portwatch-lab-community-ranking"
     }
   ],
