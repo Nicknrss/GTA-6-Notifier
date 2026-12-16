@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-12-16T07:31:40Z",
+  "lastUpdated": "2026-12-16T18:19:56Z",
   "baselineComplete": true,
   "entries": [
     {
       "id": "victory-bogdy",
       "name": "victory-bogdy",
-      "score": 92.3,
-      "testers": 88,
+      "score": 92.6,
+      "testers": 109,
       "mode": "on",
       "repo": null,
       "position": 1
@@ -15,8 +15,8 @@
     {
       "id": "vodka",
       "name": "vodka",
-      "score": 90.6,
-      "testers": 521,
+      "score": 90.9,
+      "testers": 565,
       "mode": "on",
       "repo": "skuza-oss/vodka",
       "position": 2
@@ -24,8 +24,8 @@
     {
       "id": "vodka-rdna",
       "name": "vodka-rdna",
-      "score": 89.6,
-      "testers": 61,
+      "score": 90.0,
+      "testers": 68,
       "mode": "on",
       "repo": "VGLALALA/vodka-rdna",
       "position": 3
@@ -33,8 +33,8 @@
     {
       "id": "larp-amd",
       "name": "larp-amd",
-      "score": 89.0,
-      "testers": 400,
+      "score": 88.1,
+      "testers": 404,
       "mode": "on",
       "repo": null,
       "position": 4
@@ -42,8 +42,8 @@
     {
       "id": "victoryx",
       "name": "ReVive",
-      "score": 88.9,
-      "testers": 37,
+      "score": 87.9,
+      "testers": 39,
       "mode": "on",
       "repo": "VictoryX-dev/Revive",
       "position": 5
@@ -51,29 +51,11 @@
     {
       "id": "cnf",
       "name": "LarpCity",
-      "score": 86.8,
-      "testers": 829,
+      "score": 86.0,
+      "testers": 833,
       "mode": "on",
       "repo": "larpcity/larp",
       "position": 6
-    },
-    {
-      "id": "darlinglucia",
-      "name": "DarlingLucia",
-      "score": 86.1,
-      "testers": 26,
-      "mode": "on",
-      "repo": "Praisser/DarlingLucia",
-      "position": 7
-    },
-    {
-      "id": "gimmzy",
-      "name": "Gimmzy",
-      "score": 82.7,
-      "testers": 57,
-      "mode": "on",
-      "repo": null,
-      "position": 8
     },
     {
       "id": "kestrel-next",
@@ -82,7 +64,7 @@
       "testers": 26,
       "mode": "on",
       "repo": "niansi12580/kestrel-next",
-      "position": 9
+      "position": 7
     },
     {
       "id": "victory-xmem",
@@ -91,7 +73,43 @@
       "testers": 120,
       "mode": "on",
       "repo": "lobomfz/VIctory-xmem",
+      "position": 8
+    },
+    {
+      "id": "yotikz",
+      "name": "yotikz",
+      "score": 30.0,
+      "testers": 29,
+      "mode": "on",
+      "repo": "Kosko4578/yotikz",
+      "position": 9
+    },
+    {
+      "id": "darlinglucia",
+      "name": "DarlingLucia",
+      "score": 30.0,
+      "testers": 27,
+      "mode": "on",
+      "repo": "Praisser/DarlingLucia",
       "position": 10
+    },
+    {
+      "id": "clancy-larp",
+      "name": "clancy-larp",
+      "score": 30.0,
+      "testers": 26,
+      "mode": "on",
+      "repo": "ka1qux/clancy-larp",
+      "position": 11
+    },
+    {
+      "id": "gimmzy",
+      "name": "Gimmzy",
+      "score": 21.0,
+      "testers": 57,
+      "mode": "on",
+      "repo": null,
+      "position": 12
     }
   ],
   "history": [
@@ -5238,17 +5256,122 @@
           "position": 10
         }
       ]
+    },
+    {
+      "timestamp": "2026-12-16T18:19:56Z",
+      "entries": [
+        {
+          "id": "victory-bogdy",
+          "name": "victory-bogdy",
+          "score": 92.6,
+          "testers": 109,
+          "mode": "on",
+          "repo": null,
+          "position": 1
+        },
+        {
+          "id": "vodka",
+          "name": "vodka",
+          "score": 90.9,
+          "testers": 565,
+          "mode": "on",
+          "repo": "skuza-oss/vodka",
+          "position": 2
+        },
+        {
+          "id": "vodka-rdna",
+          "name": "vodka-rdna",
+          "score": 90.0,
+          "testers": 68,
+          "mode": "on",
+          "repo": "VGLALALA/vodka-rdna",
+          "position": 3
+        },
+        {
+          "id": "larp-amd",
+          "name": "larp-amd",
+          "score": 88.1,
+          "testers": 404,
+          "mode": "on",
+          "repo": null,
+          "position": 4
+        },
+        {
+          "id": "victoryx",
+          "name": "ReVive",
+          "score": 87.9,
+          "testers": 39,
+          "mode": "on",
+          "repo": "VictoryX-dev/Revive",
+          "position": 5
+        },
+        {
+          "id": "cnf",
+          "name": "LarpCity",
+          "score": 86.0,
+          "testers": 833,
+          "mode": "on",
+          "repo": "larpcity/larp",
+          "position": 6
+        },
+        {
+          "id": "kestrel-next",
+          "name": "kestrel-next",
+          "score": 41.0,
+          "testers": 26,
+          "mode": "on",
+          "repo": "niansi12580/kestrel-next",
+          "position": 7
+        },
+        {
+          "id": "victory-xmem",
+          "name": "VIctory-xmem",
+          "score": 30.0,
+          "testers": 120,
+          "mode": "on",
+          "repo": "lobomfz/VIctory-xmem",
+          "position": 8
+        },
+        {
+          "id": "yotikz",
+          "name": "yotikz",
+          "score": 30.0,
+          "testers": 29,
+          "mode": "on",
+          "repo": "Kosko4578/yotikz",
+          "position": 9
+        },
+        {
+          "id": "darlinglucia",
+          "name": "DarlingLucia",
+          "score": 30.0,
+          "testers": 27,
+          "mode": "on",
+          "repo": "Praisser/DarlingLucia",
+          "position": 10
+        },
+        {
+          "id": "clancy-larp",
+          "name": "clancy-larp",
+          "score": 30.0,
+          "testers": 26,
+          "mode": "on",
+          "repo": "ka1qux/clancy-larp",
+          "position": 11
+        },
+        {
+          "id": "gimmzy",
+          "name": "Gimmzy",
+          "score": 21.0,
+          "testers": 57,
+          "mode": "on",
+          "repo": null,
+          "position": 12
+        }
+      ]
     }
   ],
   "waiting": [
-    {
-      "id": "clancy-larp",
-      "name": "clancy-larp",
-      "score": 30.0,
-      "testers": 24,
-      "mode": "on",
-      "repo": "ka1qux/clancy-larp"
-    },
     {
       "id": "justcity",
       "name": "JustCity",
@@ -5258,18 +5381,10 @@
       "repo": "JustNowaa/JustCity"
     },
     {
-      "id": "yotikz",
-      "name": "yotikz",
-      "score": 30.0,
-      "testers": 19,
-      "mode": "on",
-      "repo": "Kosko4578/yotikz"
-    },
-    {
       "id": "larp",
       "name": "Smoothlarp",
       "score": 30.0,
-      "testers": 18,
+      "testers": 20,
       "mode": "on",
       "repo": "a76374915-coder/smoothlarp"
     },
@@ -5277,7 +5392,7 @@
       "id": "palmline",
       "name": "Palmline",
       "score": 30.0,
-      "testers": 11,
+      "testers": 12,
       "mode": "on",
       "repo": "DismalWraps/Palmline"
     },
@@ -5314,9 +5429,17 @@
       "repo": "VexFlint/Flint-VI"
     },
     {
+      "id": "tequila",
+      "name": "tequila",
+      "score": 30.0,
+      "testers": 7,
+      "mode": "on",
+      "repo": "neon-agi/tequila"
+    },
+    {
       "id": "thanos-larp",
       "name": "thanos-larp",
-      "score": 3.0,
+      "score": 0.0,
       "testers": 7,
       "mode": "on",
       "repo": "LovelyCrybaby/thanos-larp"
@@ -5340,7 +5463,7 @@
     {
       "id": "vivid-8gb",
       "name": "VIvid-8GB",
-      "score": 3.0,
+      "score": 0.0,
       "testers": 6,
       "mode": "on",
       "repo": "Awakelol/VIvid-8GB"
@@ -5354,12 +5477,12 @@
       "repo": "my-git-mirrors/larp-amd-rdna1"
     },
     {
-      "id": "tequila",
-      "name": "tequila",
-      "score": 30.0,
+      "id": "vcrr",
+      "name": "vcrr",
+      "score": 3.0,
       "testers": 5,
       "mode": "on",
-      "repo": "neon-agi/tequila"
+      "repo": "sh4rron/vcrr"
     },
     {
       "id": "victory-sandbar",
@@ -5378,6 +5501,14 @@
       "repo": "Korruptt-cd/K0rruptt"
     },
     {
+      "id": "limberdev-main",
+      "name": "LimberDev-main",
+      "score": 0.0,
+      "testers": 4,
+      "mode": "on",
+      "repo": "rxmanocontact-del/LimberDev-main"
+    },
+    {
       "id": "port-gellhorn",
       "name": "port-gellhorn",
       "score": 0.0,
@@ -5388,18 +5519,10 @@
     {
       "id": "ravana",
       "name": "ravana",
-      "score": 3.0,
+      "score": 0.0,
       "testers": 4,
       "mode": "on",
       "repo": "iamsandakelum/ravana"
-    },
-    {
-      "id": "vcrr",
-      "name": "vcrr",
-      "score": 3.0,
-      "testers": 4,
-      "mode": "on",
-      "repo": "sh4rron/vcrr"
     },
     {
       "id": "boxon",
@@ -5412,18 +5535,18 @@
     {
       "id": "larp-amd-rx6000-21x9-custom",
       "name": "larp-amd-rx6000-21x9-custom",
-      "score": 3.0,
+      "score": 0.0,
       "testers": 3,
       "mode": "on",
       "repo": "Jarvis-69/larp-amd-rx6000-21x9-custom"
     },
     {
-      "id": "limberdev-main",
-      "name": "LimberDev-main",
+      "id": "larpcity",
+      "name": "larpcity",
       "score": 0.0,
       "testers": 3,
       "mode": "on",
-      "repo": "rxmanocontact-del/LimberDev-main"
+      "repo": null
     },
     {
       "id": "projectmattia",
@@ -5464,6 +5587,14 @@
       "testers": 2,
       "mode": "on",
       "repo": "liam281648-web/GTA-VI-PORT-LATOR"
+    },
+    {
+      "id": "jlvi",
+      "name": "JLVI",
+      "score": 0.0,
+      "testers": 2,
+      "mode": "on",
+      "repo": "Alekesiii/JLVI"
     },
     {
       "id": "kestrel",
@@ -5514,12 +5645,12 @@
       "repo": "mr-zetra/hyperport"
     },
     {
-      "id": "jlvi",
-      "name": "JLVI",
+      "id": "kelvaroq",
+      "name": "Kelvaroq",
       "score": 0.0,
       "testers": 1,
       "mode": "on",
-      "repo": "Alekesiii/JLVI"
+      "repo": "fablinoo/kelvaroq"
     },
     {
       "id": "vi-aio",
@@ -5547,5 +5678,5 @@
     }
   ],
   "source": "PortWatch Lab community.json",
-  "sourceUpdatedAt": "2026-12-16T07:22:31.212Z"
+  "sourceUpdatedAt": "2026-12-16T18:07:31.868Z"
 }
