@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-12-17T18:37:48Z",
+  "lastUpdated": "2026-12-17T22:29:48Z",
   "events": [
     {
       "category": "githubRelease",
@@ -19771,6 +19771,136 @@
       "message": "Último registro (vodka): 93.0% → 92.6%",
       "url": "https://portwatch-vi.xyz/",
       "externalId": "latest-portwatch-lab:93.0:92.6:vodka",
+      "notify": true
+    },
+    {
+      "id": "fbdb3fe4e4fdc1535e123705",
+      "timestamp": "2026-12-17T22:28:39Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: 0x000NULL/vicehook",
+      "message": "ViceHook 0.14.2 — 0x000NULL/vicehook",
+      "url": "https://github.com/0x000NULL/vicehook/releases/tag/v0.14.2",
+      "externalId": "tag:github.com,2008:Repository/1478483229/v0.14.2",
+      "notify": true,
+      "detectedAt": "2026-12-17T22:29:48Z"
+    },
+    {
+      "id": "f881bd0358dc4c41eba0217f",
+      "timestamp": "2026-12-17T20:50:03Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: 0x000NULL/vicehook",
+      "message": "v0.14.1 — 0x000NULL/vicehook",
+      "url": "https://github.com/0x000NULL/vicehook/releases/tag/v0.14.1",
+      "externalId": "tag:github.com,2008:Repository/1478483229/v0.14.1",
+      "notify": true,
+      "detectedAt": "2026-12-17T22:29:48Z"
+    },
+    {
+      "id": "feca9dfb1c8ef41885ddb2b4",
+      "timestamp": "2026-12-17T22:28:41Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: 0x000NULL/vicehook",
+      "message": "ViceHook 0.14.0 — 0x000NULL/vicehook",
+      "url": "https://github.com/0x000NULL/vicehook/releases/tag/v0.14.0",
+      "externalId": "tag:github.com,2008:Repository/1478483229/v0.14.0",
+      "notify": true,
+      "detectedAt": "2026-12-17T22:29:48Z"
+    },
+    {
+      "id": "81b02b39d7aea5da22a9eada",
+      "timestamp": "2026-12-17T19:07:32Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: CaullenOmdahl/Boxon",
+      "message": "Boxon v0.17.5 — CaullenOmdahl/Boxon",
+      "url": "https://github.com/CaullenOmdahl/Boxon/releases/tag/v0.17.5",
+      "externalId": "tag:github.com,2008:Repository/1476051748/v0.17.5",
+      "notify": true,
+      "detectedAt": "2026-12-17T22:29:48Z"
+    },
+    {
+      "id": "2e6b819c75709313c1a1c222",
+      "timestamp": "2026-12-17T18:58:55Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: cipriansimion2584-cmyk/gta6-ro",
+      "message": "GTA VI in Romana v1.17 (QA Expert Polish • 100%) — cipriansimion2584-cmyk/gta6-ro",
+      "url": "https://github.com/cipriansimion2584-cmyk/gta6-ro/releases/tag/v1.17",
+      "externalId": "tag:github.com,2008:Repository/1498325721/v1.17",
+      "notify": true,
+      "detectedAt": "2026-12-17T22:29:48Z"
+    },
+    {
+      "id": "1a7f98d0a484b56886fc2270",
+      "timestamp": "2026-12-17T19:50:53Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: Dev-gu/Riptide",
+      "message": "Riptide 1.14.0 — Dev-gu/Riptide",
+      "url": "https://github.com/Dev-gu/Riptide/releases/tag/v1.14.0",
+      "externalId": "tag:github.com,2008:Repository/1489457024/v1.14.0",
+      "notify": true,
+      "detectedAt": "2026-12-17T22:29:48Z"
+    },
+    {
+      "id": "1ed92b4ca9cb9f8809ccdee1",
+      "timestamp": "2026-12-17T21:43:05Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: dliedke/gta6master-vodka",
+      "message": "GTAVI Master for vodka 2026-12-17.2 — dliedke/gta6master-vodka",
+      "url": "https://github.com/dliedke/gta6master-vodka/releases/tag/2026-12-17.2",
+      "externalId": "tag:github.com,2008:Repository/1490570276/2026-12-17.2",
+      "notify": true,
+      "detectedAt": "2026-12-17T22:29:48Z"
+    },
+    {
+      "id": "2f4d9a0ba3993bb67d2a13d9",
+      "timestamp": "2026-12-17T20:32:41Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: Exanety/vice-menu",
+      "message": "VICE Menu v1.1.0 — Exanety/vice-menu",
+      "url": "https://github.com/Exanety/vice-menu/releases/tag/v1.1.0",
+      "externalId": "tag:github.com,2008:Repository/1495120211/v1.1.0",
+      "notify": true,
+      "detectedAt": "2026-12-17T22:29:48Z"
+    },
+    {
+      "id": "4aabb0e00c8101520a49d056",
+      "timestamp": "2026-12-17T19:38:54Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: FormidableLabs/victory",
+      "message": "v38.2.1 — FormidableLabs/victory",
+      "url": "https://github.com/FormidableLabs/victory/releases/tag/v38.2.1",
+      "externalId": "tag:github.com,2008:Repository/38460192/v38.2.1",
+      "notify": true,
+      "detectedAt": "2026-12-17T22:29:48Z"
+    },
+    {
+      "id": "0d7189b404cc79da4c881d02",
+      "timestamp": "2026-12-17T22:29:48Z",
+      "source": "portwatch",
+      "category": "portRanking",
+      "title": "Atualização do ranking PortWatch VI",
+      "message": "Novo líder: victory-bogdy (antes: vodka)\nvictory-bogdy: 92.5% → 92.9%\nvictory-bogdy: posição 2 → 1\nvodka: 92.6% → 92.5%\nvodka: posição 1 → 2\nvodka-rdna: 91.7% → 91.8%\nDarlingLucia: 90.0% → 89.8%\nlarp-amd: 89.4% → 89.3%\nclancy-larp: 88.9% → 89.0%\nKelvaroq: 85.2% → 85.8%\nyotikz: 84.9% → 85.3%",
+      "url": "https://portwatch-vi.xyz/",
+      "externalId": "d854e5cd4e032c6f623f4c9f2fe76c11cd012fbdcefec6a67f6b6ffd137e56f0",
+      "notify": true
+    },
+    {
+      "id": "38bf8a2040de48d0e3ba383d",
+      "timestamp": "2026-12-17T22:29:48Z",
+      "source": "portwatch",
+      "category": "portGeneral",
+      "title": "Novo progresso PortWatch VI",
+      "message": "Último registro (victory-bogdy): 92.6% → 92.9%",
+      "url": "https://portwatch-vi.xyz/",
+      "externalId": "latest-portwatch-lab:92.6:92.9:victory-bogdy",
       "notify": true
     }
   ],

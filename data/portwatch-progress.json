@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-12-17T18:37:48Z",
-  "currentProgress": 92.6,
+  "lastUpdated": "2026-12-17T22:29:48Z",
+  "currentProgress": 92.9,
   "highestRecorded": 94.1,
   "history": [
     {
@@ -255,9 +255,15 @@
       "label": "vodka",
       "value": 92.6,
       "method": "portwatch-lab-community-ranking"
+    },
+    {
+      "timestamp": "2026-12-17T22:29:48Z",
+      "label": "victory-bogdy",
+      "value": 92.9,
+      "method": "portwatch-lab-community-ranking"
     }
   ],
-  "latestCheckpoint": "vodka",
+  "latestCheckpoint": "victory-bogdy",
   "calculation": "Pontuação do líder no PortWatch Lab; não é média.",
   "chartHistory": [
     {
