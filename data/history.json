@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-12-17T13:35:44Z",
+  "lastUpdated": "2026-12-17T18:37:48Z",
   "events": [
     {
       "category": "githubRelease",
@@ -19665,6 +19665,112 @@
       "message": "Último registro (victory-bogdy): 93.1% → 93.0%",
       "url": "https://portwatch-vi.xyz/",
       "externalId": "latest-portwatch-lab:93.1:93.0:victory-bogdy",
+      "notify": true
+    },
+    {
+      "id": "4a27443df9dc9427506f551b",
+      "timestamp": "2026-12-17T16:41:27Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: aliabdolalinezhad-boop/Vexar-DiscordPort-VI",
+      "message": "Vexar DiscordPort VI v1.2.0 — aliabdolalinezhad-boop/Vexar-DiscordPort-VI",
+      "url": "https://github.com/aliabdolalinezhad-boop/Vexar-DiscordPort-VI/releases/tag/v1.2.0",
+      "externalId": "tag:github.com,2008:Repository/1497987548/v1.2.0",
+      "notify": true,
+      "detectedAt": "2026-12-17T18:37:48Z"
+    },
+    {
+      "id": "d606b1007ef97e4ad9a49d8f",
+      "timestamp": "2026-12-17T16:11:39Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: aliabdolalinezhad-boop/Vexar-DiscordPort-VI",
+      "message": "Vexar DiscordPort VI v1.1.0 — aliabdolalinezhad-boop/Vexar-DiscordPort-VI",
+      "url": "https://github.com/aliabdolalinezhad-boop/Vexar-DiscordPort-VI/releases/tag/v1.1.0",
+      "externalId": "tag:github.com,2008:Repository/1497987548/v1.1.0",
+      "notify": true,
+      "detectedAt": "2026-12-17T18:37:48Z"
+    },
+    {
+      "id": "2c99eaa15c8ec5ddadcc773f",
+      "timestamp": "2026-12-17T15:11:44Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: apxllxz/Aetos",
+      "message": "Aetos 1.9.4 (Standalone) — apxllxz/Aetos",
+      "url": "https://github.com/apxllxz/Aetos/releases/tag/aetos-1.9.4",
+      "externalId": "tag:github.com,2008:Repository/1493911851/aetos-1.9.4",
+      "notify": true,
+      "detectedAt": "2026-12-17T18:37:48Z"
+    },
+    {
+      "id": "e003c57a87caae16602f1f21",
+      "timestamp": "2026-12-17T13:52:33Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: apxllxz/Aetos",
+      "message": "Aetos 1.9.3 (Standalone) — apxllxz/Aetos",
+      "url": "https://github.com/apxllxz/Aetos/releases/tag/aetos-1.9.3",
+      "externalId": "tag:github.com,2008:Repository/1493911851/aetos-1.9.3",
+      "notify": true,
+      "detectedAt": "2026-12-17T18:37:48Z"
+    },
+    {
+      "id": "e5bfebf16245a32fceec2f89",
+      "timestamp": "2026-12-17T16:43:26Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: cipriansimion2584-cmyk/gta6-ro",
+      "message": "GTA VI in Romana v1.16 (100% Complet) — cipriansimion2584-cmyk/gta6-ro",
+      "url": "https://github.com/cipriansimion2584-cmyk/gta6-ro/releases/tag/v1.16",
+      "externalId": "tag:github.com,2008:Repository/1498325721/v1.16",
+      "notify": true,
+      "detectedAt": "2026-12-17T18:37:48Z"
+    },
+    {
+      "id": "7cba776f430a078844a22c39",
+      "timestamp": "2026-12-17T15:30:05Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: dliedke/gta6master-vodka",
+      "message": "GTAVI Master for vodka 2026-12-17 — dliedke/gta6master-vodka",
+      "url": "https://github.com/dliedke/gta6master-vodka/releases/tag/2026-12-17",
+      "externalId": "tag:github.com,2008:Repository/1490570276/2026-12-17",
+      "notify": true,
+      "detectedAt": "2026-12-17T18:37:48Z"
+    },
+    {
+      "id": "379d36f25a1d564fec98479c",
+      "timestamp": "2026-12-17T15:38:32Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: elaaabozak/VI-AIO",
+      "message": "v1.4.0-RC3-Performance-Test — elaaabozak/VI-AIO",
+      "url": "https://github.com/elaaabozak/VI-Engine/releases/tag/v1.4.0-RC3-Performance-Test",
+      "externalId": "tag:github.com,2008:Repository/1490364472/v1.4.0-RC3-Performance-Test",
+      "notify": true,
+      "detectedAt": "2026-12-17T18:37:48Z"
+    },
+    {
+      "id": "d22261e9a67116adde16912d",
+      "timestamp": "2026-12-17T18:37:48Z",
+      "source": "portwatch",
+      "category": "portRanking",
+      "title": "Atualização do ranking PortWatch VI",
+      "message": "Novo líder: vodka (antes: victory-bogdy)\nvodka: 92.9% → 92.6%\nvodka: posição 2 → 1\nvictory-bogdy: 93.0% → 92.5%\nvictory-bogdy: posição 1 → 2\nDarlingLucia: 89.7% → 90.0%\nlarp-amd: 89.3% → 89.4%\nclancy-larp: 42.9% → 88.9%\nclancy-larp: posição 11 → 6\nReVive: 87.9% → 87.6%\nReVive: posição 6 → 7\nLarpCity: 86.5% → 87.1%\nKelvaroq: 85.7% → 85.2%\nyotikz: 84.8% → 84.9%\nkestrel-next: posição 12 → 11\nVIctory-xmem: posição 13 → 12\nGimmzy: 87.3% → 30.0%\nGimmzy: posição 7 → 13",
+      "url": "https://portwatch-vi.xyz/",
+      "externalId": "a4937964435046c3965c6112c00f04011463c2d318c3cf0044415a40e2f18c7b",
+      "notify": true
+    },
+    {
+      "id": "86f9f6efc540d5285c742718",
+      "timestamp": "2026-12-17T18:37:48Z",
+      "source": "portwatch",
+      "category": "portGeneral",
+      "title": "Novo progresso PortWatch VI",
+      "message": "Último registro (vodka): 93.0% → 92.6%",
+      "url": "https://portwatch-vi.xyz/",
+      "externalId": "latest-portwatch-lab:93.0:92.6:vodka",
       "notify": true
     }
   ],
