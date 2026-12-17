@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-12-17T06:22:15Z",
+  "lastUpdated": "2026-12-17T13:35:44Z",
   "events": [
     {
       "category": "githubRelease",
@@ -19511,6 +19511,160 @@
       "message": "Último registro (victory-bogdy): 93.3% → 93.1%",
       "url": "https://portwatch-vi.xyz/",
       "externalId": "latest-portwatch-lab:93.3:93.1:victory-bogdy",
+      "notify": true
+    },
+    {
+      "id": "02c94c418146854dc9d693ff",
+      "timestamp": "2026-12-17T07:25:28Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: aimuka/gta6-pc-port-tracker",
+      "message": "Vice Port Radar 1.0.4 · Windows x64 — aimuka/gta6-pc-port-tracker",
+      "url": "https://github.com/aimuka/gta6-pc-port-tracker/releases/tag/v1.0.4",
+      "externalId": "tag:github.com,2008:Repository/1485544795/v1.0.4",
+      "notify": true,
+      "detectedAt": "2026-12-17T13:35:44Z"
+    },
+    {
+      "id": "89bc599d7f335d5ac7eb2bed",
+      "timestamp": "2026-12-17T12:34:03Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: bcortezf/VI-MP",
+      "message": "VI:MP v0.3.5-beta.4 — bcortezf/VI-MP",
+      "url": "https://github.com/VI-MP/VI-MP/releases/tag/v0.3.5-beta.4",
+      "externalId": "tag:github.com,2008:Repository/1490748765/v0.3.5-beta.4",
+      "notify": true,
+      "detectedAt": "2026-12-17T13:35:44Z"
+    },
+    {
+      "id": "257a86fd84a1d167a241deb2",
+      "timestamp": "2026-12-17T11:36:08Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: bcortezf/VI-MP",
+      "message": "VI:MP v0.3.5-beta.3 — bcortezf/VI-MP",
+      "url": "https://github.com/VI-MP/VI-MP/releases/tag/v0.3.5-beta.3",
+      "externalId": "tag:github.com,2008:Repository/1490748765/v0.3.5-beta.3",
+      "notify": true,
+      "detectedAt": "2026-12-17T13:35:44Z"
+    },
+    {
+      "id": "2ef985158f7b73d0418bb390",
+      "timestamp": "2026-12-17T08:21:57Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: dasidk/bandaid",
+      "message": "Bandaid 0.0.1 — dasidk/bandaid",
+      "url": "https://github.com/dasidk/bandaid/releases/tag/0.0.1",
+      "externalId": "tag:github.com,2008:Repository/1488955191/0.0.1",
+      "notify": true,
+      "detectedAt": "2026-12-17T13:35:44Z"
+    },
+    {
+      "id": "c6a36245416c14a8376947da",
+      "timestamp": "2026-12-17T07:27:27Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: Dev-gu/Riptide",
+      "message": "Riptide 1.13.0 — Dev-gu/Riptide",
+      "url": "https://github.com/Dev-gu/Riptide/releases/tag/v1.13.0",
+      "externalId": "tag:github.com,2008:Repository/1489457024/v1.13.0",
+      "notify": true,
+      "detectedAt": "2026-12-17T13:35:44Z"
+    },
+    {
+      "id": "d55e9a0d6a38fe7bdb0c9615",
+      "timestamp": "2026-12-17T12:04:05Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: elaaabozak/VI-AIO",
+      "message": "v1.4.0-RC2-Performance-Test — elaaabozak/VI-AIO",
+      "url": "https://github.com/elaaabozak/VI-Engine/releases/tag/v1.4.0-RC2-Performance-Test",
+      "externalId": "tag:github.com,2008:Repository/1490364472/v1.4.0-RC2-Performance-Test",
+      "notify": true,
+      "detectedAt": "2026-12-17T13:35:44Z"
+    },
+    {
+      "id": "71bec2e631aa928e49693459",
+      "timestamp": "2026-12-17T07:08:58Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: Elw1ngL0ve/Tifa-V28-VODKA",
+      "message": "GTA6 Tifa V31.10.2 · 适配 VODKA 0.7.7 — Elw1ngL0ve/Tifa-V28-VODKA",
+      "url": "https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/tag/v31.10.2-pc",
+      "externalId": "tag:github.com,2008:Repository/1494782841/v31.10.2-pc",
+      "notify": true,
+      "detectedAt": "2026-12-17T13:35:44Z"
+    },
+    {
+      "id": "a7961f8a7e6eda1fa5dc4192",
+      "timestamp": "2026-12-17T08:22:17Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: furrVIco/furrVI-launcher",
+      "message": "FurrVI launcher 1.0.81 — furrVIco/furrVI-launcher",
+      "url": "https://github.com/furrVIco/furrVI-launcher/releases/tag/v1.0.81",
+      "externalId": "tag:github.com,2008:Repository/1476581928/v1.0.81",
+      "notify": true,
+      "detectedAt": "2026-12-17T13:35:44Z"
+    },
+    {
+      "id": "6adfc95d65e757c67ddc6963",
+      "timestamp": "2026-12-17T08:14:48Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: furrVIco/furrVI-launcher",
+      "message": "FurrVI launcher 1.0.80 — furrVIco/furrVI-launcher",
+      "url": "https://github.com/furrVIco/furrVI-launcher/releases/tag/v1.0.80",
+      "externalId": "tag:github.com,2008:Repository/1476581928/v1.0.80",
+      "notify": true,
+      "detectedAt": "2026-12-17T13:35:44Z"
+    },
+    {
+      "id": "0a022c4997e4255de3c09981",
+      "timestamp": "2026-12-17T08:23:53Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: Hdpjiax/VICE-CORE",
+      "message": "VICE-CORE v2.1.0 — Fat LTO, RDNA 2 Selective UAV Coherence, AMD SGPR Roots, RTShadowTrace SM 6.6, FP16 Clamp & VRAM Guard — Hdpjiax/VICE-CORE",
+      "url": "https://github.com/Hdpjiax/VICE-CORE/releases/tag/v2.1.0",
+      "externalId": "tag:github.com,2008:Repository/1490729088/v2.1.0",
+      "notify": true,
+      "detectedAt": "2026-12-17T13:35:44Z"
+    },
+    {
+      "id": "498e86df3101c2feb2579110",
+      "timestamp": "2026-12-17T13:34:38Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: ihateturtles41sigma/larp-rdna1",
+      "message": "v0.4.5-rdna1 — ihateturtles41sigma/larp-rdna1",
+      "url": "https://github.com/ihateturtles41sigma/larp-rdna1/releases/tag/v0.4.5-rdna1",
+      "externalId": "tag:github.com,2008:Repository/1493826224/v0.4.5-rdna1",
+      "notify": true,
+      "detectedAt": "2026-12-17T13:35:44Z"
+    },
+    {
+      "id": "8d7aab80b999e51c1f9277f1",
+      "timestamp": "2026-12-17T13:35:44Z",
+      "source": "portwatch",
+      "category": "portRanking",
+      "title": "Atualização do ranking PortWatch VI",
+      "message": "victory-bogdy: 93.1% → 93.0%\nvodka: 91.7% → 92.9%\nvodka-rdna: 91.6% → 91.7%\nDarlingLucia: 89.2% → 89.7%\nDarlingLucia: posição 5 → 4\nlarp-amd: 89.2% → 89.3%\nlarp-amd: posição 4 → 5\nReVive: 88.3% → 87.9%\nGimmzy: 83.3% → 87.3%\nGimmzy: posição 10 → 7\nLarpCity: 86.6% → 86.5%\nLarpCity: posição 7 → 8\nKelvaroq: 85.9% → 85.7%\nKelvaroq: posição 8 → 9\nyotikz: 84.6% → 84.8%\nyotikz: posição 9 → 10\nclancy-larp: 30.0% → 42.9%\nclancy-larp: posição 13 → 11\nkestrel-next: posição 11 → 12\nVIctory-xmem: posição 12 → 13",
+      "url": "https://portwatch-vi.xyz/",
+      "externalId": "8ccfc5f9ca1fd0bca268270113fd3ab8546146e981fc6c3cb2c4fb56a2dd9d1c",
+      "notify": true
+    },
+    {
+      "id": "89d1811644bca241573d1a58",
+      "timestamp": "2026-12-17T13:35:44Z",
+      "source": "portwatch",
+      "category": "portGeneral",
+      "title": "Novo progresso PortWatch VI",
+      "message": "Último registro (victory-bogdy): 93.1% → 93.0%",
+      "url": "https://portwatch-vi.xyz/",
+      "externalId": "latest-portwatch-lab:93.1:93.0:victory-bogdy",
       "notify": true
     }
   ],
