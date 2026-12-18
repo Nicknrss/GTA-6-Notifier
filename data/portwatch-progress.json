@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-12-17T22:29:48Z",
-  "currentProgress": 92.9,
+  "lastUpdated": "2026-12-18T01:41:33Z",
+  "currentProgress": 92.8,
   "highestRecorded": 94.1,
   "history": [
     {
@@ -260,6 +260,12 @@
       "timestamp": "2026-12-17T22:29:48Z",
       "label": "victory-bogdy",
       "value": 92.9,
+      "method": "portwatch-lab-community-ranking"
+    },
+    {
+      "timestamp": "2026-12-18T01:41:33Z",
+      "label": "victory-bogdy",
+      "value": 92.8,
       "method": "portwatch-lab-community-ranking"
     }
   ],
