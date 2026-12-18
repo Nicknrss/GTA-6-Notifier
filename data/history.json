@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-12-18T01:41:33Z",
+  "lastUpdated": "2026-12-18T07:15:59Z",
   "events": [
     {
       "category": "githubRelease",
@@ -20211,6 +20211,148 @@
       "message": "Último registro (victory-bogdy): 92.9% → 92.8%",
       "url": "https://portwatch-vi.xyz/",
       "externalId": "latest-portwatch-lab:92.9:92.8:victory-bogdy",
+      "notify": true
+    },
+    {
+      "id": "6c14122e15b1ec9d458bb036",
+      "timestamp": "2026-12-18T03:09:22Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: AismelMult/paddock",
+      "message": "Paddock 0.29.0 — AismelMult/paddock",
+      "url": "https://github.com/AismelMult/paddock/releases/tag/v0.29.0",
+      "externalId": "tag:github.com,2008:Repository/1501273863/v0.29.0",
+      "notify": true,
+      "detectedAt": "2026-12-18T07:15:59Z"
+    },
+    {
+      "id": "5c576779f25e1bea981fae3f",
+      "timestamp": "2026-12-18T02:25:33Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: AismelMult/paddock",
+      "message": "Paddock 0.28.1 — AismelMult/paddock",
+      "url": "https://github.com/AismelMult/paddock/releases/tag/v0.28.1",
+      "externalId": "tag:github.com,2008:Repository/1501273863/v0.28.1",
+      "notify": true,
+      "detectedAt": "2026-12-18T07:15:59Z"
+    },
+    {
+      "id": "14c8ed8f96efc2b0ce9e7ae3",
+      "timestamp": "2026-12-18T02:06:54Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: AismelMult/paddock",
+      "message": "Paddock 0.28.0 — AismelMult/paddock",
+      "url": "https://github.com/AismelMult/paddock/releases/tag/v0.28.0",
+      "externalId": "tag:github.com,2008:Repository/1501273863/v0.28.0",
+      "notify": true,
+      "detectedAt": "2026-12-18T07:15:59Z"
+    },
+    {
+      "id": "81bab3eafdc220623353d9db",
+      "timestamp": "2026-12-18T04:02:31Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: bunniejin-joker/shades-up",
+      "message": "Shades Up Beta 3 (R7.18) · Windows PC only — bunniejin-joker/shades-up",
+      "url": "https://github.com/bunniejin-joker/shades-up/releases/tag/v0.1.0-beta.3",
+      "externalId": "tag:github.com,2008:Repository/1495691551/v0.1.0-beta.3",
+      "notify": true,
+      "detectedAt": "2026-12-18T07:15:59Z"
+    },
+    {
+      "id": "4e286ccc1f039ec562d96aa9",
+      "timestamp": "2026-12-18T04:45:17Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: Dev-gu/Riptide",
+      "message": "Riptide 1.15.1 — Dev-gu/Riptide",
+      "url": "https://github.com/Dev-gu/Riptide/releases/tag/v1.15.1",
+      "externalId": "tag:github.com,2008:Repository/1489457024/v1.15.1",
+      "notify": true,
+      "detectedAt": "2026-12-18T07:15:59Z"
+    },
+    {
+      "id": "5ca2b442e071bbc31c4da674",
+      "timestamp": "2026-12-18T04:18:32Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: Dev-gu/Riptide",
+      "message": "Riptide 1.15.0 — Dev-gu/Riptide",
+      "url": "https://github.com/Dev-gu/Riptide/releases/tag/v1.15.0",
+      "externalId": "tag:github.com,2008:Repository/1489457024/v1.15.0",
+      "notify": true,
+      "detectedAt": "2026-12-18T07:15:59Z"
+    },
+    {
+      "id": "6a41d9cca17a4b23d53f5f0d",
+      "timestamp": "2026-12-18T03:38:17Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: Dev-gu/Riptide",
+      "message": "Riptide 1.14.1 — Dev-gu/Riptide",
+      "url": "https://github.com/Dev-gu/Riptide/releases/tag/v1.14.1",
+      "externalId": "tag:github.com,2008:Repository/1489457024/v1.14.1",
+      "notify": true,
+      "detectedAt": "2026-12-18T07:15:59Z"
+    },
+    {
+      "id": "81bd354531d9c771faec0b85",
+      "timestamp": "2026-12-18T05:33:23Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: deuxdoom/FrameDoubler",
+      "message": "FrameDoubler v3.2.9 — deuxdoom/FrameDoubler",
+      "url": "https://github.com/deuxdoom/FrameDoubler/releases/tag/v3.2.9",
+      "externalId": "tag:github.com,2008:Repository/1456187989/v3.2.9",
+      "notify": true,
+      "detectedAt": "2026-12-18T07:15:59Z"
+    },
+    {
+      "id": "c1921045e921b970cd4e70f6",
+      "timestamp": "2026-12-18T07:10:37Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: Elw1ngL0ve/Tifa-V28-VODKA",
+      "message": "GTA6 Tifa V31.14.0 · Larp More Better v0.6.3 Universal — Elw1ngL0ve/Tifa-V28-VODKA",
+      "url": "https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/tag/v31.14.0-pc",
+      "externalId": "tag:github.com,2008:Repository/1494782841/v31.14.0-pc",
+      "notify": true,
+      "detectedAt": "2026-12-18T07:15:59Z"
+    },
+    {
+      "id": "67fe159d12cfa8b0d6197e34",
+      "timestamp": "2026-12-18T05:13:27Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: Elw1ngL0ve/Tifa-V28-VODKA",
+      "message": "GTA6 Tifa V31.13.1 · 高清双模式与自动更新 | VODKA + LarpCity — Elw1ngL0ve/Tifa-V28-VODKA",
+      "url": "https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/tag/v31.13.1-pc",
+      "externalId": "tag:github.com,2008:Repository/1494782841/v31.13.1-pc",
+      "notify": true,
+      "detectedAt": "2026-12-18T07:15:59Z"
+    },
+    {
+      "id": "ed098dcb097fba162dd020a4",
+      "timestamp": "2026-12-18T07:15:59Z",
+      "source": "portwatch",
+      "category": "portRanking",
+      "title": "Atualização do ranking PortWatch VI",
+      "message": "Novo líder: vodka (antes: victory-bogdy)\nvodka: 92.3% → 92.6%\nvodka: posição 2 → 1\nvictory-bogdy: 92.8% → 92.4%\nvictory-bogdy: posição 1 → 2\nEntrou no ranking: larp-more-better (90.0%)\nDarlingLucia: 90.0% → 89.9%\nDarlingLucia: posição 4 → 5\nlarp-amd: posição 5 → 6\nclancy-larp: 89.0% → 87.7%\nclancy-larp: posição 6 → 8\nLarpCity: posição 8 → 9\nKelvaroq: 86.1% → 86.0%\nKelvaroq: posição 9 → 10\nyotikz: 85.3% → 86.0%\nyotikz: posição 10 → 11\nkestrel-next: 41.0% → 41.1%\nkestrel-next: posição 11 → 12\nVIctory-xmem: posição 12 → 13\nGimmzy: posição 13 → 14",
+      "url": "https://portwatch-vi.xyz/",
+      "externalId": "d844bca8bb84f799cf76ad1952a436f3d4e8087b22f942ad8f6e40428247a02b",
+      "notify": true
+    },
+    {
+      "id": "0eb4a083872f049e9f7f22fc",
+      "timestamp": "2026-12-18T07:15:59Z",
+      "source": "portwatch",
+      "category": "portGeneral",
+      "title": "Novo progresso PortWatch VI",
+      "message": "Último registro (vodka): 92.8% → 92.6%",
+      "url": "https://portwatch-vi.xyz/",
+      "externalId": "latest-portwatch-lab:92.8:92.6:vodka",
       "notify": true
     }
   ],
