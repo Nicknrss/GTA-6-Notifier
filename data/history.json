@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-12-19T01:36:45Z",
+  "lastUpdated": "2026-12-19T06:57:32Z",
   "events": [
     {
       "category": "githubRelease",
@@ -23611,6 +23611,89 @@
       "message": "Último registro (PengVIn): 95.8% → 98.0%",
       "url": "https://portwatch-vi.xyz/",
       "externalId": "latest-portwatch-lab:95.8:98.0:PengVIn",
+      "notify": true
+    },
+    {
+      "id": "557bb7e95e8ebc08d801e908",
+      "timestamp": "2026-12-19T06:54:15Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: 0x000NULL/vicehook",
+      "message": "v0.20.0 — 0x000NULL/vicehook",
+      "url": "https://github.com/0x000NULL/vicehook/releases/tag/v0.20.0",
+      "externalId": "tag:github.com,2008:Repository/1478483229/v0.20.0",
+      "notify": true,
+      "detectedAt": "2026-12-19T06:57:32Z"
+    },
+    {
+      "id": "99bf33c4f484137cb3cddcec",
+      "timestamp": "2026-12-19T03:55:28Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: 0x000NULL/vicehook",
+      "message": "ViceHook 0.19.0 — 0x000NULL/vicehook",
+      "url": "https://github.com/0x000NULL/vicehook/releases/tag/v0.19.0",
+      "externalId": "tag:github.com,2008:Repository/1478483229/v0.19.0",
+      "notify": true,
+      "detectedAt": "2026-12-19T06:57:32Z"
+    },
+    {
+      "id": "569884235c036040d1ab4996",
+      "timestamp": "2026-12-19T03:14:15Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: AismelMult/paddock",
+      "message": "Paddock 0.31.0 — AismelMult/paddock",
+      "url": "https://github.com/AismelMult/paddock/releases/tag/v0.31.0",
+      "externalId": "tag:github.com,2008:Repository/1501273863/v0.31.0",
+      "notify": true,
+      "detectedAt": "2026-12-19T06:57:32Z"
+    },
+    {
+      "id": "f5c1e55b4fc02866658ed582",
+      "timestamp": "2026-12-19T01:50:43Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: dliedke/gta6master-vodka",
+      "message": "GTAVI Master for vodka 2026-12-18 — dliedke/gta6master-vodka",
+      "url": "https://github.com/dliedke/gta6master-vodka/releases/tag/2026-12-18",
+      "externalId": "tag:github.com,2008:Repository/1490570276/2026-12-18",
+      "notify": true,
+      "detectedAt": "2026-12-19T06:57:32Z"
+    },
+    {
+      "id": "afece45d15ca592f4c54431e",
+      "timestamp": "2026-12-19T06:55:53Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: Elw1ngL0ve/Tifa-V28-VODKA",
+      "message": "GTA6 Tifa V31.14.4 · VODKA 0.8.1 — Elw1ngL0ve/Tifa-V28-VODKA",
+      "url": "https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/tag/v31.14.4-pc",
+      "externalId": "tag:github.com,2008:Repository/1494782841/v31.14.4-pc",
+      "notify": true,
+      "detectedAt": "2026-12-19T06:57:32Z"
+    },
+    {
+      "id": "9f24c646162bf8737bc824f4",
+      "timestamp": "2026-12-19T05:59:55Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: ImagicTheMonkey/ImagicTheLauncher-releases",
+      "message": "ImagicTheLauncher v0.1.1 — ImagicTheMonkey/ImagicTheLauncher-releases",
+      "url": "https://github.com/ImagicTheMonkey/ImagicTheLauncher-releases/releases/tag/launcher-v0.1.1",
+      "externalId": "tag:github.com,2008:Repository/1502311498/launcher-v0.1.1",
+      "notify": true,
+      "detectedAt": "2026-12-19T06:57:32Z"
+    },
+    {
+      "id": "df4f2dcbc0c5be718db82cae",
+      "timestamp": "2026-12-19T06:57:32Z",
+      "source": "portwatch",
+      "category": "portRanking",
+      "title": "Atualização do ranking PortWatch VI",
+      "message": "vodka: 92.9% → 93.1%\nvictory-bogdy: 91.6% → 92.4%\nvictory-bogdy: posição 4 → 3\nvodka-rdna: 92.2% → 91.8%\nvodka-rdna: posição 3 → 4\nlarp-more-better: 90.8% → 91.6%\nDarlingLucia: 88.8% → 90.3%\nDarlingLucia: posição 7 → 6\nlarp-amd: 89.9% → 90.1%\nlarp-amd: posição 6 → 7\nkestrel-next: 86.6% → 85.9%\nkestrel-next: posição 11 → 8\nLarpCity: 87.3% → 85.8%\nLarpCity: posição 8 → 9\nyotikz: 85.2% → 85.8%\nyotikz: posição 13 → 10\nKelvaroq: 85.4% → 85.3%\nKelvaroq: posição 12 → 11\nReVive: 87.3% → 85.1%\nReVive: posição 9 → 12\nGimmzy: posição 14 → 13\nclancy-larp: 87.0% → 30.0%\nclancy-larp: posição 10 → 14",
+      "url": "https://portwatch-vi.xyz/",
+      "externalId": "13eaf6d674c32e8d8eeb298dbd641f7a5f57f2885c16871aa07a48c07c46d5cd",
       "notify": true
     }
   ],
