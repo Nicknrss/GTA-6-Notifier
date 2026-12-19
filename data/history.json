@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-12-19T17:34:36Z",
+  "lastUpdated": "2026-12-19T20:30:01Z",
   "events": [
     {
       "category": "githubRelease",
@@ -24158,6 +24158,125 @@
       "message": "Último registro (PengVIn): 97.2% → 96.9%",
       "url": "https://portwatch-vi.xyz/",
       "externalId": "latest-portwatch-lab:97.2:96.9:PengVIn",
+      "notify": true
+    },
+    {
+      "id": "a18aeb82dbc6fa9c71da2f5f",
+      "timestamp": "2026-12-19T18:53:33Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: 0x000NULL/vicehook",
+      "message": "ViceHook 0.21.1 — 0x000NULL/vicehook",
+      "url": "https://github.com/0x000NULL/vicehook/releases/tag/v0.21.1",
+      "externalId": "tag:github.com,2008:Repository/1478483229/v0.21.1",
+      "notify": true,
+      "detectedAt": "2026-12-19T20:30:01Z"
+    },
+    {
+      "id": "ad6dda2bcdf7a5b647cf136a",
+      "timestamp": "2026-12-19T20:18:54Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: apxllxz/Aetos",
+      "message": "aetos-1.9.8 — apxllxz/Aetos",
+      "url": "https://github.com/apxllxz/Aetos/releases/tag/aetos-1.9.8",
+      "externalId": "tag:github.com,2008:Repository/1493911851/aetos-1.9.8",
+      "notify": true,
+      "detectedAt": "2026-12-19T20:30:01Z"
+    },
+    {
+      "id": "e25a688a680ce1df8b1ee4d3",
+      "timestamp": "2026-12-19T18:09:03Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: apxllxz/Aetos",
+      "message": "Aetos 1.9.7 — portes experimentais do PengVIN — apxllxz/Aetos",
+      "url": "https://github.com/apxllxz/Aetos/releases/tag/aetos-1.9.7",
+      "externalId": "tag:github.com,2008:Repository/1493911851/aetos-1.9.7",
+      "notify": true,
+      "detectedAt": "2026-12-19T20:30:01Z"
+    },
+    {
+      "id": "849ed923f6976f221a108144",
+      "timestamp": "2026-12-19T19:35:01Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: BattleOnTheRock/VINCO",
+      "message": "VINCØ 0.5.2 — BattleOnTheRock/VINCO",
+      "url": "https://github.com/BattleOnTheRock/VINCO/releases/tag/v0.5.2",
+      "externalId": "tag:github.com,2008:Repository/1495628663/v0.5.2",
+      "notify": true,
+      "detectedAt": "2026-12-19T20:30:01Z"
+    },
+    {
+      "id": "a036c53deb3f49f8b0a8f221",
+      "timestamp": "2026-12-19T19:06:59Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: BattleOnTheRock/VINCO",
+      "message": "VINCØ 0.5.1 — BattleOnTheRock/VINCO",
+      "url": "https://github.com/BattleOnTheRock/VINCO/releases/tag/v0.5.1",
+      "externalId": "tag:github.com,2008:Repository/1495628663/v0.5.1",
+      "notify": true,
+      "detectedAt": "2026-12-19T20:30:01Z"
+    },
+    {
+      "id": "159f7724016920fa98c22efa",
+      "timestamp": "2026-12-19T17:36:43Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: BattleOnTheRock/VINCO",
+      "message": "VINCØ 0.5.0 — BattleOnTheRock/VINCO",
+      "url": "https://github.com/BattleOnTheRock/VINCO/releases/tag/v0.5.0",
+      "externalId": "tag:github.com,2008:Repository/1495628663/v0.5.0",
+      "notify": true,
+      "detectedAt": "2026-12-19T20:30:01Z"
+    },
+    {
+      "id": "76c3abab987337edf0140a92",
+      "timestamp": "2026-12-19T19:53:35Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: CheatoOfficial/pascalvodka",
+      "message": "PascalVODKA 0.9.9 - legacy CPU fix: baseline d3d12.dll mesh proxy (no BMI2 shlx) — CheatoOfficial/pascalvodka",
+      "url": "https://github.com/CheatoOfficial/pascalvodka/releases/tag/v0.9.9",
+      "externalId": "tag:github.com,2008:Repository/1492542631/v0.9.9",
+      "notify": true,
+      "detectedAt": "2026-12-19T20:30:01Z"
+    },
+    {
+      "id": "798cc6d302c4350939f8f075",
+      "timestamp": "2026-12-19T18:41:01Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: cipriansimion2584-cmyk/gta6-ro",
+      "message": "GTA VI in Romana v1.27 — Instalare Selectiva (7 Categorii) — cipriansimion2584-cmyk/gta6-ro",
+      "url": "https://github.com/cipriansimion2584-cmyk/gta6-ro/releases/tag/v1.27",
+      "externalId": "tag:github.com,2008:Repository/1498325721/v1.27",
+      "notify": true,
+      "detectedAt": "2026-12-19T20:30:01Z"
+    },
+    {
+      "id": "92073990984e6ebeaa0d8da5",
+      "timestamp": "2026-12-19T18:02:12Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: Elgeryy1/ocaso",
+      "message": "Ocaso 4.0.4 (beta) — Elgeryy1/ocaso",
+      "url": "https://github.com/Elgeryy1/ocaso/releases/tag/v4.0.4",
+      "externalId": "tag:github.com,2008:Repository/1491702895/v4.0.4",
+      "notify": true,
+      "detectedAt": "2026-12-19T20:30:01Z"
+    },
+    {
+      "id": "5c3c275fcddb7cb42e84734e",
+      "timestamp": "2026-12-19T20:30:01Z",
+      "source": "portwatch",
+      "category": "portRanking",
+      "title": "Atualização do ranking PortWatch VI",
+      "message": "larp-more-better: posição 3 → 2\nvodka: 93.6% → 93.4%\nvodka: posição 2 → 3\nvictory-bogdy: 93.1% → 93.4%\nvodka-rdna: 92.4% → 92.1%\nDarlingLucia: 90.8% → 90.7%\nlarp-amd: 90.3% → 90.6%\nReVive: 85.9% → 85.8%\nReVive: posição 9 → 8\nLarpCity: posição 10 → 9\nKelvaroq: posição 11 → 10\nkestrel-next: 41.5% → 41.2%\nkestrel-next: posição 12 → 11\nGimmzy: posição 13 → 12\nyotikz: 86.2% → 30.0%\nyotikz: posição 8 → 13",
+      "url": "https://portwatch-vi.xyz/",
+      "externalId": "546c3d1143c5c972562b9b5e6efcf88a0aec32850d411987b8c4ada2678baa63",
       "notify": true
     }
   ],
