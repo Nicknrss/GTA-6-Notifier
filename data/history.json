@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-12-19T06:57:32Z",
+  "lastUpdated": "2026-12-19T13:03:14Z",
   "events": [
     {
       "category": "githubRelease",
@@ -23694,6 +23694,100 @@
       "message": "vodka: 92.9% → 93.1%\nvictory-bogdy: 91.6% → 92.4%\nvictory-bogdy: posição 4 → 3\nvodka-rdna: 92.2% → 91.8%\nvodka-rdna: posição 3 → 4\nlarp-more-better: 90.8% → 91.6%\nDarlingLucia: 88.8% → 90.3%\nDarlingLucia: posição 7 → 6\nlarp-amd: 89.9% → 90.1%\nlarp-amd: posição 6 → 7\nkestrel-next: 86.6% → 85.9%\nkestrel-next: posição 11 → 8\nLarpCity: 87.3% → 85.8%\nLarpCity: posição 8 → 9\nyotikz: 85.2% → 85.8%\nyotikz: posição 13 → 10\nKelvaroq: 85.4% → 85.3%\nKelvaroq: posição 12 → 11\nReVive: 87.3% → 85.1%\nReVive: posição 9 → 12\nGimmzy: posição 14 → 13\nclancy-larp: 87.0% → 30.0%\nclancy-larp: posição 10 → 14",
       "url": "https://portwatch-vi.xyz/",
       "externalId": "13eaf6d674c32e8d8eeb298dbd641f7a5f57f2885c16871aa07a48c07c46d5cd",
+      "notify": true
+    },
+    {
+      "id": "60d0b0570cbc108fe87c454c",
+      "timestamp": "2026-12-19T07:59:47Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: CaullenOmdahl/Boxon",
+      "message": "Boxon 0.17.6 — CaullenOmdahl/Boxon",
+      "url": "https://github.com/CaullenOmdahl/Boxon/releases/tag/v0.17.6",
+      "externalId": "tag:github.com,2008:Repository/1476051748/v0.17.6",
+      "notify": true,
+      "detectedAt": "2026-12-19T13:03:14Z"
+    },
+    {
+      "id": "270072a1ceb19021d455160a",
+      "timestamp": "2026-12-19T12:49:05Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: cipriansimion2584-cmyk/gta6-ro",
+      "message": "GTA VI in Romana v1.24 — Fix Crash & Confirmare Finala Garantata — cipriansimion2584-cmyk/gta6-ro",
+      "url": "https://github.com/cipriansimion2584-cmyk/gta6-ro/releases/tag/v1.24",
+      "externalId": "tag:github.com,2008:Repository/1498325721/v1.24",
+      "notify": true,
+      "detectedAt": "2026-12-19T13:03:14Z"
+    },
+    {
+      "id": "87a7b72cfda51f37dc156772",
+      "timestamp": "2026-12-19T12:42:12Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: cipriansimion2584-cmyk/gta6-ro",
+      "message": "v1.23 — cipriansimion2584-cmyk/gta6-ro",
+      "url": "https://github.com/cipriansimion2584-cmyk/gta6-ro/releases/tag/v1.23",
+      "externalId": "tag:github.com,2008:Repository/1498325721/v1.23",
+      "notify": true,
+      "detectedAt": "2026-12-19T13:03:14Z"
+    },
+    {
+      "id": "59cfe99948278e8b9e7b85f9",
+      "timestamp": "2026-12-19T11:51:17Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: cgz12345/larp-nomesh-patch",
+      "message": "Vodka Legacy v0.8.9 — Vodka 0.8.1 integration — cgz12345/larp-nomesh-patch",
+      "url": "https://github.com/cgz12345/vodka-legacy/releases/tag/v0.8.9",
+      "externalId": "tag:github.com,2008:Repository/1484548713/v0.8.9",
+      "notify": true,
+      "detectedAt": "2026-12-19T13:03:14Z"
+    },
+    {
+      "id": "7488199cb8684fce4f267a81",
+      "timestamp": "2026-12-19T09:47:23Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: CheatoOfficial/pascalvodka",
+      "message": "PascalVODKA 0.9.6 - launcher lighting switch, MVFG cleanup, diagnostics fixes — CheatoOfficial/pascalvodka",
+      "url": "https://github.com/CheatoOfficial/pascalvodka/releases/tag/v0.9.6",
+      "externalId": "tag:github.com,2008:Repository/1492542631/v0.9.6",
+      "notify": true,
+      "detectedAt": "2026-12-19T13:03:14Z"
+    },
+    {
+      "id": "ede75f2006367c17d1095af7",
+      "timestamp": "2026-12-19T12:32:30Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: deuxdoom/FrameDoubler",
+      "message": "FrameDoubler v3.2.10 — deuxdoom/FrameDoubler",
+      "url": "https://github.com/deuxdoom/FrameDoubler/releases/tag/v3.2.10",
+      "externalId": "tag:github.com,2008:Repository/1456187989/v3.2.10",
+      "notify": true,
+      "detectedAt": "2026-12-19T13:03:14Z"
+    },
+    {
+      "id": "67ff9c14d30615f95d53af44",
+      "timestamp": "2026-12-19T13:03:14Z",
+      "source": "portwatch",
+      "category": "portRanking",
+      "title": "Atualização do ranking PortWatch VI",
+      "message": "PengVIn: 98.0% → 97.2%\nvodka: 93.1% → 93.3%\nvictory-bogdy: 92.4% → 92.7%\nlarp-more-better: 91.6% → 92.7%\nlarp-more-better: posição 5 → 4\nvodka-rdna: 91.8% → 92.2%\nvodka-rdna: posição 4 → 5\nyotikz: 85.8% → 85.9%\nyotikz: posição 10 → 8\nKelvaroq: 85.3% → 85.6%\nKelvaroq: posição 11 → 10\nkestrel-next: 85.9% → 85.6%\nkestrel-next: posição 8 → 11\nReVive: 85.1% → 84.6%\nclancy-larp: 30.0% → 43.3%\nclancy-larp: posição 14 → 13\nGimmzy: posição 13 → 14",
+      "url": "https://portwatch-vi.xyz/",
+      "externalId": "41c3d11d76b4c33d2baa187a785e8b37aff2aa67ddb6773cff64cb1807909ac4",
+      "notify": true
+    },
+    {
+      "id": "1b96ba8bbc89ae9ff14e0307",
+      "timestamp": "2026-12-19T13:03:14Z",
+      "source": "portwatch",
+      "category": "portGeneral",
+      "title": "Novo progresso PortWatch VI",
+      "message": "Último registro (PengVIn): 98.0% → 97.2%",
+      "url": "https://portwatch-vi.xyz/",
+      "externalId": "latest-portwatch-lab:98.0:97.2:PengVIn",
       "notify": true
     }
   ],
