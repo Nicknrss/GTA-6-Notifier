@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-12-19T23:25:05Z",
+  "lastUpdated": "2026-12-20T02:09:36Z",
   "events": [
     {
       "category": "githubRelease",
@@ -24432,6 +24432,41 @@
       "message": "larp-more-better: 93.5% → 93.6%\nvodka-rdna: posição 5 → 4\nlarp-amd: posição 7 → 5\nEntrou no ranking: larpcity (90.6%)\nDarlingLucia: 90.7% → 90.2%\nDarlingLucia: posição 6 → 7\nLarpCity: posição 9 → 8\nReVive: 85.8% → 85.4%\nReVive: posição 8 → 9\nJustCity: 0.0% → 3.0%\nSaiu do ranking: victory-bogdy",
       "url": "https://portwatch-vi.xyz/",
       "externalId": "36c0e61f8aa5f9771fd630e0a273392fd8e928dc5c7df5bd20ae7aca2611dfad",
+      "notify": true
+    },
+    {
+      "id": "3dbf5b0d42bb302dcc8a1748",
+      "timestamp": "2026-12-20T01:49:07Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: 0x000NULL/vicehook",
+      "message": "ViceHook 0.25.0 — 0x000NULL/vicehook",
+      "url": "https://github.com/0x000NULL/vicehook/releases/tag/v0.25.0",
+      "externalId": "tag:github.com,2008:Repository/1478483229/v0.25.0",
+      "notify": true,
+      "detectedAt": "2026-12-20T02:09:36Z"
+    },
+    {
+      "id": "5f70a88b2f058359ca338461",
+      "timestamp": "2026-12-20T01:49:09Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: 0x000NULL/vicehook",
+      "message": "ViceHook 0.24.0 — 0x000NULL/vicehook",
+      "url": "https://github.com/0x000NULL/vicehook/releases/tag/v0.24.0",
+      "externalId": "tag:github.com,2008:Repository/1478483229/v0.24.0",
+      "notify": true,
+      "detectedAt": "2026-12-20T02:09:36Z"
+    },
+    {
+      "id": "3c01df4f5eaf522496bd44e3",
+      "timestamp": "2026-12-20T02:09:36Z",
+      "source": "portwatch",
+      "category": "portRanking",
+      "title": "Atualização do ranking PortWatch VI",
+      "message": "larp-more-better: 93.6% → 93.7%\nvodka: 93.4% → 93.5%\nEntrou no ranking: victory-bogdy (93.2%)\nvodka-rdna: 92.1% → 92.4%\nvodka-rdna: posição 4 → 5\nlarp-amd: posição 5 → 6\nDarlingLucia: 90.2% → 90.1%\nLarpCity: 85.6% → 85.5%\nKelvaroq: 85.3% → 85.0%\nKelvaroq: posição 10 → 9\nReVive: 85.4% → 84.8%\nReVive: posição 9 → 10\nGimmzy: posição 12 → 11\nyotikz: posição 13 → 12\nclancy-larp: posição 14 → 13\nkestrel-next: 41.2% → 30.0%\nkestrel-next: posição 11 → 14\nSaiu do ranking: larpcity",
+      "url": "https://portwatch-vi.xyz/",
+      "externalId": "9c30360f0b29a06b303c2afd3638fb56a90371481d0a53151f3ceb2a007ba97a",
       "notify": true
     }
   ],
