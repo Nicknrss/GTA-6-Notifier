@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-12-20T02:09:36Z",
-  "currentProgress": 96.9,
+  "lastUpdated": "2026-12-20T08:09:57Z",
+  "currentProgress": 97.2,
   "highestRecorded": 98.0,
   "history": [
     {
@@ -302,6 +302,12 @@
       "timestamp": "2026-12-19T17:34:36Z",
       "label": "PengVIn",
       "value": 96.9,
+      "method": "portwatch-lab-community-ranking"
+    },
+    {
+      "timestamp": "2026-12-20T08:09:57Z",
+      "label": "PengVIn",
+      "value": 97.2,
       "method": "portwatch-lab-community-ranking"
     }
   ],
