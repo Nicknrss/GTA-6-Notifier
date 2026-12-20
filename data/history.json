@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-12-20T18:47:35Z",
+  "lastUpdated": "2026-12-20T21:58:19Z",
   "events": [
     {
       "category": "githubRelease",
@@ -25099,6 +25099,89 @@
       "message": "victory-bogdy: 93.4% → 93.8%\nvictory-bogdy: posição 3 → 2\nvodka: 93.6% → 93.7%\nvodka: posição 2 → 3\nlarp-amd: 90.3% → 90.1%\nclancy-larp: 41.8% → 86.9%\nclancy-larp: posição 11 → 8\nReVive: 86.2% → 86.1%\nReVive: posição 8 → 9\nLarpCity: 85.7% → 85.6%\nLarpCity: posição 9 → 10\nKelvaroq: posição 10 → 11",
       "url": "https://portwatch-vi.xyz/",
       "externalId": "a84040dab03d31ecc6bbaf22a1e683d31a2c990013967fef46118c1ea5830837",
+      "notify": true
+    },
+    {
+      "id": "659d358da96282c89400920a",
+      "timestamp": "2026-12-20T20:49:32Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: 0x000NULL/vicerpf",
+      "message": "v0.8.4 — 0x000NULL/vicerpf",
+      "url": "https://github.com/0x000NULL/vicerpf/releases/tag/v0.8.4",
+      "externalId": "tag:github.com,2008:Repository/1479731368/v0.8.4",
+      "notify": true,
+      "detectedAt": "2026-12-20T21:58:19Z"
+    },
+    {
+      "id": "8629c4dcec743c9fd81bdf9e",
+      "timestamp": "2026-12-20T19:34:46Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: bcortezf/VI-MP",
+      "message": "VI:MP v0.3.6-beta.5 — bcortezf/VI-MP",
+      "url": "https://github.com/VI-MP/VI-MP/releases/tag/v0.3.6-beta.5",
+      "externalId": "tag:github.com,2008:Repository/1490748765/v0.3.6-beta.5",
+      "notify": true,
+      "detectedAt": "2026-12-20T21:58:19Z"
+    },
+    {
+      "id": "615c5eaf421046df3ed35132",
+      "timestamp": "2026-12-20T20:45:00Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: Dathinel/victory-4gb",
+      "message": "VIctory 4 GB · Dathi K (experimental, fewer stalls, visual defects remain) — Dathinel/victory-4gb",
+      "url": "https://github.com/Dathinel/victory-4gb/releases/tag/4gb-2026-12-20-queue-preview",
+      "externalId": "tag:github.com,2008:Repository/1473327478/4gb-2026-12-20-queue-preview",
+      "notify": true,
+      "detectedAt": "2026-12-20T21:58:19Z"
+    },
+    {
+      "id": "88f7dc7e84285f56a9f4f0e2",
+      "timestamp": "2026-12-20T19:47:37Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: DVS-code/Vice-City-Studio",
+      "message": "Vice City Studio 0.6.1 — DVS-code/Vice-City-Studio",
+      "url": "https://github.com/DVS-code/Vice-City-Studio/releases/tag/v0.6.1",
+      "externalId": "tag:github.com,2008:Repository/1494567405/v0.6.1",
+      "notify": true,
+      "detectedAt": "2026-12-20T21:58:19Z"
+    },
+    {
+      "id": "c00cc114d8f4d8401e68f702",
+      "timestamp": "2026-12-20T20:48:00Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: fixafail/Legend",
+      "message": "Legend v0.4.1 — Ray Reconstruction (Experimental) & Safer Endings — fixafail/Legend",
+      "url": "https://github.com/fixafail/Legend/releases/tag/v0.4.1",
+      "externalId": "tag:github.com,2008:Repository/1491879316/v0.4.1",
+      "notify": true,
+      "detectedAt": "2026-12-20T21:58:19Z"
+    },
+    {
+      "id": "6389b38f37a37e46c99d80eb",
+      "timestamp": "2026-12-20T19:54:52Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: gabeparra/gta6-phone-menu",
+      "message": "GTA VI Phone Menu v0.3 (public test build) — gabeparra/gta6-phone-menu",
+      "url": "https://github.com/gabeparra/gta6-phone-menu/releases/tag/v0.3",
+      "externalId": "tag:github.com,2008:Repository/1492177466/v0.3",
+      "notify": true,
+      "detectedAt": "2026-12-20T21:58:19Z"
+    },
+    {
+      "id": "d988aff1e13e7c00734d2c03",
+      "timestamp": "2026-12-20T21:58:19Z",
+      "source": "portwatch",
+      "category": "portRanking",
+      "title": "Atualização do ranking PortWatch VI",
+      "message": "vodka: 93.7% → 93.8%\nvodka: posição 3 → 2\nvictory-bogdy: 93.8% → 93.3%\nvictory-bogdy: posição 2 → 3\nvodka-rdna: 92.4% → 93.0%\nlarp-more-better: 92.3% → 92.5%\nDarlingLucia: 90.4% → 90.5%\nlarp-amd: 90.1% → 90.2%\nclancy-larp: 86.9% → 87.0%\nKelvaroq: 84.8% → 84.7%",
+      "url": "https://portwatch-vi.xyz/",
+      "externalId": "32fba869af0300f98fe4db4170ba9dd4bbb56df570ee2f3e8672590ebd848098",
       "notify": true
     }
   ],
