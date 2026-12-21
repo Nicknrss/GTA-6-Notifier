@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-12-20T21:58:19Z",
+  "lastUpdated": "2026-12-21T01:05:00Z",
   "events": [
     {
       "category": "githubRelease",
@@ -25182,6 +25182,101 @@
       "message": "vodka: 93.7% → 93.8%\nvodka: posição 3 → 2\nvictory-bogdy: 93.8% → 93.3%\nvictory-bogdy: posição 2 → 3\nvodka-rdna: 92.4% → 93.0%\nlarp-more-better: 92.3% → 92.5%\nDarlingLucia: 90.4% → 90.5%\nlarp-amd: 90.1% → 90.2%\nclancy-larp: 86.9% → 87.0%\nKelvaroq: 84.8% → 84.7%",
       "url": "https://portwatch-vi.xyz/",
       "externalId": "32fba869af0300f98fe4db4170ba9dd4bbb56df570ee2f3e8672590ebd848098",
+      "notify": true
+    },
+    {
+      "id": "b3c2a45959099731646bb97a",
+      "timestamp": "2026-12-20T22:30:17Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: 0x000NULL/vicerpf",
+      "message": "v0.8.5 — 0x000NULL/vicerpf",
+      "url": "https://github.com/0x000NULL/vicerpf/releases/tag/v0.8.5",
+      "externalId": "tag:github.com,2008:Repository/1479731368/v0.8.5",
+      "notify": true,
+      "detectedAt": "2026-12-21T01:05:00Z"
+    },
+    {
+      "id": "4af4aa5b96ade334a868dc8e",
+      "timestamp": "2026-12-21T00:18:03Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: CheatoOfficial/pascalvodka",
+      "message": "PascalVODKA 0.9.15 - ambient-live skip logging fix and benchmark docs — CheatoOfficial/pascalvodka",
+      "url": "https://github.com/CheatoOfficial/pascalvodka/releases/tag/v0.9.15",
+      "externalId": "tag:github.com,2008:Repository/1492542631/v0.9.15",
+      "notify": true,
+      "detectedAt": "2026-12-21T01:05:00Z"
+    },
+    {
+      "id": "8e11aca8f9a009fd6f39bfcc",
+      "timestamp": "2026-12-21T00:14:41Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: dcaldas01/Caldas",
+      "message": "Caldas 0.9.2 · Windows x64 — dcaldas01/Caldas",
+      "url": "https://github.com/dcaldas01/Caldas/releases/tag/v0.9.2",
+      "externalId": "tag:github.com,2008:Repository/1496635569/v0.9.2",
+      "notify": true,
+      "detectedAt": "2026-12-21T01:05:00Z"
+    },
+    {
+      "id": "ac1a0f8e49e18c10da7d1ffd",
+      "timestamp": "2026-12-21T00:03:45Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: dcaldas01/Caldas",
+      "message": "Caldas 0.9.1 · Windows x64 — dcaldas01/Caldas",
+      "url": "https://github.com/dcaldas01/Caldas/releases/tag/v0.9.1",
+      "externalId": "tag:github.com,2008:Repository/1496635569/v0.9.1",
+      "notify": true,
+      "detectedAt": "2026-12-21T01:05:00Z"
+    },
+    {
+      "id": "d57a7398a14349c2da0d4a39",
+      "timestamp": "2026-12-20T23:30:11Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: dcaldas01/Caldas",
+      "message": "Caldas 0.9.0 · Windows x64 — dcaldas01/Caldas",
+      "url": "https://github.com/dcaldas01/Caldas/releases/tag/v0.9.0",
+      "externalId": "tag:github.com,2008:Repository/1496635569/v0.9.0",
+      "notify": true,
+      "detectedAt": "2026-12-21T01:05:00Z"
+    },
+    {
+      "id": "639017b8d33515ab6d396b91",
+      "timestamp": "2026-12-21T00:38:17Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: dazacode/vilauncher",
+      "message": "VILauncher v2.5.5 — dazacode/vilauncher",
+      "url": "https://github.com/dazacode/vilauncher/releases/tag/v2.5.5",
+      "externalId": "tag:github.com,2008:Repository/1473835621/v2.5.5",
+      "notify": true,
+      "detectedAt": "2026-12-21T01:05:00Z"
+    },
+    {
+      "id": "c927626f653787883891a648",
+      "timestamp": "2026-12-20T22:13:03Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: DismalWraps/Palmline",
+      "message": "Palmline 2026.12.23 — DismalWraps/Palmline",
+      "url": "https://github.com/DismalWraps/Palmline/releases/tag/v2026.12.23",
+      "externalId": "tag:github.com,2008:Repository/1493240802/v2026.12.23",
+      "notify": true,
+      "detectedAt": "2026-12-21T01:05:00Z"
+    },
+    {
+      "id": "c3ec6db29e924ec429283da9",
+      "timestamp": "2026-12-21T01:05:00Z",
+      "source": "portwatch",
+      "category": "portRanking",
+      "title": "Atualização do ranking PortWatch VI",
+      "message": "vodka: 93.8% → 93.9%\nlarp-more-better: 92.5% → 93.3%\nlarp-more-better: posição 5 → 4\nvodka-rdna: posição 4 → 5\nDarlingLucia: 90.5% → 91.4%\nclancy-larp: 87.0% → 87.2%\nLarpCity: 85.6% → 86.2%\nLarpCity: posição 10 → 9\nReVive: 86.1% → 85.6%\nReVive: posição 9 → 10\nKelvaroq: 84.7% → 85.0%",
+      "url": "https://portwatch-vi.xyz/",
+      "externalId": "4277d8474f64449ad3d9979ff8d55eb327e3cdd7af8e29e8b003adf7a8510604",
       "notify": true
     }
   ],
