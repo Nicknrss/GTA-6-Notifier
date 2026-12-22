@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-12-22T04:05:41Z",
+  "lastUpdated": "2026-12-22T11:27:49Z",
   "events": [
     {
       "category": "githubRelease",
@@ -26185,6 +26185,137 @@
       "message": "larp-more-better: 95.3% → 95.6%\nvodka: 93.8% → 94.1%\nvodka-rdna: 93.3% → 92.9%\nReVive: 86.8% → 86.9%\nReVive: posição 10 → 9\nclancy-larp: 86.9% → 86.8%\nclancy-larp: posição 9 → 10\nKelvaroq: 85.1% → 85.2%\nkestrel-next: 64.9% → 65.7%\nyotikz: posição 15 → 14\nDarlingLucia: 41.9% → 30.0%\nDarlingLucia: posição 14 → 15",
       "url": "https://portwatch-vi.xyz/",
       "externalId": "6524b62883d98b381342fd883392c40efe456c0babf44d0169380a741b393e0b",
+      "notify": true
+    },
+    {
+      "id": "86ea955a9bf673703c2ac03c",
+      "timestamp": "2026-12-22T05:24:49Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: 0x000NULL/vicerpf",
+      "message": "v0.9.8 — 0x000NULL/vicerpf",
+      "url": "https://github.com/0x000NULL/vicerpf/releases/tag/v0.9.8",
+      "externalId": "tag:github.com,2008:Repository/1479731368/v0.9.8",
+      "notify": true,
+      "detectedAt": "2026-12-22T11:27:49Z"
+    },
+    {
+      "id": "cf0163e90c6a2f9dc9699df9",
+      "timestamp": "2026-12-22T10:42:51Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: Dev-gu/Riptide",
+      "message": "Riptide 1.20.6 — Dev-gu/Riptide",
+      "url": "https://github.com/Dev-gu/Riptide/releases/tag/v1.20.6",
+      "externalId": "tag:github.com,2008:Repository/1489457024/v1.20.6",
+      "notify": true,
+      "detectedAt": "2026-12-22T11:27:49Z"
+    },
+    {
+      "id": "54fdaddfe8f85e126d938ffc",
+      "timestamp": "2026-12-22T07:47:36Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: Dev-gu/Riptide",
+      "message": "Riptide 1.20.5 — Dev-gu/Riptide",
+      "url": "https://github.com/Dev-gu/Riptide/releases/tag/v1.20.5",
+      "externalId": "tag:github.com,2008:Repository/1489457024/v1.20.5",
+      "notify": true,
+      "detectedAt": "2026-12-22T11:27:49Z"
+    },
+    {
+      "id": "bb91b431a932934e90015069",
+      "timestamp": "2026-12-22T06:28:50Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: Dev-gu/Riptide",
+      "message": "Riptide 1.20.4 — Dev-gu/Riptide",
+      "url": "https://github.com/Dev-gu/Riptide/releases/tag/v1.20.4",
+      "externalId": "tag:github.com,2008:Repository/1489457024/v1.20.4",
+      "notify": true,
+      "detectedAt": "2026-12-22T11:27:49Z"
+    },
+    {
+      "id": "24a1be28c98e26dc62f82b0a",
+      "timestamp": "2026-12-22T09:20:30Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: Elw1ngL0ve/GTA6-Tifa-VODKA",
+      "message": "GTA6 Tifa 2.1.8 · VODKA 0.9.0 正式版适配 / Stable Support — Elw1ngL0ve/GTA6-Tifa-VODKA",
+      "url": "https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/tag/v2.1.8-pc",
+      "externalId": "tag:github.com,2008:Repository/1494782841/v2.1.8-pc",
+      "notify": true,
+      "detectedAt": "2026-12-22T11:27:49Z"
+    },
+    {
+      "id": "26b647e92b4f00edc3e7710a",
+      "timestamp": "2026-12-22T05:52:21Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: Elw1ngL0ve/GTA6-Tifa-VODKA",
+      "message": "GTA6 Tifa 2.1.7 · 杰森视角睫毛修复 / Companion Eyelashes · VODKA + LMB 0.8.1 — Elw1ngL0ve/GTA6-Tifa-VODKA",
+      "url": "https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/tag/v2.1.7-pc",
+      "externalId": "tag:github.com,2008:Repository/1494782841/v2.1.7-pc",
+      "notify": true,
+      "detectedAt": "2026-12-22T11:27:49Z"
+    },
+    {
+      "id": "5c487fc725aea241242f1a4a",
+      "timestamp": "2026-12-22T10:31:59Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: evaildev/vodka-evail",
+      "message": "Evail's DriveHUD v2.1.0: petrol, engine and nitrous on the Dashboard — evaildev/vodka-evail",
+      "url": "https://github.com/evaildev/vodka-evail/releases/tag/v2.1.0",
+      "externalId": "tag:github.com,2008:Repository/1497615640/v2.1.0",
+      "notify": true,
+      "detectedAt": "2026-12-22T11:27:49Z"
+    },
+    {
+      "id": "338d2231233b670998b95855",
+      "timestamp": "2026-12-22T04:24:41Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: FaZeBuns/IphoneMap",
+      "message": "IphoneMap v2.2.0 - in-game map zoom and phone sync — FaZeBuns/IphoneMap",
+      "url": "https://github.com/FaZeBuns/IphoneMap/releases/tag/v2.2.0",
+      "externalId": "tag:github.com,2008:Repository/1506213712/v2.2.0",
+      "notify": true,
+      "detectedAt": "2026-12-22T11:27:49Z"
+    },
+    {
+      "id": "92ac618227619d9c78f8e97c",
+      "timestamp": "2026-12-22T11:19:12Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: Fritix8477/leonida-patrol-fr",
+      "message": "v1.1.12-fr.3.35: FR.3.35 : version affichee sur le site — Fritix8477/leonida-patrol-fr",
+      "url": "https://github.com/Fritix8477/leonida-patrol-fr/releases/tag/v1.1.12-fr.3.35",
+      "externalId": "tag:github.com,2008:Repository/1499714039/v1.1.12-fr.3.35",
+      "notify": true,
+      "detectedAt": "2026-12-22T11:27:49Z"
+    },
+    {
+      "id": "c063f17bd70ea557243c904e",
+      "timestamp": "2026-12-22T04:08:51Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: GonzaCass/VicePorts",
+      "message": "Vice Ports v3.0.1 — GonzaCass/VicePorts",
+      "url": "https://github.com/GonzaCass/VicePorts/releases/tag/v3.0.1",
+      "externalId": "tag:github.com,2008:Repository/1495710522/v3.0.1",
+      "notify": true,
+      "detectedAt": "2026-12-22T11:27:49Z"
+    },
+    {
+      "id": "469964f25be5aa360f66d781",
+      "timestamp": "2026-12-22T11:27:49Z",
+      "source": "portwatch",
+      "category": "portRanking",
+      "title": "Atualização do ranking PortWatch VI",
+      "message": "larp-more-better: 95.6% → 95.3%\nvictory-bogdy: 93.6% → 93.8%\nvodka-rdna: 92.9% → 92.7%\nlarp-amd: 90.4% → 90.2%\nReVive: 86.9% → 87.1%\nReVive: posição 9 → 7\nLarpCity: 87.5% → 87.0%\nLarpCity: posição 7 → 8\nclancy-larp: 86.8% → 86.1%\nclancy-larp: posição 10 → 9\nKelvaroq: posição 11 → 10\nPalmline: 85.1% → 84.5%\nPalmline: posição 12 → 11\nyotikz: posição 14 → 12\nDarlingLucia: posição 15 → 13\nkestrel-next: 65.7% → 30.0%\nkestrel-next: posição 13 → 14\nGimmzy: posição 16 → 15\nVIctory-xmem: posição 17 → 16\nJustCity: posição 18 → 17\nSaiu do ranking: tequila",
+      "url": "https://portwatch-vi.xyz/",
+      "externalId": "1bcb34a0a97765b15fae8ccb8ca8ce337cf39eb0654e387cd8450ce36d73a990",
       "notify": true
     }
   ],
