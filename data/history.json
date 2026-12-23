@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-12-23T03:19:32Z",
+  "lastUpdated": "2026-12-23T10:31:03Z",
   "events": [
     {
       "category": "githubRelease",
@@ -27081,6 +27081,113 @@
       "message": "ReVive: 88.6% → 88.0%\nLarpCity: 87.4% → 86.8%\nKelvaroq: 86.6% → 86.5%\nclancy-larp: 85.7% → 85.6%\nEntrou no ranking: tequila (30.0%)\nkestrel-next: posição 12 → 13",
       "url": "https://portwatch-vi.xyz/",
       "externalId": "90f453481332b3211ba8bdf57e7324eb2651ddc32a5062f6e743e916d7003db7",
+      "notify": true
+    },
+    {
+      "id": "f4dc11962d5598a60bb09340",
+      "timestamp": "2026-12-23T08:14:38Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: 33noah3/nModMenu",
+      "message": "nModMenu v1.3 — 33noah3/nModMenu",
+      "url": "https://github.com/33noah3/nModMenu/releases/tag/v1.3",
+      "externalId": "tag:github.com,2008:Repository/1506895955/v1.3",
+      "notify": true,
+      "detectedAt": "2026-12-23T10:31:03Z"
+    },
+    {
+      "id": "7271abcfa35f0dcbc952ea38",
+      "timestamp": "2026-12-23T08:03:23Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: arshiatxd/miamiVice",
+      "message": "v1.2.1 — arshiatxd/miamiVice",
+      "url": "https://github.com/arshiatxd/miamiVice/releases/tag/v1.2.1",
+      "externalId": "tag:github.com,2008:Repository/1475098484/v1.2.1",
+      "notify": true,
+      "detectedAt": "2026-12-23T10:31:03Z"
+    },
+    {
+      "id": "0e8fab5e711429624b3e3681",
+      "timestamp": "2026-12-23T07:44:45Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: avalondrey/touches-azerty-gta6",
+      "message": "ZQSD VI | SafeBinds v1.0.1 — avalondrey/touches-azerty-gta6",
+      "url": "https://github.com/avalondrey/touches-azerty-gta6/releases/tag/v1.0.1",
+      "externalId": "tag:github.com,2008:Repository/1497987515/v1.0.1",
+      "notify": true,
+      "detectedAt": "2026-12-23T10:31:03Z"
+    },
+    {
+      "id": "cfba5b5d39dfb084c2534439",
+      "timestamp": "2026-12-23T06:37:40Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: CrumbleCode/aVIary",
+      "message": "aVIary 0.1.11 — CrumbleCode/aVIary",
+      "url": "https://github.com/CrumbleCode/aVIary/releases/tag/v0.1.11",
+      "externalId": "tag:github.com,2008:Repository/1493770758/v0.1.11",
+      "notify": true,
+      "detectedAt": "2026-12-23T10:31:03Z"
+    },
+    {
+      "id": "216c3b90bf9ada7292f66f25",
+      "timestamp": "2026-12-23T06:16:57Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: dachengzi6661/ViceWave",
+      "message": "Vice Wave v0.2.0 · Windows x64 — dachengzi6661/ViceWave",
+      "url": "https://github.com/dachengzi6661/ViceWave/releases/tag/v0.2.0",
+      "externalId": "tag:github.com,2008:Repository/1507160737/v0.2.0",
+      "notify": true,
+      "detectedAt": "2026-12-23T10:31:03Z"
+    },
+    {
+      "id": "1b782de15a1dbcaf8456e44f",
+      "timestamp": "2026-12-23T04:47:46Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: Dev-gu/Riptide",
+      "message": "Riptide 1.22.0 — Dev-gu/Riptide",
+      "url": "https://github.com/Dev-gu/Riptide/releases/tag/v1.22.0",
+      "externalId": "tag:github.com,2008:Repository/1489457024/v1.22.0",
+      "notify": true,
+      "detectedAt": "2026-12-23T10:31:03Z"
+    },
+    {
+      "id": "bd4411bc3c01e48bdfdeefee",
+      "timestamp": "2026-12-23T07:23:59Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: DVS-code/Vice-City-Studio",
+      "message": "v0.6.5 — DVS-code/Vice-City-Studio",
+      "url": "https://github.com/DVS-code/Vice-City-Studio/releases/tag/v0.6.5",
+      "externalId": "tag:github.com,2008:Repository/1494567405/v0.6.5",
+      "notify": true,
+      "detectedAt": "2026-12-23T10:31:03Z"
+    },
+    {
+      "id": "3f367f57637630d297cbbe4b",
+      "timestamp": "2026-12-23T10:24:44Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: evaildev/vodka-evail",
+      "message": "Evail's DriveHUD v2.1.2: works with overlays, and 4K fixes — evaildev/vodka-evail",
+      "url": "https://github.com/evaildev/vodka-evail/releases/tag/v2.1.2",
+      "externalId": "tag:github.com,2008:Repository/1497615640/v2.1.2",
+      "notify": true,
+      "detectedAt": "2026-12-23T10:31:03Z"
+    },
+    {
+      "id": "3573df347944c94d7af4a464",
+      "timestamp": "2026-12-23T10:31:03Z",
+      "source": "portwatch",
+      "category": "portRanking",
+      "title": "Atualização do ranking PortWatch VI",
+      "message": "larp-more-better: 95.1% → 94.9%\nvodka: 94.1% → 94.0%\nvictory-bogdy: 94.1% → 93.3%\nReVive: 88.0% → 88.2%\nLarpCity: 86.8% → 86.6%\nKelvaroq: 86.5% → 86.4%\nclancy-larp: 85.6% → 85.7%\nDarlingLucia: 30.0% → 41.9%\nDarlingLucia: posição 11 → 10\nyotikz: posição 10 → 11",
+      "url": "https://portwatch-vi.xyz/",
+      "externalId": "339a638c8e006f97d6dcce101bbe24a055eae8227c09651a850a65339f9dc0de",
       "notify": true
     }
   ],
