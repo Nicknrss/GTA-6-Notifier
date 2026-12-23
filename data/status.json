@@ -1,25 +1,25 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "2026-12-23T17:32:10Z",
-  "monitorStartedAt": "2026-12-23T17:31:50Z",
-  "monitorCompletedAt": "2026-12-23T17:32:10Z",
-  "repositories": 1324,
-  "releases": 4100,
-  "historyEvents": 2266,
-  "githubLastUpdated": "2026-12-23T17:31:50Z",
-  "historyLastUpdated": "2026-12-23T17:31:50Z",
-  "portwatchLastUpdated": "2026-12-23T17:31:50Z",
-  "portwatchSourceUpdatedAt": "2026-12-23T17:22:21.615Z",
+  "dataVersion": "2026-12-23T22:08:18Z",
+  "monitorStartedAt": "2026-12-23T22:07:56Z",
+  "monitorCompletedAt": "2026-12-23T22:08:18Z",
+  "repositories": 1336,
+  "releases": 4116,
+  "historyEvents": 2273,
+  "githubLastUpdated": "2026-12-23T22:07:56Z",
+  "historyLastUpdated": "2026-12-23T22:07:56Z",
+  "portwatchLastUpdated": "2026-12-23T22:07:56Z",
+  "portwatchSourceUpdatedAt": "2026-12-23T22:07:25.643Z",
   "sources": {
     "github": {
       "ok": true,
-      "checked": 1324
+      "checked": 1336
     },
     "portwatch": {
       "ok": true,
       "error": null,
       "trackerError": null,
-      "communityUpdatedAt": "2026-12-23T17:22:21.615Z"
+      "communityUpdatedAt": "2026-12-23T22:07:25.643Z"
     },
     "vilauncherLibrary": {
       "ok": true,

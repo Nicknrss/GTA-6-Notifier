@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-12-23T17:31:50Z",
+  "lastUpdated": "2026-12-23T22:07:56Z",
   "events": [
     {
       "category": "githubRelease",
@@ -27379,6 +27379,88 @@
       "message": "victory-bogdy: 93.3% → 94.1%\nvictory-bogdy: posição 4 → 2\nlarp-more-better: 94.9% → 93.9%\nlarp-more-better: posição 2 → 3\nvodka: 94.0% → 93.7%\nvodka: posição 3 → 4\nvodka-rdna: 92.4% → 92.2%\nDarlingLucia: 41.9% → 90.7%\nDarlingLucia: posição 10 → 6\ntequila: 30.0% → 89.8%\ntequila: posição 12 → 7\nReVive: 88.2% → 87.8%\nReVive: posição 6 → 8\nLarpCity: posição 7 → 9\nKelvaroq: posição 8 → 10\nclancy-larp: 85.7% → 85.8%\nclancy-larp: posição 9 → 11\nyotikz: posição 11 → 12",
       "url": "https://portwatch-vi.xyz/",
       "externalId": "36efcd64c28ea513e0ceb78bf1eab5752a59635be86a0fa0b376fb328eb0a486",
+      "notify": true
+    },
+    {
+      "id": "49663f83a51f3caacfb6f1fc",
+      "timestamp": "2026-12-23T19:26:43Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: APOTHEKKER/GrandTheftMenu",
+      "message": "GTM [v0.9.5] – PS5 & PC (XBOX) — APOTHEKKER/GrandTheftMenu",
+      "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/tag/v0.9.5",
+      "externalId": "tag:github.com,2008:Repository/1491509958/v0.9.5",
+      "notify": true,
+      "detectedAt": "2026-12-23T22:07:56Z"
+    },
+    {
+      "id": "0af12032bfdfdb48f8c2dc44",
+      "timestamp": "2026-12-23T18:09:21Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: Blackwall-xs/blackwall-core",
+      "message": "Blackwall & Lilith v0.1.0 (Windows x64) — Blackwall-xs/blackwall-core",
+      "url": "https://github.com/Blackwall-xs/blackwall-core/releases/tag/v0.1.0",
+      "externalId": "tag:github.com,2008:Repository/1482356197/v0.1.0",
+      "notify": true,
+      "detectedAt": "2026-12-23T22:07:56Z"
+    },
+    {
+      "id": "9d9b6f2d619bc191bdb7bb51",
+      "timestamp": "2026-12-23T18:39:31Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: carcinodehyde/sit-anywhere-gta6-VISE-script",
+      "message": "v1.1.0 — carcinodehyde/sit-anywhere-gta6-VISE-script",
+      "url": "https://github.com/carcinodehyde/sit-anywhere-gta6-VISE-script/releases/tag/v1.1.0",
+      "externalId": "tag:github.com,2008:Repository/1508855595/v1.1.0",
+      "notify": true,
+      "detectedAt": "2026-12-23T22:07:56Z"
+    },
+    {
+      "id": "5a23e8116fc32db481236367",
+      "timestamp": "2026-12-23T21:30:00Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: cipriansimion2584-cmyk/gta6-ro",
+      "message": "GTA VI in Limba Romana v1.34 — VODKA & VIctory-Bogdy Native + Multi-Port — cipriansimion2584-cmyk/gta6-ro",
+      "url": "https://github.com/cipriansimion2584-cmyk/gta6-ro/releases/tag/v1.34",
+      "externalId": "tag:github.com,2008:Repository/1498325721/v1.34",
+      "notify": true,
+      "detectedAt": "2026-12-23T22:07:56Z"
+    },
+    {
+      "id": "12d9469a61d3515175f77299",
+      "timestamp": "2026-12-23T20:38:05Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: GitHelix/leonida-joyride",
+      "message": "Leonida Joyride 0.4.0 — GitHelix/leonida-joyride",
+      "url": "https://github.com/GitHelix/leonida-joyride/releases/tag/v0.4.0",
+      "externalId": "tag:github.com,2008:Repository/1503328449/v0.4.0",
+      "notify": true,
+      "detectedAt": "2026-12-23T22:07:56Z"
+    },
+    {
+      "id": "0c8bb8d458646663d966a832",
+      "timestamp": "2026-12-23T22:07:56Z",
+      "source": "portwatch",
+      "category": "portRanking",
+      "title": "Atualização do ranking PortWatch VI",
+      "message": "PengVIn: 97.2% → 97.5%\nlarp-more-better: 93.9% → 93.8%\nDarlingLucia: 90.7% → 91.1%\ntequila: 89.8% → 89.4%\nReVive: 87.8% → 88.1%\nLarpCity: 86.6% → 87.1%\nKelvaroq: 86.4% → 86.5%\nclancy-larp: 85.8% → 85.9%",
+      "url": "https://portwatch-vi.xyz/",
+      "externalId": "4afeb2d7708ab495ecd3c172a2bc40ea3a59ca81dfe11190cf93ffac9b885a02",
+      "notify": true
+    },
+    {
+      "id": "db655f9b28fb1b0f84da8541",
+      "timestamp": "2026-12-23T22:07:56Z",
+      "source": "portwatch",
+      "category": "portGeneral",
+      "title": "Novo progresso PortWatch VI",
+      "message": "Último registro (PengVIn): 97.2% → 97.5%",
+      "url": "https://portwatch-vi.xyz/",
+      "externalId": "latest-portwatch-lab:97.2:97.5:PengVIn",
       "notify": true
     }
   ],
