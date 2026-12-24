@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-12-23T22:07:56Z",
+  "lastUpdated": "2026-12-24T02:35:33Z",
   "events": [
     {
       "category": "githubRelease",
@@ -27461,6 +27461,125 @@
       "message": "Último registro (PengVIn): 97.2% → 97.5%",
       "url": "https://portwatch-vi.xyz/",
       "externalId": "latest-portwatch-lab:97.2:97.5:PengVIn",
+      "notify": true
+    },
+    {
+      "id": "e7b98d615fe300bcb577ac4c",
+      "timestamp": "2026-12-24T02:25:16Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: 0x000NULL/vicerpf",
+      "message": "v0.11.0 — 0x000NULL/vicerpf",
+      "url": "https://github.com/0x000NULL/vicerpf/releases/tag/v0.11.0",
+      "externalId": "tag:github.com,2008:Repository/1479731368/v0.11.0",
+      "notify": true,
+      "detectedAt": "2026-12-24T02:35:33Z"
+    },
+    {
+      "id": "960bc9f6d05042ce7d618808",
+      "timestamp": "2026-12-24T01:37:55Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: 0x000NULL/vicerpf",
+      "message": "v0.10.0 — 0x000NULL/vicerpf",
+      "url": "https://github.com/0x000NULL/vicerpf/releases/tag/v0.10.0",
+      "externalId": "tag:github.com,2008:Repository/1479731368/v0.10.0",
+      "notify": true,
+      "detectedAt": "2026-12-24T02:35:33Z"
+    },
+    {
+      "id": "1d8c48ce722d3d57e4bfa2f8",
+      "timestamp": "2026-12-24T00:04:08Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: burhan522/perpetuity-pengvin",
+      "message": "Perpetuity 0.5.14 (build 2) — burhan522/perpetuity-pengvin",
+      "url": "https://github.com/burhan522/perpetuity-pengvin/releases/tag/v0.5.14-2",
+      "externalId": "tag:github.com,2008:Repository/1509128642/v0.5.14-2",
+      "notify": true,
+      "detectedAt": "2026-12-24T02:35:33Z"
+    },
+    {
+      "id": "e4f4a1f77579711f145eeef3",
+      "timestamp": "2026-12-24T01:18:14Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: corgan2222/pc-free-radio-fm",
+      "message": "Free Radio FM for PC v0.87 — corgan2222/pc-free-radio-fm",
+      "url": "https://github.com/corgan2222/pc-free-radio-fm/releases/tag/v0.87",
+      "externalId": "tag:github.com,2008:Repository/1509084437/v0.87",
+      "notify": true,
+      "detectedAt": "2026-12-24T02:35:33Z"
+    },
+    {
+      "id": "bfc2cd9b9bd0532b8df1142d",
+      "timestamp": "2026-12-24T01:08:57Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: Dev-gu/Riptide",
+      "message": "Riptide 1.23.1 — Dev-gu/Riptide",
+      "url": "https://github.com/Dev-gu/Riptide/releases/tag/v1.23.1",
+      "externalId": "tag:github.com,2008:Repository/1489457024/v1.23.1",
+      "notify": true,
+      "detectedAt": "2026-12-24T02:35:33Z"
+    },
+    {
+      "id": "800dab95244f13b237bb189e",
+      "timestamp": "2026-12-24T00:31:44Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: Dev-gu/Riptide",
+      "message": "Riptide 1.23.0 — Dev-gu/Riptide",
+      "url": "https://github.com/Dev-gu/Riptide/releases/tag/v1.23.0",
+      "externalId": "tag:github.com,2008:Repository/1489457024/v1.23.0",
+      "notify": true,
+      "detectedAt": "2026-12-24T02:35:33Z"
+    },
+    {
+      "id": "6faac31afe470e1b3924b941",
+      "timestamp": "2026-12-24T02:07:12Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: dliedke/gta6master-vodka",
+      "message": "GTAVI Master for vodka 2026-12-23.4 — dliedke/gta6master-vodka",
+      "url": "https://github.com/dliedke/gta6master-vodka/releases/tag/2026-12-23.4",
+      "externalId": "tag:github.com,2008:Repository/1490570276/2026-12-23.4",
+      "notify": true,
+      "detectedAt": "2026-12-24T02:35:33Z"
+    },
+    {
+      "id": "dc036197664ec4cfafe47748",
+      "timestamp": "2026-12-24T00:07:38Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: dliedke/gta6master-vodka",
+      "message": "GTAVI Master for vodka 2026-12-23.3 — dliedke/gta6master-vodka",
+      "url": "https://github.com/dliedke/gta6master-vodka/releases/tag/2026-12-23.3",
+      "externalId": "tag:github.com,2008:Repository/1490570276/2026-12-23.3",
+      "notify": true,
+      "detectedAt": "2026-12-24T02:35:33Z"
+    },
+    {
+      "id": "716b4dd4456dc7ee5fdab8c4",
+      "timestamp": "2026-12-24T01:56:15Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: DVS-code/Vice-City-Studio",
+      "message": "Vice City Studio 0.6.6 — DVS-code/Vice-City-Studio",
+      "url": "https://github.com/DVS-code/Vice-City-Studio/releases/tag/v0.6.6",
+      "externalId": "tag:github.com,2008:Repository/1494567405/v0.6.6",
+      "notify": true,
+      "detectedAt": "2026-12-24T02:35:33Z"
+    },
+    {
+      "id": "e26fd2150316352a37123782",
+      "timestamp": "2026-12-24T02:35:33Z",
+      "source": "portwatch",
+      "category": "portRanking",
+      "title": "Atualização do ranking PortWatch VI",
+      "message": "vodka: 93.7% → 93.8%\nvodka: posição 4 → 3\nlarp-more-better: posição 3 → 4\nvodka-rdna: 92.2% → 91.4%\nDarlingLucia: 91.1% → 90.3%\ntequila: 89.4% → 89.7%\nLarpCity: 87.1% → 87.0%\nyotikz: 30.0% → 86.4%\nyotikz: posição 12 → 11\nclancy-larp: posição 11 → 12",
+      "url": "https://portwatch-vi.xyz/",
+      "externalId": "7c10ceef6bb43d02f8c292557bcf9e40c4382ac78f902446fc8cd799316b2cb3",
       "notify": true
     }
   ],
