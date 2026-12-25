@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-12-24T21:33:40Z",
+  "lastUpdated": "2026-12-25T01:44:54Z",
   "events": [
     {
       "category": "githubRelease",
@@ -28080,6 +28080,65 @@
       "message": "Último registro (PengVIn): 97.5% → 97.2%",
       "url": "https://portwatch-vi.xyz/",
       "externalId": "latest-portwatch-lab:97.5:97.2:PengVIn",
+      "notify": true
+    },
+    {
+      "id": "01f01c6246e7daf9360e7371",
+      "timestamp": "2026-12-24T23:34:34Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: 0x000NULL/vicerpf",
+      "message": "v0.12.0 — 0x000NULL/vicerpf",
+      "url": "https://github.com/0x000NULL/vicerpf/releases/tag/v0.12.0",
+      "externalId": "tag:github.com,2008:Repository/1479731368/v0.12.0",
+      "notify": true,
+      "detectedAt": "2026-12-25T01:44:54Z"
+    },
+    {
+      "id": "e0ac1a61a252c00cf94ad0cf",
+      "timestamp": "2026-12-24T23:04:05Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: bcortezf/VI-MP",
+      "message": "VI:MP v0.3.9 — bcortezf/VI-MP",
+      "url": "https://github.com/VI-MP/VI-MP/releases/tag/v0.3.9",
+      "externalId": "tag:github.com,2008:Repository/1490748765/v0.3.9",
+      "notify": true,
+      "detectedAt": "2026-12-25T01:44:54Z"
+    },
+    {
+      "id": "1b7960fa1ac9f3d35e30bf66",
+      "timestamp": "2026-12-24T22:00:15Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: bcortezf/VI-MP",
+      "message": "VI:MP v0.3.9-beta.3 — bcortezf/VI-MP",
+      "url": "https://github.com/VI-MP/VI-MP/releases/tag/v0.3.9-beta.3",
+      "externalId": "tag:github.com,2008:Repository/1490748765/v0.3.9-beta.3",
+      "notify": true,
+      "detectedAt": "2026-12-25T01:44:54Z"
+    },
+    {
+      "id": "256758644def1854ff414919",
+      "timestamp": "2026-12-24T22:00:33Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: godfathermurphy/DVR-Launcher",
+      "message": "DVR Launcher v0.1.27 — godfathermurphy/DVR-Launcher",
+      "url": "https://github.com/godfathermurphy/DVR-Launcher/releases/tag/v0.1.27",
+      "externalId": "tag:github.com,2008:Repository/1493554524/v0.1.27",
+      "notify": true,
+      "detectedAt": "2026-12-25T01:44:54Z"
+    },
+    {
+      "id": "6b3a357f560470e4f4063cf5",
+      "timestamp": "2026-12-25T01:44:54Z",
+      "source": "portwatch",
+      "category": "portRanking",
+      "title": "Atualização do ranking PortWatch VI",
+      "message": "victory-bogdy: 94.9% → 95.2%\nlarp-more-better: 93.5% → 93.6%\nDarlingLucia: 90.5% → 90.3%\nLarpCity: 86.7% → 86.9%\nLarpCity: posição 7 → 6\nKelvaroq: 87.0% → 86.8%\nKelvaroq: posição 6 → 7\nclancy-larp: 86.1% → 86.8%\nDarner: 3.0% → 30.0%\nDarner: posição 11 → 9\nyotikz: posição 9 → 10\nReVive: posição 12 → 11\nkestrel-next: posição 13 → 12\nEntrou no ranking: mandy (0.0%)\nSaiu do ranking: tequila",
+      "url": "https://portwatch-vi.xyz/",
+      "externalId": "2fc80fc246aa4f23fecdbb4bfa2e9587c10ffa7f52a98a77a608b392f736dc9d",
       "notify": true
     }
   ],
