@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-12-25T15:44:33Z",
+  "lastUpdated": "2026-12-25T20:55:33Z",
   "events": [
     {
       "category": "githubRelease",
@@ -28833,6 +28833,137 @@
       "message": "Entrou no ranking: coroq (93.0%)\nlarp-more-better: 93.5% → 92.8%\nlarp-more-better: posição 3 → 4\nvodka-rdna: posição 4 → 5\nclancy-larp: 86.9% → 87.7%\nKelvaroq: 86.4% → 86.8%\nKelvaroq: posição 8 → 7\nLarpCity: 86.6% → 86.1%\nLarpCity: posição 7 → 8\nyotikz: 30.0% → 43.3%\nyotikz: posição 11 → 9\nPalmline: 30.0% → 39.6%\nPalmline: posição 12 → 10\nDarner: posição 9 → 11\nmandy: posição 10 → 12\nEntrou no ranking: larpcity (30.0%)\nDarlingLucia: 90.5% → 27.0%\nDarlingLucia: posição 5 → 14\nReVive: posição 13 → 15\nkestrel-next: posição 14 → 16",
       "url": "https://portwatch-vi.xyz/",
       "externalId": "c174bbc24b241e7fdf400616c255f1dba4e0b5b2445877e5c156a59afddab31c",
+      "notify": true
+    },
+    {
+      "id": "0aab8a5642821feb95a1d305",
+      "timestamp": "2026-12-25T18:25:20Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: 0x000NULL/vicehook",
+      "message": "ViceHook 0.34.0 — 0x000NULL/vicehook",
+      "url": "https://github.com/0x000NULL/vicehook/releases/tag/v0.34.0",
+      "externalId": "tag:github.com,2008:Repository/1478483229/v0.34.0",
+      "notify": true,
+      "detectedAt": "2026-12-25T20:55:33Z"
+    },
+    {
+      "id": "c7e2aa249921c0329820a408",
+      "timestamp": "2026-12-25T19:35:18Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: 0x000NULL/vicerpf",
+      "message": "v0.14.0 — 0x000NULL/vicerpf",
+      "url": "https://github.com/0x000NULL/vicerpf/releases/tag/v0.14.0",
+      "externalId": "tag:github.com,2008:Repository/1479731368/v0.14.0",
+      "notify": true,
+      "detectedAt": "2026-12-25T20:55:33Z"
+    },
+    {
+      "id": "65cf6624362659a3b3f13c16",
+      "timestamp": "2026-12-25T19:14:40Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: BlackPaw21/Flamingo",
+      "message": "Flamingo v1.1.0 — BlackPaw21/Flamingo",
+      "url": "https://github.com/BlackPaw21/Flamingo/releases/tag/v1.1.0",
+      "externalId": "tag:github.com,2008:Repository/1510630926/v1.1.0",
+      "notify": true,
+      "detectedAt": "2026-12-25T20:55:33Z"
+    },
+    {
+      "id": "d3272d17853ffc73befca5ca",
+      "timestamp": "2026-12-25T17:22:14Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: BlackPaw21/Flamingo",
+      "message": "Flamingo v1.0.1 — BlackPaw21/Flamingo",
+      "url": "https://github.com/BlackPaw21/Flamingo/releases/tag/v1.0.1",
+      "externalId": "tag:github.com,2008:Repository/1510630926/v1.0.1",
+      "notify": true,
+      "detectedAt": "2026-12-25T20:55:33Z"
+    },
+    {
+      "id": "ff36067fd04aa4d5e4da1359",
+      "timestamp": "2026-12-25T19:12:43Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: bcortezf/VI-MP",
+      "message": "VI:MP v0.3.10-beta.1 — bcortezf/VI-MP",
+      "url": "https://github.com/VI-MP/VI-MP/releases/tag/v0.3.10-beta.1",
+      "externalId": "tag:github.com,2008:Repository/1490748765/v0.3.10-beta.1",
+      "notify": true,
+      "detectedAt": "2026-12-25T20:55:33Z"
+    },
+    {
+      "id": "a4b6bc11bc1af0f141aa1233",
+      "timestamp": "2026-12-25T20:28:52Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: burhan522/perpetuity-pengvin",
+      "message": "Perpetuity 0.5.16 — burhan522/perpetuity-pengvin",
+      "url": "https://github.com/burhan522/perpetuity-pengvin/releases/tag/v0.5.16",
+      "externalId": "tag:github.com,2008:Repository/1509128642/v0.5.16",
+      "notify": true,
+      "detectedAt": "2026-12-25T20:55:33Z"
+    },
+    {
+      "id": "2e0213aac8c19e0b1768480a",
+      "timestamp": "2026-12-25T20:53:37Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: cipriansimion2584-cmyk/gta6-ro",
+      "message": "GTA6-RO v1.36 — Suport VODKA Continued — cipriansimion2584-cmyk/gta6-ro",
+      "url": "https://github.com/cipriansimion2584-cmyk/gta6-ro/releases/tag/v1.36",
+      "externalId": "tag:github.com,2008:Repository/1498325721/v1.36",
+      "notify": true,
+      "detectedAt": "2026-12-25T20:55:33Z"
+    },
+    {
+      "id": "7ec2995d184a21bc4e8b13f7",
+      "timestamp": "2026-12-25T16:26:01Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: DKSus17/Suspect",
+      "message": "VIctory Suspect v2.3.0 · NVIDIA Edition — DKSus17/Suspect",
+      "url": "https://github.com/DKSus17/Suspect/releases/tag/v2.3.0",
+      "externalId": "tag:github.com,2008:Repository/1502722960/v2.3.0",
+      "notify": true,
+      "detectedAt": "2026-12-25T20:55:33Z"
+    },
+    {
+      "id": "62ad94d70ab77b64e6b42920",
+      "timestamp": "2026-12-25T17:48:07Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: dliedke/gta6master-vodka",
+      "message": "GTA VI Trainer 2026-12-25.4 — dliedke/gta6master-vodka",
+      "url": "https://github.com/dliedke/gta6trainer/releases/tag/2026-12-25.4",
+      "externalId": "tag:github.com,2008:Repository/1490570276/2026-12-25.4",
+      "notify": true,
+      "detectedAt": "2026-12-25T20:55:33Z"
+    },
+    {
+      "id": "1a9551dd70744db366008c1f",
+      "timestamp": "2026-12-25T19:02:37Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: godfathermurphy/DVR-Launcher",
+      "message": "DVR Launcher v0.1.29 — godfathermurphy/DVR-Launcher",
+      "url": "https://github.com/godfathermurphy/DVR-Launcher/releases/tag/v0.1.29",
+      "externalId": "tag:github.com,2008:Repository/1493554524/v0.1.29",
+      "notify": true,
+      "detectedAt": "2026-12-25T20:55:33Z"
+    },
+    {
+      "id": "5e1abe98737970171a6a9bf6",
+      "timestamp": "2026-12-25T20:55:33Z",
+      "source": "portwatch",
+      "category": "portRanking",
+      "title": "Atualização do ranking PortWatch VI",
+      "message": "victory-bogdy: 95.2% → 94.7%\ncoroq: 93.0% → 92.9%\nlarp-more-better: 92.8% → 92.7%\nDarner: 30.0% → 92.2%\nDarner: posição 11 → 5\nvodka-rdna: posição 5 → 6\nclancy-larp: 87.7% → 88.5%\nclancy-larp: posição 6 → 7\nKelvaroq: 86.8% → 87.3%\nKelvaroq: posição 7 → 8\nLarpCity: posição 8 → 9\nPalmline: 39.6% → 39.0%\nmandy: posição 12 → 11\nyotikz: 43.3% → 30.0%\nyotikz: posição 9 → 12\nReVive: posição 15 → 14\nDarlingLucia: 27.0% → 3.0%\nDarlingLucia: posição 14 → 15",
+      "url": "https://portwatch-vi.xyz/",
+      "externalId": "bff1a2071658dd5d21feac3d50ea39e9b18ac25bf4f43fd10503043ede43e0ee",
       "notify": true
     }
   ],
