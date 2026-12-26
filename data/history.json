@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-12-26T18:50:23Z",
+  "lastUpdated": "2026-12-26T22:31:28Z",
   "events": [
     {
       "category": "githubRelease",
@@ -29477,6 +29477,41 @@
       "message": "victory-bogdy: posição 3 → 2\nlarp-more-better: 96.1% → 94.4%\nlarp-more-better: posição 2 → 3\nSuspect: posição 5 → 4\ncoroq: posição 6 → 5\nEntrou no ranking: tequila (93.0%)\nDarner: 94.2% → 91.9%\nDarner: posição 4 → 7\nvodka-rdna: 90.8% → 90.6%\nvodka-rdna: posição 7 → 8\nlarpcity: posição 13 → 12\nPalmline: posição 12 → 13\nKelvaroq: 86.7% → 27.0%\nKelvaroq: posição 8 → 15\nReVive: posição 15 → 16",
       "url": "https://portwatch-vi.xyz/",
       "externalId": "0162a3a58b666fb9d5310b065caf1e7c2d47e7e813bf0b57c9e55186b6a5a3be",
+      "notify": true
+    },
+    {
+      "id": "b9f8231082c9234c33e44983",
+      "timestamp": "2026-12-26T20:19:28Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: 0x000NULL/vicerpf",
+      "message": "v0.16.0 — 0x000NULL/vicerpf",
+      "url": "https://github.com/0x000NULL/vicerpf/releases/tag/v0.16.0",
+      "externalId": "tag:github.com,2008:Repository/1479731368/v0.16.0",
+      "notify": true,
+      "detectedAt": "2026-12-26T22:31:28Z"
+    },
+    {
+      "id": "c1d0fc067cf8c8cd28546260",
+      "timestamp": "2026-12-26T19:00:57Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: Elw1ngL0ve/Tifa-V28-VODKA",
+      "message": "GTA6 Tifa 2.1.17 · VODKA · 同伴显示、换装记忆与高清细节 — Elw1ngL0ve/Tifa-V28-VODKA",
+      "url": "https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/tag/v2.1.17-pc",
+      "externalId": "tag:github.com,2008:Repository/1494782841/v2.1.17-pc",
+      "notify": true,
+      "detectedAt": "2026-12-26T22:31:28Z"
+    },
+    {
+      "id": "10318c554c987c9b0000cfec",
+      "timestamp": "2026-12-26T22:31:28Z",
+      "source": "portwatch",
+      "category": "portRanking",
+      "title": "Atualização do ranking PortWatch VI",
+      "message": "larp-more-better: 94.4% → 94.8%\nlarp-more-better: posição 3 → 2\nvictory-bogdy: posição 2 → 3\nSuspect: 93.5% → 93.4%\ntequila: 93.0% → 92.9%\ntequila: posição 6 → 5\nDarner: 91.9% → 92.7%\nDarner: posição 7 → 6\ncoroq: 93.0% → 92.5%\ncoroq: posição 5 → 7\nLarpCity: 27.0% → 3.0%\nKelvaroq: 27.0% → 3.0%",
+      "url": "https://portwatch-vi.xyz/",
+      "externalId": "3af3b978d8209773208237db875fc434d9fcf5b4e60546a430783fd487dd49f6",
       "notify": true
     }
   ],
