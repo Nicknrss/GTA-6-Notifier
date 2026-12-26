@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-12-26T14:07:23Z",
+  "lastUpdated": "2026-12-26T18:50:23Z",
   "events": [
     {
       "category": "githubRelease",
@@ -29334,6 +29334,149 @@
       "message": "larp-more-better: 93.6% → 96.1%\nlarp-more-better: posição 3 → 2\nvictory-bogdy: 94.8% → 94.6%\nvictory-bogdy: posição 2 → 3\nDarner: 92.8% → 94.2%\nDarner: posição 6 → 4\nSuspect: posição 4 → 5\ncoroq: 93.2% → 93.0%\ncoroq: posição 5 → 6\nKelvaroq: posição 9 → 8\nyotikz: posição 12 → 9\nclancy-larp: 88.2% → 30.0%\nclancy-larp: posição 8 → 10\nDarlingLucia: 27.0% → 30.0%\nDarlingLucia: posição 14 → 11\nPalmline: 39.0% → 30.0%\nPalmline: posição 11 → 12\nLarpCity: 85.8% → 27.0%\nLarpCity: posição 10 → 14\nReVive: 3.0% → 0.0%",
       "url": "https://portwatch-vi.xyz/",
       "externalId": "c0702a4fcdedee2e623d59d40cacf3ec3a5d096d60d2054644ad245023dd176d",
+      "notify": true
+    },
+    {
+      "id": "0a9b50767c8186e941c43278",
+      "timestamp": "2026-12-26T18:33:01Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: 0x000NULL/vicehook",
+      "message": "ViceHook 0.35.0 — 0x000NULL/vicehook",
+      "url": "https://github.com/0x000NULL/vicehook/releases/tag/v0.35.0",
+      "externalId": "tag:github.com,2008:Repository/1478483229/v0.35.0",
+      "notify": true,
+      "detectedAt": "2026-12-26T18:50:23Z"
+    },
+    {
+      "id": "c613ade14b4088fbabbae5f2",
+      "timestamp": "2026-12-26T15:50:04Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: arshiatxd/miamiVice",
+      "message": "v1.2.3 — arshiatxd/miamiVice",
+      "url": "https://github.com/arshiatxd/miamiVice/releases/tag/v1.2.3",
+      "externalId": "tag:github.com,2008:Repository/1475098484/v1.2.3",
+      "notify": true,
+      "detectedAt": "2026-12-26T18:50:23Z"
+    },
+    {
+      "id": "1b76862a3a63a903ef33646c",
+      "timestamp": "2026-12-26T15:04:08Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: bcortezf/VI-MP",
+      "message": "VI:MP v0.4.0-beta.2 — bcortezf/VI-MP",
+      "url": "https://github.com/VI-MP/VI-MP/releases/tag/v0.4.0-beta.2",
+      "externalId": "tag:github.com,2008:Repository/1490748765/v0.4.0-beta.2",
+      "notify": true,
+      "detectedAt": "2026-12-26T18:50:23Z"
+    },
+    {
+      "id": "3d5794337ce4ed5583efc732",
+      "timestamp": "2026-12-26T16:06:18Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: cipriansimion2584-cmyk/gta6-ro",
+      "message": "GTA6-RO v1.37 — Suport Larp More Better v0.9.0 (Moonshot) — cipriansimion2584-cmyk/gta6-ro",
+      "url": "https://github.com/cipriansimion2584-cmyk/gta6-ro/releases/tag/v1.37",
+      "externalId": "tag:github.com,2008:Repository/1498325721/v1.37",
+      "notify": true,
+      "detectedAt": "2026-12-26T18:50:23Z"
+    },
+    {
+      "id": "5d0a7e7a5913155e296f38ce",
+      "timestamp": "2026-12-26T15:02:08Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: CrumbleCode/aVIary",
+      "message": "aVIary 0.1.18 — CrumbleCode/aVIary",
+      "url": "https://github.com/CrumbleCode/aVIary/releases/tag/v0.1.18",
+      "externalId": "tag:github.com,2008:Repository/1493770758/v0.1.18",
+      "notify": true,
+      "detectedAt": "2026-12-26T18:50:23Z"
+    },
+    {
+      "id": "9cef4ade8e48037f7006940b",
+      "timestamp": "2026-12-26T17:03:09Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: dliedke/gta6master-vodka",
+      "message": "GTA VI Trainer v0.4 — dliedke/gta6master-vodka",
+      "url": "https://github.com/dliedke/gta6trainer/releases/tag/2026-12-26.2",
+      "externalId": "tag:github.com,2008:Repository/1490570276/2026-12-26.2",
+      "notify": true,
+      "detectedAt": "2026-12-26T18:50:23Z"
+    },
+    {
+      "id": "a352c8c99114c979bd3c15fd",
+      "timestamp": "2026-12-26T15:56:25Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: dliedke/gta6master-vodka",
+      "message": "GTA VI Trainer v0.3 — dliedke/gta6master-vodka",
+      "url": "https://github.com/dliedke/gta6trainer/releases/tag/2026-12-26",
+      "externalId": "tag:github.com,2008:Repository/1490570276/2026-12-26",
+      "notify": true,
+      "detectedAt": "2026-12-26T18:50:23Z"
+    },
+    {
+      "id": "fd569125eb55fce360efdc21",
+      "timestamp": "2026-12-26T14:25:13Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: DVS-code/Vice-City-Studio",
+      "message": "Vice City Studio 0.7.1 — DVS-code/Vice-City-Studio",
+      "url": "https://github.com/DVS-code/Vice-City-Studio/releases/tag/v0.7.1",
+      "externalId": "tag:github.com,2008:Repository/1494567405/v0.7.1",
+      "notify": true,
+      "detectedAt": "2026-12-26T18:50:23Z"
+    },
+    {
+      "id": "833be370258b48b3e37bc19e",
+      "timestamp": "2026-12-24T13:48:27Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: Elw1ngL0ve/Tifa-V28-VODKA",
+      "message": "v2.1.17-rc.1-pc — Elw1ngL0ve/Tifa-V28-VODKA",
+      "url": "https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/tag/v2.1.17-rc.1-pc",
+      "externalId": "tag:github.com,2008:Repository/1494782841/v2.1.17-rc.1-pc",
+      "notify": true,
+      "detectedAt": "2026-12-26T18:50:23Z"
+    },
+    {
+      "id": "ff0a6f2d352fd60d8eb159c7",
+      "timestamp": "2026-12-26T14:45:03Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: evaildev/vodka-evail",
+      "message": "Evail's DriveHUD v2.2.1: works in larp-more-better v0.9.0 — evaildev/vodka-evail",
+      "url": "https://github.com/evaildev/DriveHUD/releases/tag/v2.2.1",
+      "externalId": "tag:github.com,2008:Repository/1497615640/v2.2.1",
+      "notify": true,
+      "detectedAt": "2026-12-26T18:50:23Z"
+    },
+    {
+      "id": "7a7fceaf27eae82077ba4f00",
+      "timestamp": "2026-12-26T14:35:28Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: FreemoV/gta-vi-save-vault",
+      "message": "Vice City Save Vault 0.8.8 Preview — FreemoV/gta-vi-save-vault",
+      "url": "https://github.com/FreemoV/gta-vi-save-vault/releases/tag/0.8.8-preview",
+      "externalId": "tag:github.com,2008:Repository/1509649689/0.8.8-preview",
+      "notify": true,
+      "detectedAt": "2026-12-26T18:50:23Z"
+    },
+    {
+      "id": "f12a25cfdd664f119462f02b",
+      "timestamp": "2026-12-26T18:50:23Z",
+      "source": "portwatch",
+      "category": "portRanking",
+      "title": "Atualização do ranking PortWatch VI",
+      "message": "victory-bogdy: posição 3 → 2\nlarp-more-better: 96.1% → 94.4%\nlarp-more-better: posição 2 → 3\nSuspect: posição 5 → 4\ncoroq: posição 6 → 5\nEntrou no ranking: tequila (93.0%)\nDarner: 94.2% → 91.9%\nDarner: posição 4 → 7\nvodka-rdna: 90.8% → 90.6%\nvodka-rdna: posição 7 → 8\nlarpcity: posição 13 → 12\nPalmline: posição 12 → 13\nKelvaroq: 86.7% → 27.0%\nKelvaroq: posição 8 → 15\nReVive: posição 15 → 16",
+      "url": "https://portwatch-vi.xyz/",
+      "externalId": "0162a3a58b666fb9d5310b065caf1e7c2d47e7e813bf0b57c9e55186b6a5a3be",
       "notify": true
     }
   ],
