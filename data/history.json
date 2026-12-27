@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-12-27T07:59:25Z",
+  "lastUpdated": "2026-12-27T15:15:29Z",
   "events": [
     {
       "category": "githubRelease",
@@ -29666,6 +29666,148 @@
       "message": "victory-bogdy: 94.7% → 94.4%\nSuspect: 93.1% → 94.2%\nSuspect: posição 4 → 3\nlarp-more-better: 94.3% → 94.1%\nlarp-more-better: posição 3 → 4\ntequila: 92.9% → 93.4%\ntequila: posição 6 → 5\nDarner: 91.6% → 92.9%\nDarner: posição 7 → 6\ncoroq: 92.9% → 92.7%\ncoroq: posição 5 → 7\nSaiu do ranking: ReVive",
       "url": "https://portwatch-vi.xyz/",
       "externalId": "3a6337c83c63cbd502f7879a2698b30a587b8a839360154f36a385a68524ad61",
+      "notify": true
+    },
+    {
+      "id": "7556fea21e0d7d2029f2bc5a",
+      "timestamp": "2026-12-27T14:04:44Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: 33noah3/nModMenu",
+      "message": "nModMenu v1.3.2 — 33noah3/nModMenu",
+      "url": "https://github.com/33noah3/nModMenu/releases/tag/v1.3.2",
+      "externalId": "tag:github.com,2008:Repository/1506895955/v1.3.2",
+      "notify": true,
+      "detectedAt": "2026-12-27T15:15:29Z"
+    },
+    {
+      "id": "9fc0c053d5c3f0c28cfcd1b4",
+      "timestamp": "2026-12-27T13:37:44Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: 33noah3/nModMenu",
+      "message": "nModMenu v1.3.1 — 33noah3/nModMenu",
+      "url": "https://github.com/33noah3/nModMenu/releases/tag/v1.3.1",
+      "externalId": "tag:github.com,2008:Repository/1506895955/v1.3.1",
+      "notify": true,
+      "detectedAt": "2026-12-27T15:15:29Z"
+    },
+    {
+      "id": "62d3cbb28860a1e9776a6b59",
+      "timestamp": "2026-12-27T13:04:52Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: APOTHEKKER/GrandTheftMenu",
+      "message": "GTM v1.0.2-jp.1 – Japanese PS5 edition test (PPSA29660) — APOTHEKKER/GrandTheftMenu",
+      "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/tag/v1.0.2-jp.1",
+      "externalId": "tag:github.com,2008:Repository/1491509958/v1.0.2-jp.1",
+      "notify": true,
+      "detectedAt": "2026-12-27T15:15:29Z"
+    },
+    {
+      "id": "eac26a566f594f5fabfaf13b",
+      "timestamp": "2026-12-27T12:27:12Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: APOTHEKKER/GrandTheftMenu",
+      "message": "GTM [v1.0.1] – PS5 & PC (XBOX) — APOTHEKKER/GrandTheftMenu",
+      "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/tag/v1.0.1",
+      "externalId": "tag:github.com,2008:Repository/1491509958/v1.0.1",
+      "notify": true,
+      "detectedAt": "2026-12-27T15:15:29Z"
+    },
+    {
+      "id": "4401d795ac792ba267c7f2aa",
+      "timestamp": "2026-12-27T14:59:05Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: cipriansimion2584-cmyk/gta6-ro",
+      "message": "GTA6-RO v1.38 — Suport Tequila, Mandy, VCRR, VIctory-Suspect & LMB v0.9.1 — cipriansimion2584-cmyk/gta6-ro",
+      "url": "https://github.com/cipriansimion2584-cmyk/gta6-ro/releases/tag/v1.38",
+      "externalId": "tag:github.com,2008:Repository/1498325721/v1.38",
+      "notify": true,
+      "detectedAt": "2026-12-27T15:15:29Z"
+    },
+    {
+      "id": "851279546e69c1a9b930d656",
+      "timestamp": "2026-12-27T14:45:26Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: CrumbleCode/aVIary",
+      "message": "aVIary 0.1.21 — CrumbleCode/aVIary",
+      "url": "https://github.com/CrumbleCode/aVIary/releases/tag/v0.1.21",
+      "externalId": "tag:github.com,2008:Repository/1493770758/v0.1.21",
+      "notify": true,
+      "detectedAt": "2026-12-27T15:15:29Z"
+    },
+    {
+      "id": "926c7738bc6027c4754da3b8",
+      "timestamp": "2026-12-27T13:31:31Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: dliedke/gta6master-vodka",
+      "message": "GTA VI Trainer v0.7 — dliedke/gta6master-vodka",
+      "url": "https://github.com/dliedke/gta6trainer/releases/tag/2026-12-27.2",
+      "externalId": "tag:github.com,2008:Repository/1490570276/2026-12-27.2",
+      "notify": true,
+      "detectedAt": "2026-12-27T15:15:29Z"
+    },
+    {
+      "id": "727253390ec493d4185992ae",
+      "timestamp": "2026-12-27T12:14:04Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: dliedke/gta6master-vodka",
+      "message": "GTA VI Trainer v0.6 — dliedke/gta6master-vodka",
+      "url": "https://github.com/dliedke/gta6trainer/releases/tag/2026-12-27",
+      "externalId": "tag:github.com,2008:Repository/1490570276/2026-12-27",
+      "notify": true,
+      "detectedAt": "2026-12-27T15:15:29Z"
+    },
+    {
+      "id": "7f9582de65bce94e75910565",
+      "timestamp": "2026-12-27T14:14:44Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: DracoZs/ViceX",
+      "message": "ViceX 2.2.0 — DracoZs/ViceX",
+      "url": "https://github.com/DracoZs/ViceX/releases/tag/v2.2.0",
+      "externalId": "tag:github.com,2008:Repository/1488749606/v2.2.0",
+      "notify": true,
+      "detectedAt": "2026-12-27T15:15:29Z"
+    },
+    {
+      "id": "9a9d13b211d46f93784e7bd6",
+      "timestamp": "2026-12-27T15:12:28Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: fixafail/Legend",
+      "message": "Legend v0.5.0 - Shader accuracy, faster 4K rendering and simpler presets — fixafail/Legend",
+      "url": "https://github.com/fixafail/Legend/releases/tag/v0.5.0",
+      "externalId": "tag:github.com,2008:Repository/1491879316/v0.5.0",
+      "notify": true,
+      "detectedAt": "2026-12-27T15:15:29Z"
+    },
+    {
+      "id": "1fa93e7d6c027a97bdfd93f0",
+      "timestamp": "2026-12-27T15:15:29Z",
+      "source": "portwatch",
+      "category": "portRanking",
+      "title": "Atualização do ranking PortWatch VI",
+      "message": "PengVIn: 97.2% → 96.4%\nEntrou no ranking: vodka-continued (96.1%)\nSuspect: 94.2% → 95.2%\nvictory-bogdy: 94.4% → 94.3%\nvictory-bogdy: posição 2 → 4\nlarp-more-better: 94.1% → 93.8%\nlarp-more-better: posição 4 → 5\ntequila: posição 5 → 6\nDarner: 92.9% → 92.8%\nDarner: posição 6 → 7\ncoroq: 92.7% → 92.5%\ncoroq: posição 7 → 8\nvodka-rdna: 90.6% → 90.3%\nvodka-rdna: posição 8 → 9\nyotikz: posição 9 → 10\nclancy-larp: posição 10 → 11\nDarlingLucia: posição 11 → 12\nlarpcity: posição 12 → 13\nPalmline: posição 13 → 14\nLarpCity: 27.0% → 3.0%\nLarpCity: posição 14 → 16",
+      "url": "https://portwatch-vi.xyz/",
+      "externalId": "72de803b036abc43509a716dd2eb4c27a46bc49c713e10674c0f6cf695065caa",
+      "notify": true
+    },
+    {
+      "id": "ff454a2557f92b7c85174f8c",
+      "timestamp": "2026-12-27T15:15:29Z",
+      "source": "portwatch",
+      "category": "portGeneral",
+      "title": "Novo progresso PortWatch VI",
+      "message": "Último registro (PengVIn): 97.2% → 96.4%",
+      "url": "https://portwatch-vi.xyz/",
+      "externalId": "latest-portwatch-lab:97.2:96.4:PengVIn",
       "notify": true
     }
   ],
