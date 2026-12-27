@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-12-27T01:51:51Z",
+  "lastUpdated": "2026-12-27T07:59:25Z",
   "events": [
     {
       "category": "githubRelease",
@@ -29607,6 +29607,65 @@
       "message": "victory-bogdy: 94.6% → 94.7%\nvictory-bogdy: posição 3 → 2\nlarp-more-better: 94.8% → 94.3%\nlarp-more-better: posição 2 → 3\nSuspect: 93.4% → 93.1%\ncoroq: 92.5% → 92.9%\ncoroq: posição 7 → 5\ntequila: posição 5 → 6\nDarner: 92.7% → 91.6%\nDarner: posição 6 → 7\nLarpCity: 3.0% → 27.0%",
       "url": "https://portwatch-vi.xyz/",
       "externalId": "457f33ffc518669742a5416a7d4e24a29517d538a1b7c74c18480a926100544e",
+      "notify": true
+    },
+    {
+      "id": "3fca2ca9f554c22b7eabb18e",
+      "timestamp": "2026-12-27T07:58:01Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: CrumbleCode/aVIary",
+      "message": "aVIary 0.1.20 — CrumbleCode/aVIary",
+      "url": "https://github.com/CrumbleCode/aVIary/releases/tag/v0.1.20",
+      "externalId": "tag:github.com,2008:Repository/1493770758/v0.1.20",
+      "notify": true,
+      "detectedAt": "2026-12-27T07:59:25Z"
+    },
+    {
+      "id": "3a3f48d0523c06c04157aebf",
+      "timestamp": "2026-12-27T07:27:53Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: CrumbleCode/aVIary",
+      "message": "aVIary 0.1.19 — CrumbleCode/aVIary",
+      "url": "https://github.com/CrumbleCode/aVIary/releases/tag/v0.1.19",
+      "externalId": "tag:github.com,2008:Repository/1493770758/v0.1.19",
+      "notify": true,
+      "detectedAt": "2026-12-27T07:59:25Z"
+    },
+    {
+      "id": "301e05bb71c455750f604035",
+      "timestamp": "2026-12-27T02:35:26Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: dcaldas01/Caldas",
+      "message": "Caldas 1.0.0 · Windows x64 — dcaldas01/Caldas",
+      "url": "https://github.com/dcaldas01/Caldas/releases/tag/v1.0.0",
+      "externalId": "tag:github.com,2008:Repository/1496635569/v1.0.0",
+      "notify": true,
+      "detectedAt": "2026-12-27T07:59:25Z"
+    },
+    {
+      "id": "a83876e3478b44ccea2ab5e1",
+      "timestamp": "2026-12-27T07:55:53Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: FreemoV/gta-vi-save-vault",
+      "message": "Vice City Save Vault 0.8.9 Preview — FreemoV/gta-vi-save-vault",
+      "url": "https://github.com/FreemoV/gta-vi-save-vault/releases/tag/0.8.9-preview",
+      "externalId": "tag:github.com,2008:Repository/1509649689/0.8.9-preview",
+      "notify": true,
+      "detectedAt": "2026-12-27T07:59:25Z"
+    },
+    {
+      "id": "3ae3585d2a47a884fe55c013",
+      "timestamp": "2026-12-27T07:59:25Z",
+      "source": "portwatch",
+      "category": "portRanking",
+      "title": "Atualização do ranking PortWatch VI",
+      "message": "victory-bogdy: 94.7% → 94.4%\nSuspect: 93.1% → 94.2%\nSuspect: posição 4 → 3\nlarp-more-better: 94.3% → 94.1%\nlarp-more-better: posição 3 → 4\ntequila: 92.9% → 93.4%\ntequila: posição 6 → 5\nDarner: 91.6% → 92.9%\nDarner: posição 7 → 6\ncoroq: 92.9% → 92.7%\ncoroq: posição 5 → 7\nSaiu do ranking: ReVive",
+      "url": "https://portwatch-vi.xyz/",
+      "externalId": "3a6337c83c63cbd502f7879a2698b30a587b8a839360154f36a385a68524ad61",
       "notify": true
     }
   ],
