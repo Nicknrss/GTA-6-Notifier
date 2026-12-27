@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-12-26T22:31:28Z",
+  "lastUpdated": "2026-12-27T01:51:51Z",
   "events": [
     {
       "category": "githubRelease",
@@ -29512,6 +29512,101 @@
       "message": "larp-more-better: 94.4% → 94.8%\nlarp-more-better: posição 3 → 2\nvictory-bogdy: posição 2 → 3\nSuspect: 93.5% → 93.4%\ntequila: 93.0% → 92.9%\ntequila: posição 6 → 5\nDarner: 91.9% → 92.7%\nDarner: posição 7 → 6\ncoroq: 93.0% → 92.5%\ncoroq: posição 5 → 7\nLarpCity: 27.0% → 3.0%\nKelvaroq: 27.0% → 3.0%",
       "url": "https://portwatch-vi.xyz/",
       "externalId": "3af3b978d8209773208237db875fc434d9fcf5b4e60546a430783fd487dd49f6",
+      "notify": true
+    },
+    {
+      "id": "68792786f0f07cd512899a7f",
+      "timestamp": "2026-12-27T00:25:07Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: APOTHEKKER/GrandTheftMenu",
+      "message": "GTM [v1.0.0] – PS5 & PC (XBOX) — APOTHEKKER/GrandTheftMenu",
+      "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/tag/v1.0.0",
+      "externalId": "tag:github.com,2008:Repository/1491509958/v1.0.0",
+      "notify": true,
+      "detectedAt": "2026-12-27T01:51:51Z"
+    },
+    {
+      "id": "eaff6686d6b49ecea7ec6b59",
+      "timestamp": "2026-12-27T00:32:15Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: apxllxz/Aetos",
+      "message": "Aetos 1.9.26 — Sistema 3 nativo com identidade Aetos + correção do Classic — apxllxz/Aetos",
+      "url": "https://github.com/apxllxz/Aetos/releases/tag/aetos-1.9.26",
+      "externalId": "tag:github.com,2008:Repository/1493911851/aetos-1.9.26",
+      "notify": true,
+      "detectedAt": "2026-12-27T01:51:51Z"
+    },
+    {
+      "id": "b8d772f02e329e2f42122c86",
+      "timestamp": "2026-12-26T23:13:06Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: bcortezf/VI-MP",
+      "message": "VI:MP v0.4.0-beta.3 — bcortezf/VI-MP",
+      "url": "https://github.com/VI-MP/VI-MP/releases/tag/v0.4.0-beta.3",
+      "externalId": "tag:github.com,2008:Repository/1490748765/v0.4.0-beta.3",
+      "notify": true,
+      "detectedAt": "2026-12-27T01:51:51Z"
+    },
+    {
+      "id": "3ac0455b9c1c9dc263bd88eb",
+      "timestamp": "2026-12-27T01:39:43Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: bunniejin-joker/shades-up",
+      "message": "Shades Up Beta 4 · Darner & Vodka · Windows PC — bunniejin-joker/shades-up",
+      "url": "https://github.com/bunniejin-joker/shades-up/releases/tag/v0.1.0-beta.4",
+      "externalId": "tag:github.com,2008:Repository/1495691551/v0.1.0-beta.4",
+      "notify": true,
+      "detectedAt": "2026-12-27T01:51:51Z"
+    },
+    {
+      "id": "dd2f0352cf493a4e8492d15e",
+      "timestamp": "2026-12-26T23:47:02Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: burhan522/perpetuity-pengvin",
+      "message": "Perpetuity 0.5.16 (PengVIn build 10) — burhan522/perpetuity-pengvin",
+      "url": "https://github.com/SilentProvider244/perpetuity-pengvin/releases/tag/v0.5.16-10",
+      "externalId": "tag:github.com,2008:Repository/1509128642/v0.5.16-10",
+      "notify": true,
+      "detectedAt": "2026-12-27T01:51:51Z"
+    },
+    {
+      "id": "89335fa715ba5ad719245779",
+      "timestamp": "2026-12-26T22:35:23Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: burhan522/perpetuity-pengvin",
+      "message": "Perpetuity 0.5.16 (PengVIn build 9) — burhan522/perpetuity-pengvin",
+      "url": "https://github.com/SilentProvider244/perpetuity-pengvin/releases/tag/v0.5.16-9",
+      "externalId": "tag:github.com,2008:Repository/1509128642/v0.5.16-9",
+      "notify": true,
+      "detectedAt": "2026-12-27T01:51:51Z"
+    },
+    {
+      "id": "21b1d032aaf7d54e9916edb2",
+      "timestamp": "2026-12-26T23:40:52Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: dliedke/gta6master-vodka",
+      "message": "GTA VI Trainer v0.5 — dliedke/gta6master-vodka",
+      "url": "https://github.com/dliedke/gta6trainer/releases/tag/2026-12-26.3",
+      "externalId": "tag:github.com,2008:Repository/1490570276/2026-12-26.3",
+      "notify": true,
+      "detectedAt": "2026-12-27T01:51:51Z"
+    },
+    {
+      "id": "0b5e4df63bb9d3769f43c7d6",
+      "timestamp": "2026-12-27T01:51:51Z",
+      "source": "portwatch",
+      "category": "portRanking",
+      "title": "Atualização do ranking PortWatch VI",
+      "message": "victory-bogdy: 94.6% → 94.7%\nvictory-bogdy: posição 3 → 2\nlarp-more-better: 94.8% → 94.3%\nlarp-more-better: posição 2 → 3\nSuspect: 93.4% → 93.1%\ncoroq: 92.5% → 92.9%\ncoroq: posição 7 → 5\ntequila: posição 5 → 6\nDarner: 92.7% → 91.6%\nDarner: posição 6 → 7\nLarpCity: 3.0% → 27.0%",
+      "url": "https://portwatch-vi.xyz/",
+      "externalId": "457f33ffc518669742a5416a7d4e24a29517d538a1b7c74c18480a926100544e",
       "notify": true
     }
   ],
