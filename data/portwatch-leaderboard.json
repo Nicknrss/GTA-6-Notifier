@@ -1,151 +1,160 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-12-28T11:16:36Z",
+  "lastUpdated": "2026-12-28T21:35:12Z",
   "baselineComplete": true,
   "entries": [
     {
       "id": "pengvin",
       "name": "PengVIn",
-      "score": 96.6,
-      "testers": 265,
+      "score": 96.4,
+      "testers": 278,
       "mode": "on",
       "repo": "rad:z2K8fticzSEZb5PF9YDFk2GHY3V3b@iris.radicle.network",
       "position": 1
     },
     {
-      "id": "suspect",
-      "name": "Suspect",
-      "score": 96.5,
-      "testers": 69,
+      "id": "recompdev-tequila",
+      "name": "tequila",
+      "score": 96.4,
+      "testers": 86,
       "mode": "on",
-      "repo": "DKSus17/Suspect",
+      "repo": "recompdev/tequila",
       "position": 2
     },
     {
       "id": "vodka-continued",
       "name": "vodka-continued",
-      "score": 95.7,
-      "testers": 151,
+      "score": 95.8,
+      "testers": 175,
       "mode": "on",
       "repo": "codefloe.com/ClemEsBot1/vodka-continued",
       "position": 3
     },
     {
-      "id": "larp-more-better",
-      "name": "larp-more-better",
-      "score": 95.0,
-      "testers": 247,
+      "id": "suspect",
+      "name": "Suspect",
+      "score": 95.8,
+      "testers": 108,
       "mode": "on",
-      "repo": "larp-more-better/larp-more-better",
+      "repo": "DKSus17/Suspect",
       "position": 4
     },
     {
-      "id": "recompdev-tequila",
-      "name": "tequila",
-      "score": 94.1,
-      "testers": 64,
+      "id": "larp-more-better",
+      "name": "larp-more-better",
+      "score": 94.9,
+      "testers": 251,
       "mode": "on",
-      "repo": "recompdev/tequila",
+      "repo": "larp-more-better/larp-more-better",
       "position": 5
     },
     {
       "id": "darner",
       "name": "Darner",
-      "score": 94.0,
-      "testers": 64,
+      "score": 94.7,
+      "testers": 69,
       "mode": "on",
       "repo": "rad:z3ULDktgDAGeQZNxJa1e6gfoNzFzt@oak.radicle.garden",
       "position": 6
     },
     {
+      "id": "mandy",
+      "name": "mandy",
+      "score": 94.4,
+      "testers": 33,
+      "mode": "on",
+      "repo": "MandyFR/mandy",
+      "position": 7
+    },
+    {
       "id": "victory-bogdy",
       "name": "victory-bogdy",
-      "score": 93.7,
-      "testers": 158,
+      "score": 93.4,
+      "testers": 178,
       "mode": "on",
       "repo": "rad:zAcnoYcDAjaT2pVwiEwrtdHZ2DRk@iris.radicle.network",
-      "position": 7
+      "position": 8
     },
     {
       "id": "coroq",
       "name": "coroq",
-      "score": 91.5,
-      "testers": 83,
+      "score": 92.1,
+      "testers": 87,
       "mode": "on",
       "repo": "rad:z4UZCHMaBaq3yLXwHoG1q5DXVQL5U@seed.radicle.garden",
-      "position": 8
+      "position": 9
     },
     {
-      "id": "mandy",
-      "name": "mandy",
-      "score": 91.5,
-      "testers": 29,
+      "id": "vcrr",
+      "name": "vcrr",
+      "score": 90.8,
+      "testers": 25,
       "mode": "on",
-      "repo": "MandyFR/mandy",
-      "position": 9
+      "repo": "sh4rron/vcrr",
+      "position": 10
     },
     {
       "id": "vodka-rdna",
       "name": "vodka-rdna",
-      "score": 90.0,
-      "testers": 88,
+      "score": 89.4,
+      "testers": 85,
       "mode": "on",
       "repo": null,
-      "position": 10
+      "position": 11
+    },
+    {
+      "id": "palmline",
+      "name": "Palmline",
+      "score": 40.6,
+      "testers": 27,
+      "mode": "on",
+      "repo": "DismalWraps/Palmline",
+      "position": 12
     },
     {
       "id": "kelvaroq",
       "name": "Kelvaroq",
       "score": 30.0,
-      "testers": 64,
+      "testers": 65,
       "mode": "on",
       "repo": "fablinoo/kelvaroq",
-      "position": 11
-    },
-    {
-      "id": "yotikz",
-      "name": "yotikz",
-      "score": 30.0,
-      "testers": 63,
-      "mode": "on",
-      "repo": "Kosko4578/yotikz",
-      "position": 12
+      "position": 13
     },
     {
       "id": "clancy-larp",
       "name": "clancy-larp",
       "score": 30.0,
-      "testers": 51,
+      "testers": 62,
       "mode": "on",
       "repo": "ka1qux/clancy-larp",
-      "position": 13
+      "position": 14
+    },
+    {
+      "id": "yotikz",
+      "name": "yotikz",
+      "score": 30.0,
+      "testers": 61,
+      "mode": "on",
+      "repo": "Kosko4578/yotikz",
+      "position": 15
     },
     {
       "id": "larpcity",
       "name": "larpcity",
       "score": 30.0,
-      "testers": 32,
+      "testers": 33,
       "mode": "on",
       "repo": null,
-      "position": 14
-    },
-    {
-      "id": "palmline",
-      "name": "Palmline",
-      "score": 30.0,
-      "testers": 26,
-      "mode": "on",
-      "repo": "DismalWraps/Palmline",
-      "position": 15
+      "position": 16
     },
     {
       "id": "cnf",
       "name": "LarpCity",
       "score": 3.0,
-      "testers": 48,
+      "testers": 43,
       "mode": "on",
       "repo": null,
-      "position": 16
+      "position": 17
     }
   ],
   "history": [
@@ -12387,6 +12396,164 @@
           "position": 16
         }
       ]
+    },
+    {
+      "timestamp": "2026-12-28T21:35:12Z",
+      "entries": [
+        {
+          "id": "pengvin",
+          "name": "PengVIn",
+          "score": 96.4,
+          "testers": 278,
+          "mode": "on",
+          "repo": "rad:z2K8fticzSEZb5PF9YDFk2GHY3V3b@iris.radicle.network",
+          "position": 1
+        },
+        {
+          "id": "recompdev-tequila",
+          "name": "tequila",
+          "score": 96.4,
+          "testers": 86,
+          "mode": "on",
+          "repo": "recompdev/tequila",
+          "position": 2
+        },
+        {
+          "id": "vodka-continued",
+          "name": "vodka-continued",
+          "score": 95.8,
+          "testers": 175,
+          "mode": "on",
+          "repo": "codefloe.com/ClemEsBot1/vodka-continued",
+          "position": 3
+        },
+        {
+          "id": "suspect",
+          "name": "Suspect",
+          "score": 95.8,
+          "testers": 108,
+          "mode": "on",
+          "repo": "DKSus17/Suspect",
+          "position": 4
+        },
+        {
+          "id": "larp-more-better",
+          "name": "larp-more-better",
+          "score": 94.9,
+          "testers": 251,
+          "mode": "on",
+          "repo": "larp-more-better/larp-more-better",
+          "position": 5
+        },
+        {
+          "id": "darner",
+          "name": "Darner",
+          "score": 94.7,
+          "testers": 69,
+          "mode": "on",
+          "repo": "rad:z3ULDktgDAGeQZNxJa1e6gfoNzFzt@oak.radicle.garden",
+          "position": 6
+        },
+        {
+          "id": "mandy",
+          "name": "mandy",
+          "score": 94.4,
+          "testers": 33,
+          "mode": "on",
+          "repo": "MandyFR/mandy",
+          "position": 7
+        },
+        {
+          "id": "victory-bogdy",
+          "name": "victory-bogdy",
+          "score": 93.4,
+          "testers": 178,
+          "mode": "on",
+          "repo": "rad:zAcnoYcDAjaT2pVwiEwrtdHZ2DRk@iris.radicle.network",
+          "position": 8
+        },
+        {
+          "id": "coroq",
+          "name": "coroq",
+          "score": 92.1,
+          "testers": 87,
+          "mode": "on",
+          "repo": "rad:z4UZCHMaBaq3yLXwHoG1q5DXVQL5U@seed.radicle.garden",
+          "position": 9
+        },
+        {
+          "id": "vcrr",
+          "name": "vcrr",
+          "score": 90.8,
+          "testers": 25,
+          "mode": "on",
+          "repo": "sh4rron/vcrr",
+          "position": 10
+        },
+        {
+          "id": "vodka-rdna",
+          "name": "vodka-rdna",
+          "score": 89.4,
+          "testers": 85,
+          "mode": "on",
+          "repo": null,
+          "position": 11
+        },
+        {
+          "id": "palmline",
+          "name": "Palmline",
+          "score": 40.6,
+          "testers": 27,
+          "mode": "on",
+          "repo": "DismalWraps/Palmline",
+          "position": 12
+        },
+        {
+          "id": "kelvaroq",
+          "name": "Kelvaroq",
+          "score": 30.0,
+          "testers": 65,
+          "mode": "on",
+          "repo": "fablinoo/kelvaroq",
+          "position": 13
+        },
+        {
+          "id": "clancy-larp",
+          "name": "clancy-larp",
+          "score": 30.0,
+          "testers": 62,
+          "mode": "on",
+          "repo": "ka1qux/clancy-larp",
+          "position": 14
+        },
+        {
+          "id": "yotikz",
+          "name": "yotikz",
+          "score": 30.0,
+          "testers": 61,
+          "mode": "on",
+          "repo": "Kosko4578/yotikz",
+          "position": 15
+        },
+        {
+          "id": "larpcity",
+          "name": "larpcity",
+          "score": 30.0,
+          "testers": 33,
+          "mode": "on",
+          "repo": null,
+          "position": 16
+        },
+        {
+          "id": "cnf",
+          "name": "LarpCity",
+          "score": 3.0,
+          "testers": 43,
+          "mode": "on",
+          "repo": null,
+          "position": 17
+        }
+      ]
     }
   ],
   "waiting": [
@@ -12399,42 +12566,34 @@
       "repo": "Praisser/DarlingLucia"
     },
     {
-      "id": "vcrr",
-      "name": "vcrr",
-      "score": 89.5,
-      "testers": 21,
-      "mode": "on",
-      "repo": "sh4rron/vcrr"
-    },
-    {
       "id": "kestrel-next",
       "name": "kestrel-next",
       "score": 30.0,
-      "testers": 18,
+      "testers": 20,
       "mode": "on",
       "repo": "niansi12580/kestrel-next"
+    },
+    {
+      "id": "shadder",
+      "name": "SHADDER",
+      "score": 91.4,
+      "testers": 17,
+      "mode": "on",
+      "repo": "shadder6/SHADDER"
     },
     {
       "id": "victoryx",
       "name": "ReVive",
       "score": 0.0,
-      "testers": 14,
+      "testers": 13,
       "mode": "on",
       "repo": "VictoryX-dev/Revive"
-    },
-    {
-      "id": "shadder",
-      "name": "SHADDER",
-      "score": 30.0,
-      "testers": 14,
-      "mode": "on",
-      "repo": "shadder6/SHADDER"
     },
     {
       "id": "vividia",
       "name": "VIvidia",
       "score": 30.0,
-      "testers": 11,
+      "testers": 12,
       "mode": "on",
       "repo": "RedLightDOWN/VIvidia"
     },
@@ -12463,20 +12622,20 @@
       "repo": "baddaybiscuit/vodka-biscuit"
     },
     {
-      "id": "larp-amd-rdna1",
-      "name": "larp-amd-rdna1",
+      "id": "vilocity",
+      "name": "vilocity",
       "score": 0.0,
       "testers": 8,
       "mode": "on",
-      "repo": "my-git-mirrors/larp-amd-rdna1"
+      "repo": "gitlab.com/voidopcode0x/vilocity"
     },
     {
-      "id": "vilocity",
-      "name": "vilocity",
-      "score": 3.0,
-      "testers": 8,
+      "id": "larp-amd-rdna1",
+      "name": "larp-amd-rdna1",
+      "score": 0.0,
+      "testers": 7,
       "mode": "on",
-      "repo": "gitlab.com/voidopcode0x/vilocity"
+      "repo": "my-git-mirrors/larp-amd-rdna1"
     },
     {
       "id": "larp-nomesh-patch",
@@ -12485,6 +12644,14 @@
       "testers": 6,
       "mode": "on",
       "repo": "cgz12345/larp-nomesh-patch"
+    },
+    {
+      "id": "polka",
+      "name": "polka",
+      "score": 30.0,
+      "testers": 5,
+      "mode": "on",
+      "repo": "polka-port/polka"
     },
     {
       "id": "larp",
@@ -12533,14 +12700,6 @@
       "testers": 4,
       "mode": "on",
       "repo": "arshiatxd/miamiVice"
-    },
-    {
-      "id": "polka",
-      "name": "polka",
-      "score": 30.0,
-      "testers": 4,
-      "mode": "on",
-      "repo": "polka-port/polka"
     },
     {
       "id": "nacho-rdna1",
@@ -12655,14 +12814,6 @@
       "repo": "Korruptt-cd/K0rruptt"
     },
     {
-      "id": "larp-amd-rx6000-21x9-custom",
-      "name": "larp-amd-rx6000-21x9-custom",
-      "score": 0.0,
-      "testers": 1,
-      "mode": "on",
-      "repo": "Jarvis-69/larp-amd-rx6000-21x9-custom"
-    },
-    {
       "id": "port-gellhorn",
       "name": "port-gellhorn",
       "score": 0.0,
@@ -12689,7 +12840,7 @@
     {
       "id": "vi-aio",
       "name": "VI-AIO",
-      "score": 3.0,
+      "score": 0.0,
       "testers": 1,
       "mode": "on",
       "repo": "rad:z34m8KP95dmnnc4vqAYsKDMaKjzjt@rosa.radicle.network"
@@ -12719,6 +12870,14 @@
       "repo": "VexFlint/Flint-VI"
     },
     {
+      "id": "larp-amd-rx6000-21x9-custom",
+      "name": "larp-amd-rx6000-21x9-custom",
+      "score": 0.0,
+      "testers": 0,
+      "mode": "on",
+      "repo": "Jarvis-69/larp-amd-rx6000-21x9-custom"
+    },
+    {
       "id": "nocx",
       "name": "nocx",
       "score": 0.0,
@@ -12744,5 +12903,5 @@
     }
   ],
   "source": "PortWatch Lab community.json",
-  "sourceUpdatedAt": "2026-12-28T11:07:25.165Z"
+  "sourceUpdatedAt": "2026-12-28T21:22:22.305Z"
 }
