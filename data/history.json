@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-12-27T23:25:37Z",
+  "lastUpdated": "2026-12-28T03:06:52Z",
   "events": [
     {
       "category": "githubRelease",
@@ -29974,6 +29974,41 @@
       "message": "Último registro (PengVIn): 96.4% → 96.6%",
       "url": "https://portwatch-vi.xyz/",
       "externalId": "latest-portwatch-lab:96.4:96.6:PengVIn",
+      "notify": true
+    },
+    {
+      "id": "b392435ab42bd2ab39ca6246",
+      "timestamp": "2026-12-28T00:54:29Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: dazacode/vilauncher",
+      "message": "VILauncher v2.5.6 — dazacode/vilauncher",
+      "url": "https://github.com/dazacode/vilauncher/releases/tag/v2.5.6",
+      "externalId": "tag:github.com,2008:Repository/1473835621/v2.5.6",
+      "notify": true,
+      "detectedAt": "2026-12-28T03:06:52Z"
+    },
+    {
+      "id": "05eaeb44db75510f42f8dd52",
+      "timestamp": "2026-12-27T23:39:00Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: DVS-code/Vice-City-Studio",
+      "message": "Vice City Studio 0.7.3 — DVS-code/Vice-City-Studio",
+      "url": "https://github.com/DVS-code/Vice-City-Studio/releases/tag/v0.7.3",
+      "externalId": "tag:github.com,2008:Repository/1494567405/v0.7.3",
+      "notify": true,
+      "detectedAt": "2026-12-28T03:06:52Z"
+    },
+    {
+      "id": "c3750a7416f36bf2ff142456",
+      "timestamp": "2026-12-28T03:06:52Z",
+      "source": "portwatch",
+      "category": "portRanking",
+      "title": "Atualização do ranking PortWatch VI",
+      "message": "vodka-continued: 96.5% → 96.3%\nSuspect: 95.5% → 95.6%\nDarner: 95.1% → 95.2%\nlarp-more-better: 94.7% → 94.8%\ntequila: 94.0% → 94.5%\nmandy: 91.6% → 91.7%",
+      "url": "https://portwatch-vi.xyz/",
+      "externalId": "0dbbcd4d335836e1f0e4900032017b66da0888f424600f8f2c03e79e73f17763",
       "notify": true
     }
   ],
