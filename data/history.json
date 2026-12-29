@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-12-29T03:59:04Z",
+  "lastUpdated": "2026-12-29T12:17:48Z",
   "events": [
     {
       "category": "githubRelease",
@@ -30340,6 +30340,76 @@
       "message": "Último registro (PengVIn): 96.4% → 96.0%",
       "url": "https://portwatch-vi.xyz/",
       "externalId": "latest-portwatch-lab:96.4:96.0:PengVIn",
+      "notify": true
+    },
+    {
+      "id": "29cad9a7f39f12b22ab4f05f",
+      "timestamp": "2026-12-29T09:33:49Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: APOTHEKKER/GrandTheftMenu",
+      "message": "GTM [v1.0.5] – PS5 & PC (XBOX) — APOTHEKKER/GrandTheftMenu",
+      "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/tag/v1.0.5",
+      "externalId": "tag:github.com,2008:Repository/1491509958/v1.0.5",
+      "notify": true,
+      "detectedAt": "2026-12-29T12:17:48Z"
+    },
+    {
+      "id": "9b6ced00573018618b8874d1",
+      "timestamp": "2026-12-29T04:28:30Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: APOTHEKKER/GrandTheftMenu",
+      "message": "GTM [v1.0.4] – PS5 & PC (XBOX) — APOTHEKKER/GrandTheftMenu",
+      "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/tag/v1.0.4",
+      "externalId": "tag:github.com,2008:Repository/1491509958/v1.0.4",
+      "notify": true,
+      "detectedAt": "2026-12-29T12:17:48Z"
+    },
+    {
+      "id": "bf26c98d9771f831d67346d0",
+      "timestamp": "2026-12-29T04:05:50Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: APOTHEKKER/GrandTheftMenu",
+      "message": "GTM v1.0.3-lmb.1 – LarpMoreBetter test (#36) — APOTHEKKER/GrandTheftMenu",
+      "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/tag/v1.0.3-lmb.1",
+      "externalId": "tag:github.com,2008:Repository/1491509958/v1.0.3-lmb.1",
+      "notify": true,
+      "detectedAt": "2026-12-29T12:17:48Z"
+    },
+    {
+      "id": "5bf88c2ef59b9a9ab48b6f03",
+      "timestamp": "2026-12-29T08:16:34Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: banane-dev/GTA6-VehiclePreview-Saved-Vehicles",
+      "message": "VehiclePreview v1.0.1 – Saved Vehicle Photos & Stats — banane-dev/GTA6-VehiclePreview-Saved-Vehicles",
+      "url": "https://github.com/banane-dev/GTA6-VehiclePreview-Saved-Vehicles/releases/tag/v1.0.1",
+      "externalId": "tag:github.com,2008:Repository/1515838221/v1.0.1",
+      "notify": true,
+      "detectedAt": "2026-12-29T12:17:48Z"
+    },
+    {
+      "id": "30ec0e51fb1b1391f038afea",
+      "timestamp": "2026-12-29T12:17:48Z",
+      "source": "portwatch",
+      "category": "portRanking",
+      "title": "Atualização do ranking PortWatch VI",
+      "message": "PengVIn: 96.0% → 98.6%\nlarp-more-better: 95.1% → 97.2%\nlarp-more-better: posição 4 → 2\nvodka-continued: 95.8% → 96.9%\nSuspect: 95.9% → 96.4%\nSuspect: posição 2 → 4\nvictory-bogdy: 93.6% → 96.2%\nvictory-bogdy: posição 6 → 5\nDarner: 93.5% → 96.2%\nDarner: posição 7 → 6\ncoroq: 92.0% → 94.1%\ncoroq: posição 8 → 7\nmandy: 94.8% → 92.8%\nmandy: posição 5 → 8\nclancy-larp: 30.0% → 92.4%\nclancy-larp: posição 14 → 9\nyotikz: posição 15 → 10\nSaiu do ranking: vcrr\nSaiu do ranking: vodka-rdna\nSaiu do ranking: Palmline\nSaiu do ranking: larpcity\nSaiu do ranking: Kelvaroq\nSaiu do ranking: LarpCity",
+      "url": "https://portwatch-vi.xyz/",
+      "externalId": "a1aab89909bd170b5f3b6fad2e358c72c6b97344e1b583cd2f35f54f6cd02936",
+      "notify": true
+    },
+    {
+      "id": "dbdd04a84080947aa153d97e",
+      "timestamp": "2026-12-29T12:17:48Z",
+      "source": "portwatch",
+      "category": "portGeneral",
+      "title": "Novo progresso PortWatch VI",
+      "message": "Último registro (PengVIn): 96.0% → 98.6%",
+      "url": "https://portwatch-vi.xyz/",
+      "externalId": "latest-portwatch-lab:96.0:98.6:PengVIn",
       "notify": true
     }
   ],
