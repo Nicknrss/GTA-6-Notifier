@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-12-28T21:35:12Z",
+  "lastUpdated": "2026-12-29T03:59:04Z",
   "events": [
     {
       "category": "githubRelease",
@@ -30198,6 +30198,148 @@
       "message": "Último registro (PengVIn): 96.6% → 96.4%",
       "url": "https://portwatch-vi.xyz/",
       "externalId": "latest-portwatch-lab:96.6:96.4:PengVIn",
+      "notify": true
+    },
+    {
+      "id": "c3981e5d94e184edd96a801a",
+      "timestamp": "2026-12-29T02:28:00Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: APOTHEKKER/GrandTheftMenu",
+      "message": "GTM v1.0.3-bp.1 – backport test (#35) — APOTHEKKER/GrandTheftMenu",
+      "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/tag/v1.0.3-bp.1",
+      "externalId": "tag:github.com,2008:Repository/1491509958/v1.0.3-bp.1",
+      "notify": true,
+      "detectedAt": "2026-12-29T03:59:04Z"
+    },
+    {
+      "id": "2c4b1073ab2472a76ad7611a",
+      "timestamp": "2026-12-29T02:02:26Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: APOTHEKKER/GrandTheftMenu",
+      "message": "GTM [v1.0.3] – PS5 & PC (XBOX) — APOTHEKKER/GrandTheftMenu",
+      "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/tag/v1.0.3",
+      "externalId": "tag:github.com,2008:Repository/1491509958/v1.0.3",
+      "notify": true,
+      "detectedAt": "2026-12-29T03:59:04Z"
+    },
+    {
+      "id": "8c4f6625be77dcdff692fa47",
+      "timestamp": "2026-12-29T01:25:39Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: atatotata/kerosene-addons",
+      "message": "stealthsight-v0.2.0 — atatotata/kerosene-addons",
+      "url": "https://github.com/atatotata/kerosene-addons/releases/tag/stealthsight-v0.2.0",
+      "externalId": "tag:github.com,2008:Repository/1505874548/stealthsight-v0.2.0",
+      "notify": true,
+      "detectedAt": "2026-12-29T03:59:04Z"
+    },
+    {
+      "id": "77603ce688b5e86437156cce",
+      "timestamp": "2026-12-29T01:25:37Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: atatotata/kerosene-addons",
+      "message": "statedit-v0.3.1 — atatotata/kerosene-addons",
+      "url": "https://github.com/atatotata/kerosene-addons/releases/tag/statedit-v0.3.1",
+      "externalId": "tag:github.com,2008:Repository/1505874548/statedit-v0.3.1",
+      "notify": true,
+      "detectedAt": "2026-12-29T03:59:04Z"
+    },
+    {
+      "id": "00710513c1df423f2a103b58",
+      "timestamp": "2026-12-29T01:25:42Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: atatotata/kerosene-addons",
+      "message": "mapesp-v0.2.0 — atatotata/kerosene-addons",
+      "url": "https://github.com/atatotata/kerosene-addons/releases/tag/mapesp-v0.2.0",
+      "externalId": "tag:github.com,2008:Repository/1505874548/mapesp-v0.2.0",
+      "notify": true,
+      "detectedAt": "2026-12-29T03:59:04Z"
+    },
+    {
+      "id": "62b4d08c76a1803ba69e77b7",
+      "timestamp": "2026-12-29T01:25:36Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: atatotata/kerosene-addons",
+      "message": "bodyguardsplus-v0.1.25 — atatotata/kerosene-addons",
+      "url": "https://github.com/atatotata/kerosene-addons/releases/tag/bodyguardsplus-v0.1.25",
+      "externalId": "tag:github.com,2008:Repository/1505874548/bodyguardsplus-v0.1.25",
+      "notify": true,
+      "detectedAt": "2026-12-29T03:59:04Z"
+    },
+    {
+      "id": "e6b8d700d9ce8552a9442c25",
+      "timestamp": "2026-12-29T02:19:15Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: cipriansimion2584-cmyk/gta6-ro",
+      "message": "GTA VI RO v1.40 — Instalator & Traducere in Romana — cipriansimion2584-cmyk/gta6-ro",
+      "url": "https://github.com/cipriansimion2584-cmyk/gta6-ro/releases/tag/v1.40",
+      "externalId": "tag:github.com,2008:Repository/1498325721/v1.40",
+      "notify": true,
+      "detectedAt": "2026-12-29T03:59:04Z"
+    },
+    {
+      "id": "2b20137f841ff9a4392effb0",
+      "timestamp": "2026-12-29T02:54:27Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: DKSus17/Suspect",
+      "message": "Suspect v3.1.1 · Shadows fixed and ultrawide support in Suspect Native — DKSus17/Suspect",
+      "url": "https://github.com/DKSus17/Suspect/releases/tag/v3.1.1",
+      "externalId": "tag:github.com,2008:Repository/1502722960/v3.1.1",
+      "notify": true,
+      "detectedAt": "2026-12-29T03:59:04Z"
+    },
+    {
+      "id": "0f3b1651e50ff0edc11dd415",
+      "timestamp": "2026-12-28T23:00:13Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: DKSus17/Suspect",
+      "message": "Suspect v3.1.0 · More settings for Suspect Native, VIrage and Suspect Boost — DKSus17/Suspect",
+      "url": "https://github.com/DKSus17/Suspect/releases/tag/v3.1.0",
+      "externalId": "tag:github.com,2008:Repository/1502722960/v3.1.0",
+      "notify": true,
+      "detectedAt": "2026-12-29T03:59:04Z"
+    },
+    {
+      "id": "8c4ca40adf7144e999c785b4",
+      "timestamp": "2026-12-28T22:00:04Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: Fritix8477/leonida-dispatch",
+      "message": "Leonida Dispatch — FR.3.42 — Fritix8477/leonida-dispatch",
+      "url": "https://github.com/Fritix8477/leonida-dispatch/releases/tag/v1.1.12-fr.3.42",
+      "externalId": "tag:github.com,2008:Repository/1499714039/v1.1.12-fr.3.42",
+      "notify": true,
+      "detectedAt": "2026-12-29T03:59:04Z"
+    },
+    {
+      "id": "9115e3151af76f117356c88f",
+      "timestamp": "2026-12-29T03:59:04Z",
+      "source": "portwatch",
+      "category": "portRanking",
+      "title": "Atualização do ranking PortWatch VI",
+      "message": "PengVIn: 96.4% → 96.0%\nSuspect: 95.8% → 95.9%\nSuspect: posição 4 → 2\nlarp-more-better: 94.9% → 95.1%\nlarp-more-better: posição 5 → 4\nmandy: 94.4% → 94.8%\nmandy: posição 7 → 5\nvictory-bogdy: 93.4% → 93.6%\nvictory-bogdy: posição 8 → 6\nDarner: 94.7% → 93.5%\nDarner: posição 6 → 7\ncoroq: 92.1% → 92.0%\ncoroq: posição 9 → 8\nvcrr: 90.8% → 90.1%\nvcrr: posição 10 → 9\nvodka-rdna: posição 11 → 10\nPalmline: 40.6% → 87.8%\nPalmline: posição 12 → 11\nlarpcity: 30.0% → 86.7%\nlarpcity: posição 16 → 12\nLarpCity: posição 17 → 16\nSaiu do ranking: tequila",
+      "url": "https://portwatch-vi.xyz/",
+      "externalId": "d4bfd9338d54a887d5dd3b810c362be7987c88c96ff197f79249f53feb2ffd2d",
+      "notify": true
+    },
+    {
+      "id": "87ed8d3db323ff579e113b9e",
+      "timestamp": "2026-12-29T03:59:04Z",
+      "source": "portwatch",
+      "category": "portGeneral",
+      "title": "Novo progresso PortWatch VI",
+      "message": "Último registro (PengVIn): 96.4% → 96.0%",
+      "url": "https://portwatch-vi.xyz/",
+      "externalId": "latest-portwatch-lab:96.4:96.0:PengVIn",
       "notify": true
     }
   ],
