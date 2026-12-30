@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-12-30T08:08:25Z",
+  "lastUpdated": "2026-12-30T16:03:44Z",
   "events": [
     {
       "category": "githubRelease",
@@ -32674,6 +32674,125 @@
       "message": "Suspect: 97.1% → 97.6%\nvictory-bogdy: 95.8% → 96.2%\nmandy: 91.0% → 94.6%\nmandy: posição 9 → 8\nclancy-larp: 91.0% → 91.6%\nclancy-larp: posição 8 → 9",
       "url": "https://portwatch-vi.xyz/",
       "externalId": "af6c4ab7b0fb53e267437f3b050e0b1de2ace6218129b1e90bee3c8d0917ea72",
+      "notify": true
+    },
+    {
+      "id": "2c24ad332a225998d6c587ed",
+      "timestamp": "2026-12-30T14:40:06Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: 0x000NULL/vicehook",
+      "message": "v0.38.1 — 0x000NULL/vicehook",
+      "url": "https://github.com/0x000NULL/vicehook/releases/tag/v0.38.1",
+      "externalId": "tag:github.com,2008:Repository/1478483229/v0.38.1",
+      "notify": true,
+      "detectedAt": "2026-12-30T16:03:44Z"
+    },
+    {
+      "id": "9143f9040f5de3af28cc478c",
+      "timestamp": "2026-12-30T11:24:28Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: 33noah3/nModMenu",
+      "message": "nModMenu v1.3.4 — 33noah3/nModMenu",
+      "url": "https://github.com/33noah3/nModMenu/releases/tag/v1.3.4",
+      "externalId": "tag:github.com,2008:Repository/1506895955/v1.3.4",
+      "notify": true,
+      "detectedAt": "2026-12-30T16:03:44Z"
+    },
+    {
+      "id": "ecc2a0c1df4b86fa9c31d499",
+      "timestamp": "2026-12-30T13:16:05Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: alobcn/americas-launcher-offline-cn",
+      "message": "AmericasLauncher 完全离线中文版 v3.6.11 — alobcn/americas-launcher-offline-cn",
+      "url": "https://github.com/alobcn/americas-launcher-offline-cn/releases/tag/v3.6.11",
+      "externalId": "tag:github.com,2008:Repository/1516613753/v3.6.11",
+      "notify": true,
+      "detectedAt": "2026-12-30T16:03:44Z"
+    },
+    {
+      "id": "f9bcdf2caf4be03d3fd9e254",
+      "timestamp": "2026-12-30T15:43:40Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: C1yHAX/bbc-continued",
+      "message": "BBC Continued 1.0.2 — C1yHAX/bbc-continued",
+      "url": "https://github.com/C1yHAX/bbc-continued/releases/tag/v1.0.2",
+      "externalId": "tag:github.com,2008:Repository/1517561449/v1.0.2",
+      "notify": true,
+      "detectedAt": "2026-12-30T16:03:44Z"
+    },
+    {
+      "id": "566838c8fae14cdbadec0d0a",
+      "timestamp": "2026-12-30T15:14:41Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: ctform/JaviMap",
+      "message": "JaviMap v0.8.1 — ctform/JaviMap",
+      "url": "https://github.com/ctform/JaviMap/releases/tag/v0.8.1",
+      "externalId": "tag:github.com,2008:Repository/1509880018/v0.8.1",
+      "notify": true,
+      "detectedAt": "2026-12-30T16:03:44Z"
+    },
+    {
+      "id": "4f8436d037757f4ecee05f8d",
+      "timestamp": "2026-12-30T15:14:42Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: ctform/JaviMap",
+      "message": "JaviMap v0.8.0 — ctform/JaviMap",
+      "url": "https://github.com/ctform/JaviMap/releases/tag/v0.8.0",
+      "externalId": "tag:github.com,2008:Repository/1509880018/v0.8.0",
+      "notify": true,
+      "detectedAt": "2026-12-30T16:03:44Z"
+    },
+    {
+      "id": "4f757b3b624db92508570e20",
+      "timestamp": "2026-12-30T15:03:23Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: CrumbleCode/aVIary",
+      "message": "aVIary 0.1.24 — CrumbleCode/aVIary",
+      "url": "https://github.com/CrumbleCode/aVIary/releases/tag/v0.1.24",
+      "externalId": "tag:github.com,2008:Repository/1493770758/v0.1.24",
+      "notify": true,
+      "detectedAt": "2026-12-30T16:03:44Z"
+    },
+    {
+      "id": "bfa5e07f2ff13d43d722d3b6",
+      "timestamp": "2026-12-30T15:13:42Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: dliedke/gta6master-vodka",
+      "message": "GTA VI Trainer v1.0 — dliedke/gta6master-vodka",
+      "url": "https://github.com/dliedke/gta6trainer/releases/tag/2026-12-30",
+      "externalId": "tag:github.com,2008:Repository/1490570276/2026-12-30",
+      "notify": true,
+      "detectedAt": "2026-12-30T16:03:44Z"
+    },
+    {
+      "id": "d4555c6a87811b90ba645a85",
+      "timestamp": "2026-12-30T09:33:52Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: evaildev/vodka-evail",
+      "message": "Evail's DriveHUD v3.0.0: put it where you like, electric cars, more ports — evaildev/vodka-evail",
+      "url": "https://github.com/evaildev/DriveHUD/releases/tag/v3.0.0",
+      "externalId": "tag:github.com,2008:Repository/1497615640/v3.0.0",
+      "notify": true,
+      "detectedAt": "2026-12-30T16:03:44Z"
+    },
+    {
+      "id": "3894d907e9ee6064ec4d864c",
+      "timestamp": "2026-12-30T16:03:44Z",
+      "source": "portwatch",
+      "category": "portRanking",
+      "title": "Atualização do ranking PortWatch VI",
+      "message": "vodka-continued: posição 5 → 4\nlarp-more-better: 96.5% → 96.2%\nlarp-more-better: posição 4 → 5\nmandy: 94.6% → 94.9%\nmandy: posição 8 → 7\ncoroq: posição 7 → 8\nclancy-larp: 91.6% → 91.0%",
+      "url": "https://portwatch-vi.xyz/",
+      "externalId": "2583b48d1aa4625f30bb17c4e1f8b0e3b6ea33aaf7df5d501dbe0377267fa5f9",
       "notify": true
     }
   ],
