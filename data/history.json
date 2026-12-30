@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-12-30T01:21:30Z",
+  "lastUpdated": "2026-12-30T08:08:25Z",
   "events": [
     {
       "category": "githubRelease",
@@ -32591,6 +32591,89 @@
       "message": "Suspect: 96.7% → 97.1%\nDarner: 96.5% → 96.9%\nDarner: posição 5 → 3\nlarp-more-better: posição 3 → 4\nvodka-continued: posição 4 → 5\nvictory-bogdy: 95.5% → 95.8%\ncoroq: 95.0% → 94.6%\nclancy-larp: 92.1% → 91.0%\nclancy-larp: posição 9 → 8\nmandy: 93.4% → 91.0%\nmandy: posição 8 → 9",
       "url": "https://portwatch-vi.xyz/",
       "externalId": "b0514949dbb99df7493a950dc04fd78ad31eb93ff543ec98047d391e3698cd1c",
+      "notify": true
+    },
+    {
+      "id": "a662d8dadcf25e5ab5c21da5",
+      "timestamp": "2026-12-30T08:04:05Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: ACDevkit/Kerosene-Installer",
+      "message": "Kerosene Installer 2.0.0 — ACDevkit/Kerosene-Installer",
+      "url": "https://github.com/ACDevkit/Kerosene-Installer/releases/tag/v2.0.0",
+      "externalId": "tag:github.com,2008:Repository/1506630828/v2.0.0",
+      "notify": true,
+      "detectedAt": "2026-12-30T08:08:25Z"
+    },
+    {
+      "id": "3d15ddce4c990da0aa480fd8",
+      "timestamp": "2026-12-30T04:43:20Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: aimuka/gta6-pc-port-tracker",
+      "message": "Vice Port Radar 1.0.15 · Windows x64 — aimuka/gta6-pc-port-tracker",
+      "url": "https://github.com/aimuka/gta6-pc-port-tracker/releases/tag/v1.0.15",
+      "externalId": "tag:github.com,2008:Repository/1485544795/v1.0.15",
+      "notify": true,
+      "detectedAt": "2026-12-30T08:08:25Z"
+    },
+    {
+      "id": "4cf844552697f68fab237730",
+      "timestamp": "2026-12-30T03:28:13Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: bunniejin-joker/shades-up",
+      "message": "Shades Up Beta 5 · Darner & Vodka · Windows PC — bunniejin-joker/shades-up",
+      "url": "https://github.com/bunniejin-joker/shades-up/releases/tag/v0.1.0-beta.5",
+      "externalId": "tag:github.com,2008:Repository/1495691551/v0.1.0-beta.5",
+      "notify": true,
+      "detectedAt": "2026-12-30T08:08:25Z"
+    },
+    {
+      "id": "06d46712044281f32e096691",
+      "timestamp": "2026-12-30T03:26:27Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: cgz12345/larp-nomesh-patch",
+      "message": "Vodka Legacy 0.10.1 — cgz12345/larp-nomesh-patch",
+      "url": "https://github.com/cgz12345/vodka-legacy/releases/tag/v0.10.1",
+      "externalId": "tag:github.com,2008:Repository/1484548713/v0.10.1",
+      "notify": true,
+      "detectedAt": "2026-12-30T08:08:25Z"
+    },
+    {
+      "id": "1d8900c03b2ed274e4747c36",
+      "timestamp": "2026-12-30T06:09:34Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: Elw1ngL0ve/GTA6-Tifa-VODKA",
+      "message": "GTA6 Tifa 2.1.20 · Distant companion pose and LOD transitions — Elw1ngL0ve/GTA6-Tifa-VODKA",
+      "url": "https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/tag/v2.1.20-pc",
+      "externalId": "tag:github.com,2008:Repository/1494782841/v2.1.20-pc",
+      "notify": true,
+      "detectedAt": "2026-12-30T08:08:25Z"
+    },
+    {
+      "id": "60d5d45ea75507cc605eb367",
+      "timestamp": "2026-12-30T03:50:11Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: Ethan-Haque/gta6-manual-transmission",
+      "message": "v0.1.4 — Ethan-Haque/gta6-manual-transmission",
+      "url": "https://github.com/Ethan-Haque/gta6-manual-transmission/releases/tag/v0.1.4",
+      "externalId": "tag:github.com,2008:Repository/1509080661/v0.1.4",
+      "notify": true,
+      "detectedAt": "2026-12-30T08:08:25Z"
+    },
+    {
+      "id": "441779bd1aa9df59128b1aef",
+      "timestamp": "2026-12-30T08:08:25Z",
+      "source": "portwatch",
+      "category": "portRanking",
+      "title": "Atualização do ranking PortWatch VI",
+      "message": "Suspect: 97.1% → 97.6%\nvictory-bogdy: 95.8% → 96.2%\nmandy: 91.0% → 94.6%\nmandy: posição 9 → 8\nclancy-larp: 91.0% → 91.6%\nclancy-larp: posição 8 → 9",
+      "url": "https://portwatch-vi.xyz/",
+      "externalId": "af6c4ab7b0fb53e267437f3b050e0b1de2ace6218129b1e90bee3c8d0917ea72",
       "notify": true
     }
   ],
