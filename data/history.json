@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-12-29T20:11:32Z",
+  "lastUpdated": "2026-12-30T01:21:30Z",
   "events": [
     {
       "category": "githubRelease",
@@ -32508,6 +32508,89 @@
       "message": "Último registro (PengVIn): 98.6% → 98.3%",
       "url": "https://portwatch-vi.xyz/",
       "externalId": "latest-portwatch-lab:98.6:98.3:PengVIn",
+      "notify": true
+    },
+    {
+      "id": "495a0cd732793c7ac80f59cb",
+      "timestamp": "2026-12-29T23:05:39Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: 0x000NULL/vicerpf-modloader",
+      "message": "vicerpf_mods v0.2.10 — 0x000NULL/vicerpf-modloader",
+      "url": "https://github.com/0x000NULL/vicerpf-modloader/releases/tag/v0.2.10",
+      "externalId": "tag:github.com,2008:Repository/1499904396/v0.2.10",
+      "notify": true,
+      "detectedAt": "2026-12-30T01:21:30Z"
+    },
+    {
+      "id": "207cac39089dfec4cba86504",
+      "timestamp": "2026-12-30T01:20:00Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: alobcn/americas-launcher-offline-cn",
+      "message": "AmericasLauncher 完全离线中文版 v3.6.9 — alobcn/americas-launcher-offline-cn",
+      "url": "https://github.com/alobcn/americas-launcher-offline-cn/releases/tag/v3.6.9",
+      "externalId": "tag:github.com,2008:Repository/1516613753/v3.6.9",
+      "notify": true,
+      "detectedAt": "2026-12-30T01:21:30Z"
+    },
+    {
+      "id": "07858e3b7eba87b5cf45b877",
+      "timestamp": "2026-12-29T23:00:13Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: DKSus17/Suspect",
+      "message": "Suspect v3.2.0 · More frame generation options and an easier Mods page — DKSus17/Suspect",
+      "url": "https://github.com/DKSus17/Suspect/releases/tag/v3.2.0",
+      "externalId": "tag:github.com,2008:Repository/1502722960/v3.2.0",
+      "notify": true,
+      "detectedAt": "2026-12-30T01:21:30Z"
+    },
+    {
+      "id": "cde6082d4f4064b220d13920",
+      "timestamp": "2026-12-29T22:07:22Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: DVS-code/Vice-City-Studio",
+      "message": "Vice City Studio 0.7.4 — DVS-code/Vice-City-Studio",
+      "url": "https://github.com/DVS-code/Vice-City-Studio/releases/tag/v0.7.4",
+      "externalId": "tag:github.com,2008:Repository/1494567405/v0.7.4",
+      "notify": true,
+      "detectedAt": "2026-12-30T01:21:30Z"
+    },
+    {
+      "id": "a12445687a9590a65137292f",
+      "timestamp": "2026-12-29T22:51:17Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: emretascii/gta6-tr-yama",
+      "message": "GTA VI Türkçe Yama v1.0.4 (WingVIn Desteği) — emretascii/gta6-tr-yama",
+      "url": "https://github.com/emretascii/gta6-tr-yama/releases/tag/v1.0.4",
+      "externalId": "tag:github.com,2008:Repository/1475501855/v1.0.4",
+      "notify": true,
+      "detectedAt": "2026-12-30T01:21:30Z"
+    },
+    {
+      "id": "2726812641815e664a568891",
+      "timestamp": "2026-12-29T22:29:17Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: Ethan-Haque/gta6-manual-transmission",
+      "message": "v0.1.3 — Ethan-Haque/gta6-manual-transmission",
+      "url": "https://github.com/Ethan-Haque/gta6-manual-transmission/releases/tag/v0.1.3",
+      "externalId": "tag:github.com,2008:Repository/1509080661/v0.1.3",
+      "notify": true,
+      "detectedAt": "2026-12-30T01:21:30Z"
+    },
+    {
+      "id": "c011aa781b47a3ceb4ef8a3a",
+      "timestamp": "2026-12-30T01:21:30Z",
+      "source": "portwatch",
+      "category": "portRanking",
+      "title": "Atualização do ranking PortWatch VI",
+      "message": "Suspect: 96.7% → 97.1%\nDarner: 96.5% → 96.9%\nDarner: posição 5 → 3\nlarp-more-better: posição 3 → 4\nvodka-continued: posição 4 → 5\nvictory-bogdy: 95.5% → 95.8%\ncoroq: 95.0% → 94.6%\nclancy-larp: 92.1% → 91.0%\nclancy-larp: posição 9 → 8\nmandy: 93.4% → 91.0%\nmandy: posição 8 → 9",
+      "url": "https://portwatch-vi.xyz/",
+      "externalId": "b0514949dbb99df7493a950dc04fd78ad31eb93ff543ec98047d391e3698cd1c",
       "notify": true
     }
   ],
