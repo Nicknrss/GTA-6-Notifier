@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-12-31T02:27:43Z",
+  "lastUpdated": "2026-12-31T09:46:31Z",
   "events": [
     {
       "category": "githubRelease",
@@ -33174,6 +33174,89 @@
       "message": "mandy: 94.6% → 97.3%\nmandy: posição 8 → 2\nSuspect: 97.6% → 97.2%\nSuspect: posição 2 → 3\nlarp-more-better: 96.2% → 96.5%\nlarp-more-better: posição 6 → 5\nDarner: 97.2% → 96.5%\nDarner: posição 3 → 6\nvictory-bogdy: 96.5% → 95.8%\nvictory-bogdy: posição 5 → 7\ncoroq: posição 7 → 8",
       "url": "https://portwatch-vi.xyz/",
       "externalId": "8a2453bf01afaeee03a483986ab071bdcc373389acb6b1dda34f6423dcd7c236",
+      "notify": true
+    },
+    {
+      "id": "0d1eaa245cae9b1cf59c6603",
+      "timestamp": "2026-12-31T07:40:48Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: alobcn/americas-launcher-offline-cn",
+      "message": "AmericasLauncher 完全离线中文版 v3.7.0 — alobcn/americas-launcher-offline-cn",
+      "url": "https://github.com/alobcn/americas-launcher-offline-cn/releases/tag/v3.7.0",
+      "externalId": "tag:github.com,2008:Repository/1516613753/v3.7.0",
+      "notify": true,
+      "detectedAt": "2026-12-31T09:46:31Z"
+    },
+    {
+      "id": "951005005ed49e371470ef00",
+      "timestamp": "2026-12-31T02:50:25Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: alobcn/americas-launcher-offline-cn",
+      "message": "AmericasLauncher 完全离线中文版 v3.6.13 — alobcn/americas-launcher-offline-cn",
+      "url": "https://github.com/alobcn/americas-launcher-offline-cn/releases/tag/v3.6.13",
+      "externalId": "tag:github.com,2008:Repository/1516613753/v3.6.13",
+      "notify": true,
+      "detectedAt": "2026-12-31T09:46:31Z"
+    },
+    {
+      "id": "ddc919a61f839379e95aaa68",
+      "timestamp": "2026-12-31T07:32:20Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: ALter-114514/MandysCharacterStudio",
+      "message": "Mandy's Character Studio v0.1.85 — ALter-114514/MandysCharacterStudio",
+      "url": "https://github.com/ALter-114514/MandysCharacterStudio/releases/tag/v0.1.85",
+      "externalId": "tag:github.com,2008:Repository/1500314988/v0.1.85",
+      "notify": true,
+      "detectedAt": "2026-12-31T09:46:31Z"
+    },
+    {
+      "id": "5fdeac0a1e405be3fad1bd5d",
+      "timestamp": "2026-12-31T06:45:23Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: AngusBangus/HustleCity-Complete-Edition",
+      "message": "HustleCity Complete Edition 0.2.4: SNOW — AngusBangus/HustleCity-Complete-Edition",
+      "url": "https://github.com/AngusBangus/HustleCity-Complete-Edition/releases/tag/v0.2.4-snow",
+      "externalId": "tag:github.com,2008:Repository/1513538354/v0.2.4-snow",
+      "notify": true,
+      "detectedAt": "2026-12-31T09:46:31Z"
+    },
+    {
+      "id": "4991c34356e9e80761bade72",
+      "timestamp": "2026-12-31T06:45:25Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: AngusBangus/HustleCity-Complete-Edition",
+      "message": "HustleCity Complete Edition 0.2.4: NO SNOW — AngusBangus/HustleCity-Complete-Edition",
+      "url": "https://github.com/AngusBangus/HustleCity-Complete-Edition/releases/tag/v0.2.4-no-snow",
+      "externalId": "tag:github.com,2008:Repository/1513538354/v0.2.4-no-snow",
+      "notify": true,
+      "detectedAt": "2026-12-31T09:46:31Z"
+    },
+    {
+      "id": "8657295bf7bfbfbfe7c71cea",
+      "timestamp": "2026-12-31T03:07:22Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: DracoZs/ViceX",
+      "message": "ViceX 2.2.2 — DracoZs/ViceX",
+      "url": "https://github.com/DracoZs/ViceX/releases/tag/v2.2.2",
+      "externalId": "tag:github.com,2008:Repository/1488749606/v2.2.2",
+      "notify": true,
+      "detectedAt": "2026-12-31T09:46:31Z"
+    },
+    {
+      "id": "f5c90e5a98aa18b7a55ad172",
+      "timestamp": "2026-12-31T09:46:31Z",
+      "source": "portwatch",
+      "category": "portRanking",
+      "title": "Atualização do ranking PortWatch VI",
+      "message": "vodka-continued: 96.9% → 97.2%\nvodka-continued: posição 4 → 2\nmandy: 97.3% → 97.2%\nmandy: posição 2 → 4\nvictory-bogdy: 95.8% → 96.2%\ncoroq: 95.0% → 95.6%\nclancy-larp: 92.3% → 91.7%",
+      "url": "https://portwatch-vi.xyz/",
+      "externalId": "2bedbd178961f2ced2b284261dee99e426ee4c2655100cbdb401cb35597fc035",
       "notify": true
     }
   ],
