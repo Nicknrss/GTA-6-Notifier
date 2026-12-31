@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-12-31T17:33:28Z",
+  "lastUpdated": "2026-12-31T22:50:28Z",
   "events": [
     {
       "category": "githubRelease",
@@ -33364,6 +33364,53 @@
       "message": "mandy: posição 4 → 2\nvodka-continued: 97.2% → 96.9%\nvodka-continued: posição 2 → 3\nSuspect: 97.2% → 96.9%\nSuspect: posição 3 → 4\ncoroq: 95.6% → 95.0%\nclancy-larp: 91.7% → 92.3%",
       "url": "https://portwatch-vi.xyz/",
       "externalId": "03228a3bc4599524f36db5ee4a08a16e5886e1b20e895aa2505c7315ecdd3545",
+      "notify": true
+    },
+    {
+      "id": "bf211e7d3eaaed28f5f18061",
+      "timestamp": "2026-12-31T18:03:11Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: C1yHAX/bbc-continued",
+      "message": "BBC Continued 1.0.3 — C1yHAX/bbc-continued",
+      "url": "https://github.com/C1yHAX/bbc-continued/releases/tag/v1.0.3",
+      "externalId": "tag:github.com,2008:Repository/1517561449/v1.0.3",
+      "notify": true,
+      "detectedAt": "2026-12-31T22:50:28Z"
+    },
+    {
+      "id": "fa61d27bf6a1b70d7e9355d8",
+      "timestamp": "2026-12-31T20:35:55Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: DKSus17/Suspect",
+      "message": "Suspect v3.3.0 · Prepare the shaders without opening the game, your own keys, and many fixes — DKSus17/Suspect",
+      "url": "https://github.com/DKSus17/Suspect/releases/tag/v3.3.0",
+      "externalId": "tag:github.com,2008:Repository/1502722960/v3.3.0",
+      "notify": true,
+      "detectedAt": "2026-12-31T22:50:28Z"
+    },
+    {
+      "id": "c2856dfb6315d03ed776c92f",
+      "timestamp": "2026-12-31T22:45:06Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: DracoZs/ViceX",
+      "message": "ViceX 2.2.3 — DracoZs/ViceX",
+      "url": "https://github.com/DracoZs/ViceX/releases/tag/v2.2.3",
+      "externalId": "tag:github.com,2008:Repository/1488749606/v2.2.3",
+      "notify": true,
+      "detectedAt": "2026-12-31T22:50:28Z"
+    },
+    {
+      "id": "b1a7aa2776a2886b6bf5c308",
+      "timestamp": "2026-12-31T22:50:28Z",
+      "source": "portwatch",
+      "category": "portRanking",
+      "title": "Atualização do ranking PortWatch VI",
+      "message": "PengVIn: 98.6% → 98.3%\nSuspect: 96.9% → 97.2%\nSuspect: posição 4 → 2\nDarner: 96.5% → 96.9%\nDarner: posição 6 → 4\nEntrou no ranking: WingVIn (96.9%)\nvictory-bogdy: 96.2% → 96.5%\nvictory-bogdy: posição 7 → 6\nlarp-more-better: 96.5% → 96.2%\nlarp-more-better: posição 5 → 7\nmandy: 97.2% → 96.2%\nmandy: posição 2 → 8\ncoroq: 95.0% → 95.7%\ncoroq: posição 8 → 9\nclancy-larp: 92.3% → 92.7%\nclancy-larp: posição 9 → 10\nyotikz: posição 10 → 11",
+      "url": "https://portwatch-vi.xyz/",
+      "externalId": "3f02cdb7df519c38a69f1976e6e53d6e02c445f913416b29e318f79bee5b7573",
       "notify": true
     }
   ],
