@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-12-31T09:46:31Z",
+  "lastUpdated": "2026-12-31T17:33:28Z",
   "events": [
     {
       "category": "githubRelease",
@@ -33257,6 +33257,113 @@
       "message": "vodka-continued: 96.9% → 97.2%\nvodka-continued: posição 4 → 2\nmandy: 97.3% → 97.2%\nmandy: posição 2 → 4\nvictory-bogdy: 95.8% → 96.2%\ncoroq: 95.0% → 95.6%\nclancy-larp: 92.3% → 91.7%",
       "url": "https://portwatch-vi.xyz/",
       "externalId": "2bedbd178961f2ced2b284261dee99e426ee4c2655100cbdb401cb35597fc035",
+      "notify": true
+    },
+    {
+      "id": "3c523f03833304ca871cb4d6",
+      "timestamp": "2026-12-31T15:55:51Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: 0x000NULL/vicerpf",
+      "message": "v0.18.0 — 0x000NULL/vicerpf",
+      "url": "https://github.com/0x000NULL/vicerpf/releases/tag/v0.18.0",
+      "externalId": "tag:github.com,2008:Repository/1479731368/v0.18.0",
+      "notify": true,
+      "detectedAt": "2026-12-31T17:33:28Z"
+    },
+    {
+      "id": "13556dd2696e629292434b4b",
+      "timestamp": "2026-12-31T16:56:07Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: 0x000NULL/vicehook",
+      "message": "v0.39.0 — 0x000NULL/vicehook",
+      "url": "https://github.com/0x000NULL/vicehook/releases/tag/v0.39.0",
+      "externalId": "tag:github.com,2008:Repository/1478483229/v0.39.0",
+      "notify": true,
+      "detectedAt": "2026-12-31T17:33:28Z"
+    },
+    {
+      "id": "fcf92c66d60dedf63504d3a8",
+      "timestamp": "2026-12-31T12:19:20Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: aimuka/gta6-pc-port-tracker",
+      "message": "Vice Port Radar 1.0.19 · Windows x64 — aimuka/gta6-pc-port-tracker",
+      "url": "https://github.com/aimuka/gta6-pc-port-tracker/releases/tag/v1.0.19",
+      "externalId": "tag:github.com,2008:Repository/1485544795/v1.0.19",
+      "notify": true,
+      "detectedAt": "2026-12-31T17:33:28Z"
+    },
+    {
+      "id": "f72d3d33c9bd2232056bd22f",
+      "timestamp": "2026-12-31T13:14:33Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: alobcn/americas-launcher-offline-cn",
+      "message": "AmericasLauncher 完全离线中文版 v3.7.1 — alobcn/americas-launcher-offline-cn",
+      "url": "https://github.com/alobcn/americas-launcher-offline-cn/releases/tag/v3.7.1",
+      "externalId": "tag:github.com,2008:Repository/1516613753/v3.7.1",
+      "notify": true,
+      "detectedAt": "2026-12-31T17:33:28Z"
+    },
+    {
+      "id": "72036df36802e944c553e10a",
+      "timestamp": "2026-12-31T10:25:01Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: AxelF07/be-passenger",
+      "message": "Be Passenger v1.0.8 — AxelF07/be-passenger",
+      "url": "https://github.com/AxelF07/be-passenger/releases/tag/v1.0.8",
+      "externalId": "tag:github.com,2008:Repository/1518605940/v1.0.8",
+      "notify": true,
+      "detectedAt": "2026-12-31T17:33:28Z"
+    },
+    {
+      "id": "d95df7a616cf3ae30297bf57",
+      "timestamp": "2026-12-31T09:48:45Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: c4k3ss/GTA-VI-RPC",
+      "message": "GTA VI RPC v0.5.1 — c4k3ss/GTA-VI-RPC",
+      "url": "https://github.com/c4k3ss/GTA-VI-RPC/releases/tag/v0.5.1",
+      "externalId": "tag:github.com,2008:Repository/1473579448/v0.5.1",
+      "notify": true,
+      "detectedAt": "2026-12-31T17:33:28Z"
+    },
+    {
+      "id": "a5cc8eeea8515f3a93eb132e",
+      "timestamp": "2026-12-31T17:10:01Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: CrumbleCode/aVIary",
+      "message": "aVIary 0.1.26 — CrumbleCode/aVIary",
+      "url": "https://github.com/CrumbleCode/aVIary/releases/tag/v0.1.26",
+      "externalId": "tag:github.com,2008:Repository/1493770758/v0.1.26",
+      "notify": true,
+      "detectedAt": "2026-12-31T17:33:28Z"
+    },
+    {
+      "id": "f5a595fd3ef8ea48f0631af8",
+      "timestamp": "2026-12-31T10:49:25Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: Elw1ngL0ve/GTA6-Tifa-VODKA",
+      "message": "GTA6 Tifa 2.1.21 · Companion LOD, Continued 1.1.4 & LMB 0.9.1 — Elw1ngL0ve/GTA6-Tifa-VODKA",
+      "url": "https://github.com/Elw1ngL0ve/GTA6-Tifa/releases/tag/v2.1.21-pc",
+      "externalId": "tag:github.com,2008:Repository/1494782841/v2.1.21-pc",
+      "notify": true,
+      "detectedAt": "2026-12-31T17:33:28Z"
+    },
+    {
+      "id": "cabbc0cba7e78af873e60caa",
+      "timestamp": "2026-12-31T17:33:28Z",
+      "source": "portwatch",
+      "category": "portRanking",
+      "title": "Atualização do ranking PortWatch VI",
+      "message": "mandy: posição 4 → 2\nvodka-continued: 97.2% → 96.9%\nvodka-continued: posição 2 → 3\nSuspect: 97.2% → 96.9%\nSuspect: posição 3 → 4\ncoroq: 95.6% → 95.0%\nclancy-larp: 91.7% → 92.3%",
+      "url": "https://portwatch-vi.xyz/",
+      "externalId": "03228a3bc4599524f36db5ee4a08a16e5886e1b20e895aa2505c7315ecdd3545",
       "notify": true
     }
   ],
