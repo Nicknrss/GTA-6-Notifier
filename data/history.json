@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2027-01-01T11:35:39Z",
+  "lastUpdated": "2027-01-01T19:01:29Z",
   "events": [
     {
       "category": "githubRelease",
@@ -34801,6 +34801,113 @@
       "message": "PengVIn: 98.3% → 98.6%\nSuspect: 96.9% → 97.6%\nSuspect: posição 4 → 2\nvodka-continued: 96.9% → 97.2%\nWingVIn: 96.9% → 97.2%\nWingVIn: posição 6 → 4\nvictory-bogdy: 97.2% → 96.5%\nvictory-bogdy: posição 2 → 6\nlarp-more-better: posição 8 → 7\ncoroq: 95.7% → 95.9%\ncoroq: posição 9 → 8\nmandy: 96.5% → 95.8%\nmandy: posição 7 → 9\nclancy-larp: 93.2% → 92.7%",
       "url": "https://portwatch-vi.xyz/",
       "externalId": "2107ddc47fe509ddcf6627f92e8b3154fe6f553d86397dc35f4085e459096133",
+      "notify": true
+    },
+    {
+      "id": "9f037540da835fdfbba333ec",
+      "timestamp": "2027-01-01T17:39:34Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: 0x000NULL/vicehook",
+      "message": "ViceHook 0.40.0 — 0x000NULL/vicehook",
+      "url": "https://github.com/0x000NULL/vicehook/releases/tag/v0.40.0",
+      "externalId": "tag:github.com,2008:Repository/1478483229/v0.40.0",
+      "notify": true,
+      "detectedAt": "2027-01-01T19:01:29Z"
+    },
+    {
+      "id": "7bf040b6bec73f2c46dd3a31",
+      "timestamp": "2027-01-01T18:35:11Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: 6naaa/6na-Garage",
+      "message": "6na Garage v1.0.2 — 6naaa/6na-Garage",
+      "url": "https://github.com/6naaa/6na-Garage/releases/tag/v1.0.2",
+      "externalId": "tag:github.com,2008:Repository/1520654803/v1.0.2",
+      "notify": true,
+      "detectedAt": "2027-01-01T19:01:29Z"
+    },
+    {
+      "id": "32897fbfd14f88581d465dbb",
+      "timestamp": "2027-01-01T14:48:05Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: 0x000NULL/vicerpf",
+      "message": "v0.19.1 — 0x000NULL/vicerpf",
+      "url": "https://github.com/0x000NULL/vicerpf/releases/tag/v0.19.1",
+      "externalId": "tag:github.com,2008:Repository/1479731368/v0.19.1",
+      "notify": true,
+      "detectedAt": "2027-01-01T19:01:29Z"
+    },
+    {
+      "id": "4649ef66b2d789768449ca23",
+      "timestamp": "2027-01-01T16:41:02Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: burhan522/perpetuity-pengvin",
+      "message": "Perpetuity 0.6.1-3: street encounters near gang territory only — burhan522/perpetuity-pengvin",
+      "url": "https://github.com/SilentProvider244/perpetuity-pengvin/releases/tag/v0.6.1-3",
+      "externalId": "tag:github.com,2008:Repository/1509128642/v0.6.1-3",
+      "notify": true,
+      "detectedAt": "2027-01-01T19:01:29Z"
+    },
+    {
+      "id": "862bc39e80e9451973a1ffbc",
+      "timestamp": "2027-01-01T16:59:23Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: c4k3ss/GTA-VI-Plate-Fix",
+      "message": "GTA VI Plate Fix v0.2.0 — c4k3ss/GTA-VI-Plate-Fix",
+      "url": "https://github.com/c4k3ss/GTA-VI-Plate-Fix/releases/tag/v0.2.0",
+      "externalId": "tag:github.com,2008:Repository/1514305466/v0.2.0",
+      "notify": true,
+      "detectedAt": "2027-01-01T19:01:29Z"
+    },
+    {
+      "id": "20bba56c6649cc964e311eca",
+      "timestamp": "2027-01-01T15:25:28Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: C1yHAX/bbc-continued",
+      "message": "BBC Continued 1.0.4 — C1yHAX/bbc-continued",
+      "url": "https://github.com/C1yHAX/bbc-continued/releases/tag/v1.0.4",
+      "externalId": "tag:github.com,2008:Repository/1517561449/v1.0.4",
+      "notify": true,
+      "detectedAt": "2027-01-01T19:01:29Z"
+    },
+    {
+      "id": "6a2944109b108d685bb751b2",
+      "timestamp": "2027-01-01T18:21:05Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: CrumbleCode/aVIary",
+      "message": "aVIary 0.1.28 — CrumbleCode/aVIary",
+      "url": "https://github.com/CrumbleCode/aVIary/releases/tag/v0.1.28",
+      "externalId": "tag:github.com,2008:Repository/1493770758/v0.1.28",
+      "notify": true,
+      "detectedAt": "2027-01-01T19:01:29Z"
+    },
+    {
+      "id": "b0fa4a41677561a809d65fdb",
+      "timestamp": "2027-01-01T16:13:54Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: DKSus17/Suspect",
+      "message": "Suspect v3.3.1 · Go back to the earlier version, know why it closed, and more shaders before you play — DKSus17/Suspect",
+      "url": "https://github.com/DKSus17/Suspect/releases/tag/v3.3.1",
+      "externalId": "tag:github.com,2008:Repository/1502722960/v3.3.1",
+      "notify": true,
+      "detectedAt": "2027-01-01T19:01:29Z"
+    },
+    {
+      "id": "c7a34faee60f03137c571b6a",
+      "timestamp": "2027-01-01T19:01:29Z",
+      "source": "portwatch",
+      "category": "portRanking",
+      "title": "Atualização do ranking PortWatch VI",
+      "message": "vodka-continued: posição 3 → 2\nSuspect: 97.6% → 97.2%\nSuspect: posição 2 → 3\nmandy: 95.8% → 95.5%\nclancy-larp: 92.7% → 30.0%",
+      "url": "https://portwatch-vi.xyz/",
+      "externalId": "acc278789c3b0d7d4ca4b28ed3dedf7dfcecbd2fbf1b18519e8d4a3552f9a5fe",
       "notify": true
     }
   ],
