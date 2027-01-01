@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-12-31T22:50:28Z",
+  "lastUpdated": "2027-01-01T03:22:22Z",
   "events": [
     {
       "category": "githubRelease",
@@ -33411,6 +33411,53 @@
       "message": "PengVIn: 98.6% → 98.3%\nSuspect: 96.9% → 97.2%\nSuspect: posição 4 → 2\nDarner: 96.5% → 96.9%\nDarner: posição 6 → 4\nEntrou no ranking: WingVIn (96.9%)\nvictory-bogdy: 96.2% → 96.5%\nvictory-bogdy: posição 7 → 6\nlarp-more-better: 96.5% → 96.2%\nlarp-more-better: posição 5 → 7\nmandy: 97.2% → 96.2%\nmandy: posição 2 → 8\ncoroq: 95.0% → 95.7%\ncoroq: posição 8 → 9\nclancy-larp: 92.3% → 92.7%\nclancy-larp: posição 9 → 10\nyotikz: posição 10 → 11",
       "url": "https://portwatch-vi.xyz/",
       "externalId": "3f02cdb7df519c38a69f1976e6e53d6e02c445f913416b29e318f79bee5b7573",
+      "notify": true
+    },
+    {
+      "id": "01591fddb076654f1f30f974",
+      "timestamp": "2027-01-01T01:55:46Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: AngusBangus/HustleCity-Complete-Edition",
+      "message": "HustleCity Complete Edition 0.2.5: SNOW — AngusBangus/HustleCity-Complete-Edition",
+      "url": "https://github.com/AngusBangus/HustleCity-Complete-Edition/releases/tag/v0.2.5-snow",
+      "externalId": "tag:github.com,2008:Repository/1513538354/v0.2.5-snow",
+      "notify": true,
+      "detectedAt": "2027-01-01T03:22:22Z"
+    },
+    {
+      "id": "23c7dd72f8b35d9d5161bbe3",
+      "timestamp": "2027-01-01T01:55:47Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: AngusBangus/HustleCity-Complete-Edition",
+      "message": "HustleCity Complete Edition 0.2.5: NO SNOW — AngusBangus/HustleCity-Complete-Edition",
+      "url": "https://github.com/AngusBangus/HustleCity-Complete-Edition/releases/tag/v0.2.5-no-snow",
+      "externalId": "tag:github.com,2008:Repository/1513538354/v0.2.5-no-snow",
+      "notify": true,
+      "detectedAt": "2027-01-01T03:22:22Z"
+    },
+    {
+      "id": "0e4a8c6f4da49a236ca6d4ed",
+      "timestamp": "2026-12-31T23:41:25Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: BattleOnTheRock/VINCO",
+      "message": "VINCØ 1.1 — BattleOnTheRock/VINCO",
+      "url": "https://github.com/BattleOnTheRock/VINCO/releases/tag/v1.1.0",
+      "externalId": "tag:github.com,2008:Repository/1495628663/v1.1.0",
+      "notify": true,
+      "detectedAt": "2027-01-01T03:22:22Z"
+    },
+    {
+      "id": "953972ed4db93b0f7d99b46f",
+      "timestamp": "2027-01-01T03:22:22Z",
+      "source": "portwatch",
+      "category": "portRanking",
+      "title": "Atualização do ranking PortWatch VI",
+      "message": "victory-bogdy: 96.5% → 97.2%\nvictory-bogdy: posição 6 → 2\nSuspect: 97.2% → 96.9%\nSuspect: posição 2 → 4\nDarner: posição 4 → 5\nWingVIn: posição 5 → 6\nmandy: 96.2% → 96.5%\nmandy: posição 8 → 7\nlarp-more-better: posição 7 → 8\nclancy-larp: 92.7% → 93.2%",
+      "url": "https://portwatch-vi.xyz/",
+      "externalId": "2143126bb08ac7f24a26f3a2dae777fc0ee521679007a09e306b156f03d32fde",
       "notify": true
     }
   ],
