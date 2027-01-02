@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2027-01-02T00:36:34Z",
+  "lastUpdated": "2027-01-02T07:07:14Z",
   "events": [
     {
       "category": "githubRelease",
@@ -35663,6 +35663,65 @@
       "message": "WingVIn: 97.2% → 97.6%\nWingVIn: posição 4 → 2\nvodka-continued: posição 2 → 3\nDarner: 96.9% → 97.2%\nDarner: posição 5 → 4\nSuspect: 97.2% → 96.9%\nSuspect: posição 3 → 5",
       "url": "https://portwatch-vi.xyz/",
       "externalId": "56055b6ef5dd6de2a3a9bad1a3eb43a7af6bc7c12b4485f68ab24bf49a2acfd2",
+      "notify": true
+    },
+    {
+      "id": "4800def87a90e5fbf56542e0",
+      "timestamp": "2027-01-02T04:19:33Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: burhan522/perpetuity-pengvin",
+      "message": "Perpetuity 0.7.5-1: PengVIn port — burhan522/perpetuity-pengvin",
+      "url": "https://github.com/SilentProvider244/perpetuity-pengvin/releases/tag/v0.7.5-1",
+      "externalId": "tag:github.com,2008:Repository/1509128642/v0.7.5-1",
+      "notify": true,
+      "detectedAt": "2027-01-02T07:07:14Z"
+    },
+    {
+      "id": "021420f101e67bdc0f939517",
+      "timestamp": "2027-01-02T01:20:04Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: cazrl/held-throttle",
+      "message": "Held Throttle v0.2.0 · Tequila Native (Build 24) — cazrl/held-throttle",
+      "url": "https://github.com/cazrl/held-throttle/releases/tag/v0.2.0",
+      "externalId": "tag:github.com,2008:Repository/1498558875/v0.2.0",
+      "notify": true,
+      "detectedAt": "2027-01-02T07:07:14Z"
+    },
+    {
+      "id": "60e70e5a06601aad942a1c6f",
+      "timestamp": "2027-01-02T07:01:04Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: CrumbleCode/aVIary",
+      "message": "aVIary 0.1.30 — CrumbleCode/aVIary",
+      "url": "https://github.com/CrumbleCode/aVIary/releases/tag/v0.1.30",
+      "externalId": "tag:github.com,2008:Repository/1493770758/v0.1.30",
+      "notify": true,
+      "detectedAt": "2027-01-02T07:07:14Z"
+    },
+    {
+      "id": "a7180bbb0f090ee25c295e34",
+      "timestamp": "2027-01-02T06:17:06Z",
+      "source": "github",
+      "category": "githubRelease",
+      "title": "Novo Release: CrumbleCode/aVIary",
+      "message": "aVIary 0.1.29 — CrumbleCode/aVIary",
+      "url": "https://github.com/CrumbleCode/aVIary/releases/tag/v0.1.29",
+      "externalId": "tag:github.com,2008:Repository/1493770758/v0.1.29",
+      "notify": true,
+      "detectedAt": "2027-01-02T07:07:14Z"
+    },
+    {
+      "id": "ec5beb1d562ae6329ee1d01a",
+      "timestamp": "2027-01-02T07:07:14Z",
+      "source": "portwatch",
+      "category": "portRanking",
+      "title": "Atualização do ranking PortWatch VI",
+      "message": "PengVIn: 98.6% → 98.3%\nWingVIn: 97.6% → 97.9%\nvodka-continued: 97.2% → 97.6%\nSuspect: posição 5 → 4\nlarp-more-better: 96.2% → 96.5%\nlarp-more-better: posição 7 → 5\nDarner: 97.2% → 96.2%\nDarner: posição 4 → 7\nmandy: 95.5% → 95.8%\nyotikz: 30.0% → 27.0%",
+      "url": "https://portwatch-vi.xyz/",
+      "externalId": "72689a8c78ed17ebefa1e3870f7d6664b92231d06e3614a1235271903efd53de",
       "notify": true
     }
   ],
